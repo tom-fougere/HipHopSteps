@@ -1,9 +1,9 @@
 {
   "view": "Bassin et appuis en miroir",
   "frames": [
-    { "file": "01.svg", "title": "Lève et repose", "caption": "Genou droit rentré", "alt": "Lève le genou droit vers l’intérieur puis repose le pied." },
-    { "file": "02.svg", "title": "Lève à nouveau", "caption": "Même genou", "alt": "Lève à nouveau le genou droit vers l’intérieur." },
-    { "file": "03.svg", "title": "Pose trois fois", "caption": "Droit · gauche · droit", "alt": "Enchaîne trois appuis, droit, gauche, droit." }
+    { "file": "01.svg", "title": "Lève et repose le droit", "alt": "Lève le genou droit vers l’intérieur puis repose le pied." },
+    { "file": "02.svg", "title": "Relève le genou droit", "alt": "Lève à nouveau le genou droit vers l’intérieur." },
+    { "file": "03.svg", "title": "Appuis droit · gauche · droit", "alt": "Enchaîne trois appuis, droit, gauche, droit." }
   ],
   "note": "Recommence en levant le genou gauche."
 }
