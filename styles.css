@@ -54,9 +54,8 @@ a:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
 .motion { grid-column: 2; grid-row: 1; display: flex; min-width: 0; flex-direction: column; gap: 6px; padding: 0 0 0 12px; }
 .motion-view { align-self: flex-end; color: #8b8981; font: 9px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
 .step-illustration { display: block; width: 100%; height: auto; }
-.motion-frames { display: flex; }
-.motion-frame { flex: 1 1 0; min-width: 0; margin: 0; text-align: center; }
-.motion-frame + .motion-frame { border-left: 1px solid var(--line); }
+.motion-frames { display: flex; gap: 4px; }
+.motion-frame { flex: 1 1 0; min-width: 0; margin: 0; padding: 6px 3px; border: 1px solid var(--line); border-radius: 6px; background: #fff; text-align: center; }
 .motion-title { min-height: 2.4em; font-size: clamp(9px, .8vw, 12px); font-weight: 700; }
 .motion-caption { display: block; color: #185771; font-size: clamp(9px, .7vw, 11px); }
 .motion-frame:last-child .motion-caption { color: #af3e1d; }

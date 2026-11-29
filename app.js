@@ -14,9 +14,9 @@ function renderIllustrations(illustrations, sequence) {
   if (sequence) {
     return `<div class="motion">
       <span class="motion-view">${escapeHtml(sequence.view)}</span>
-      <div class="motion-frames">${sequence.frames.map((frame, index) => `
+      <div class="motion-frames">${sequence.frames.map(frame => `
         <figure class="motion-frame">
-          <figcaption class="motion-title">${index + 1}. ${escapeHtml(frame.title)}</figcaption>
+          <figcaption class="motion-title">${escapeHtml(frame.title)}</figcaption>
           <img class="step-illustration" src="${escapeHtml(frame.src)}" alt="${escapeHtml(frame.alt)}">
           <span class="motion-caption">${escapeHtml(frame.caption)}</span>
         </figure>`).join('')}
