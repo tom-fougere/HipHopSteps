@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 74">
+  <defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="m0 0 6 3-6 3z" fill="#af3e1d"/></marker></defs>
+  <g transform="translate(60 10)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M-13 0H12M-13 0l-3 22v24h-6" stroke="#25282a"/>
+    <path d="M12 0l-1 20 13 10h6" stroke="#af3e1d"/>
+    <circle cx="11" cy="20" r="3" fill="#af3e1d"/><circle cx="-16" cy="22" r="3" fill="#25282a"/>
+    <path d="M34 42q4-12-5-22" stroke="#af3e1d" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+  <path d="M30 60h70" fill="none" stroke="#dad4c7" stroke-dasharray="3 3"/>
+</svg>

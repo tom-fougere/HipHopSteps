@@ -14,6 +14,7 @@
   {
     "id": "roger-rabbit",
     "name": "Roger Rabbit",
+    "sequence": "illustrations/roger-rabbit/illustration.json",
     "illustrations": [
       {"src":"illustrations/roger-rabbit/roger-rabbit.svg","width":480,"height":173,"view":"Vue de profil","alt":"Lance le pied droit derrière toi, pose-le et libère le pied gauche. Lance alors le pied gauche derrière toi. Alterne sur un petit rebond."}
     ],
@@ -25,6 +26,7 @@
   {
     "id": "reebok",
     "name": "Reebok",
+    "sequence": "illustrations/reebok/illustration.json",
     "illustrations": [
       {"src":"illustrations/reebok/reebok.svg","width":420,"height":154,"view":"Bassin et appuis en miroir","alt":"Deux levées du genou droit, puis trois appuis droit, gauche, droit. Recommence en levant le genou gauche."}
     ],

@@ -1,0 +1,12 @@
+{
+  "view": "Vue de profil",
+  "frames": [
+    { "file": "01.svg", "caption": "Droit derrière", "alt": "Lance le pied droit derrière en appui sur le pied gauche." },
+    { "file": "02.svg", "caption": "Pose le droit", "alt": "Pose le pied droit derrière et libère le pied gauche." },
+    { "file": "03.svg", "caption": "Gauche derrière", "alt": "Lance le pied gauche derrière en appui sur le pied droit." }
+  ],
+  "legend": [
+    { "label": "Jambe droite", "color": "#af3e1d" },
+    { "label": "Jambe gauche", "color": "#185771" }
+  ]
+}

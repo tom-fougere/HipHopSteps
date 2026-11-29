@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 74">
+  <g font-family="system-ui,sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#fff">
+    <circle cx="33" cy="37" r="13" fill="#af3e1d"/><text x="33" y="42">D</text>
+    <circle cx="64" cy="37" r="13" fill="#185771"/><text x="64" y="42">G</text>
+    <circle cx="95" cy="37" r="13" fill="#af3e1d"/><text x="95" y="42">D</text>
+  </g>
+</svg>

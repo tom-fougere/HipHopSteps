@@ -16,11 +16,13 @@ function renderIllustrations(illustrations, sequence) {
       <span class="motion-view">${escapeHtml(sequence.view)}</span>
       <div class="motion-frames">${sequence.frames.map(frame => `
         <figure class="motion-frame">
-          <figcaption class="motion-title">${escapeHtml(frame.title)}</figcaption>
+          ${frame.title ? `<figcaption class="motion-title">${escapeHtml(frame.title)}</figcaption>` : ''}
           <img class="step-illustration" src="${escapeHtml(frame.src)}" alt="${escapeHtml(frame.alt)}">
           <span class="motion-caption">${escapeHtml(frame.caption)}</span>
         </figure>`).join('')}
       </div>
+      ${sequence.legend?.length ? `<div class="motion-legend">${sequence.legend.map(item => `<span><span class="legend-dot" style="background-color:${/^#[0-9a-f]{6}$/i.test(item.color) ? item.color : 'transparent'}" aria-hidden="true"></span>${escapeHtml(item.label)}</span>`).join('')}</div>` : ''}
+      ${sequence.note ? `<p class="motion-note">${escapeHtml(sequence.note)}</p>` : ''}
     </div>`;
   }
   if (!illustrations.length) return '';
