@@ -41,4 +41,4 @@ Lors de la conversion d’un SVG composite, relève tous les textes et repères 
 }
 ```
 
-Une fois la séquence intégrée au site, vérifie que l’ordre des images, les titres, les repères, la légende et la consigne finale transmettent toujours le mouvement d’origine. Le site lit actuellement les illustrations depuis le catalogue. La lecture de `illustration.json` sera à intégrer lors de la migration des SVG composites.
+Une fois la séquence intégrée au site, vérifie que l’ordre des images, les titres, les repères, la légende et la consigne finale transmettent toujours le mouvement d’origine. Le catalogue référence le fichier de description dans `sequence`. Le site charge actuellement sa vue et ses imagettes, titres, repères et textes alternatifs. La légende et la consigne finale restent à intégrer lorsqu’une séquence en aura besoin.

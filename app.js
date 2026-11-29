@@ -10,7 +10,19 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, character => entities[character]);
 }
 
-function renderIllustrations(illustrations) {
+function renderIllustrations(illustrations, sequence) {
+  if (sequence) {
+    return `<div class="motion">
+      <span class="motion-view">${escapeHtml(sequence.view)}</span>
+      <div class="motion-frames">${sequence.frames.map((frame, index) => `
+        <figure class="motion-frame">
+          <figcaption class="motion-title">${index + 1}. ${escapeHtml(frame.title)}</figcaption>
+          <img class="step-illustration" src="${escapeHtml(frame.src)}" alt="${escapeHtml(frame.alt)}">
+          <span class="motion-caption">${escapeHtml(frame.caption)}</span>
+        </figure>`).join('')}
+      </div>
+    </div>`;
+  }
   if (!illustrations.length) return '';
 
   return `<div class="motion">${illustrations.map(({ src, width, height, view, alt }) => `
@@ -35,7 +47,7 @@ function render(steps) {
       <h2 id="${escapeHtml(step.id)}-name">${escapeHtml(step.name)}</h2>
       <div class="style-tags">${step.styles.map(style => `<span class="style-tag">${escapeHtml(style)}</span>`).join('')}</div>
     </div>
-    ${renderIllustrations(step.illustrations ?? [])}
+    ${renderIllustrations(step.illustrations ?? [], step.sequenceData)}
     <p class="step-note">${escapeHtml(step.description)}</p>
     <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [])}</div>
   </article>`).join('');
@@ -120,7 +132,23 @@ async function loadCatalog() {
   try {
     const response = await fetch('./HipHopStepsList.json');
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    showCatalog(await response.json());
+    const steps = await response.json();
+    await Promise.all(steps.filter(step => step.sequence).map(async step => {
+      try {
+        const response = await fetch(step.sequence);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const sequence = await response.json();
+        if (!Array.isArray(sequence.frames) || !sequence.frames.length) throw new Error('Séquence invalide');
+        const base = new URL(step.sequence, location.href);
+        step.sequenceData = {
+          ...sequence,
+          frames: sequence.frames.map(frame => ({ ...frame, src: new URL(frame.file, base).href }))
+        };
+      } catch (error) {
+        console.error('Chargement de la séquence impossible', step.name, error);
+      }
+    }));
+    showCatalog(steps);
   } catch (error) {
     empty.textContent = 'Impossible de charger HipHopStepsList.json. Vérifie que le serveur publie le dossier du projet, puis recharge la page.';
     empty.hidden = false;

@@ -2,6 +2,7 @@
   {
     "id": "running-man",
     "name": "Running Man",
+    "sequence": "illustrations/running-man/illustration.json",
     "illustrations": [
       {"src":"illustrations/running-man/running-man.svg","width":540,"height":225,"view":"Vue de profil","alt":"Monte le genou droit en appui sur le pied gauche. Pose le droit devant pendant que le gauche glisse en arrière. Monte le genou gauche, puis inverse."}
     ],

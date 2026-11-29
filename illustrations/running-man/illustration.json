@@ -1,0 +1,23 @@
+{
+  "view": "Vue de profil",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Genou droit",
+      "caption": "Appui à gauche",
+      "alt": "En appui sur la jambe gauche, soulève le genou droit."
+    },
+    {
+      "file": "02.svg",
+      "title": "Pose et glisse",
+      "caption": "Le gauche recule",
+      "alt": "Pose le pied droit devant pendant que le pied gauche glisse en arrière."
+    },
+    {
+      "file": "03.svg",
+      "title": "Genou gauche",
+      "caption": "Appui à droite",
+      "alt": "En appui sur la jambe droite, soulève le genou gauche."
+    }
+  ]
+}

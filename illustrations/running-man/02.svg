@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 38 180 154">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="m2 1 6 4-6 4" fill="none" stroke="#185771" stroke-width="1.6"/>
+    </marker>
+  </defs>
+  <path d="M29 170h122" fill="none" stroke="#c1bbae" stroke-width="2"/>
+  <g transform="translate(0 3)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <circle cx="98" cy="62" r="10" stroke="#222323"/>
+    <path d="m106 60 5 4-5 3m-10 7-7 21-4 24M89 87 71 102 82 110M89 89l12 15 15-4" stroke="#222323"/>
+    <path d="M83 118 65 140 51 165h10" stroke="#185771"/>
+    <path d="M87 118 113 140 115 165h11" stroke="#af3e1d"/>
+    <path d="M88 181H44" stroke="#185771" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+</svg>
