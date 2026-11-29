@@ -12,15 +12,15 @@
     </g>
   </defs>
   <g fill="#fffcf6" stroke="#d6d0c3">
-    
-    
+
+
   </g>
   <use href="#torso" transform="translate(105 60)"/>
   <use href="#torso" transform="translate(315 60) scale(-1 1)"/>
   <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#272725">
-    
-    
-    
+
+
+
   </g>
   <circle cx="144" cy="142" r="3" fill="#af3e1d"/>
 </svg>

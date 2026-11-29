@@ -13,8 +13,8 @@
     </g>
   </defs>
   <g fill="#fffcf6" stroke="#dad4c7">
-    
-    
+
+
   </g>
   <use href="#pose" transform="translate(102 0)"/>
   <use href="#pose" transform="translate(318 0) scale(-1 1)"/>
@@ -25,7 +25,7 @@
     <circle cx="73" cy="118" r="4"/><circle cx="347" cy="118" r="4"/>
   </g>
   <g fill="#222323" font-family="Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">
-    
-    
+
+
   </g>
 </svg>
