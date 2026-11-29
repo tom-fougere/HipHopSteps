@@ -1,47 +1,72 @@
 [
   {
+    "id": "running-man",
     "name": "Running Man",
+    "illustrations": [
+      {"src":"illustrations/running-man/running-man.svg","width":540,"height":225,"view":"Vue de profil","alt":"Monte le genou droit en appui sur le pied gauche. Pose le droit devant pendant que le gauche glisse en arrière. Monte le genou gauche, puis inverse."}
+    ],
     "aliases": ["Running Man Step"],
     "description": "Alterner les genoux levés en faisant glisser vers l’arrière le pied opposé.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "roger-rabbit",
     "name": "Roger Rabbit",
+    "illustrations": [
+      {"src":"illustrations/roger-rabbit/roger-rabbit.svg","width":480,"height":173,"view":"Vue de profil","alt":"Lance le pied droit derrière toi, pose-le et libère le pied gauche. Lance alors le pied gauche derrière toi. Alterne sur un petit rebond."}
+    ],
     "aliases": [],
     "description": "Envoyer une jambe pliée vers l’arrière, puis ramener les pieds ensemble avec un rebond.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "reebok",
     "name": "Reebok",
+    "illustrations": [
+      {"src":"illustrations/reebok/reebok.svg","width":420,"height":154,"view":"Bassin et appuis en miroir","alt":"Deux levées du genou droit, puis trois appuis droit, gauche, droit. Recommence en levant le genou gauche."}
+    ],
     "aliases": [],
     "description": "Ouvrir une jambe sur le côté, la croiser derrière l’autre, puis changer de direction.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "steve-martin",
     "name": "Steve Martin",
+    "illustrations": [
+      {"src":"illustrations/steve-martin/steve-martin.svg","width":540,"height":214,"view":"Profil et demi-tour","alt":"Ramène le talon gauche derrière, monte le genou droit devant, puis ramène à nouveau le talon gauche derrière. Pivote pour monter le genou gauche devant, puis inverse."}
+    ],
     "aliases": [],
     "description": "Croiser et décroiser les jambes latéralement en balançant les bras dans la direction opposée.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "bart-simpson",
     "name": "Bart Simpson",
+    "illustrations": [
+      {"src":"illustrations/bart-simpson/bart-simpson.svg","width":540,"height":225,"view":"De face, en miroir","alt":"Fais un pas à droite, genoux souples et bras vers la gauche. Rapproche les pieds et ramène les bras. Repars vers la gauche, bras vers la droite."}
+    ],
     "aliases": ["Bart"],
     "description": "Faire un pas latéral tout en tirant les bras pliés d’un côté du corps.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "happy-feet",
     "name": "Happy Feet",
+    "illustrations": [
+      {"src":"illustrations/happy-feet/happy-feet.svg","width":420,"height":152,"view":"Pieds vus de dessus","alt":"Pivote à droite en gardant la pointe gauche et le talon droit fixes. Reviens à plat, puis pivote à gauche autour du talon gauche et de la pointe droite."}
+    ],
     "aliases": [],
     "description": "Faire pivoter simultanément les talons et les pointes pour déplacer les pieds d’un côté à l’autre.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "robocop",
     "name": "Robocop",
     "aliases": [],
     "description": "Avancer latéralement avec des mouvements de bras angulaires et mécaniques.",
@@ -49,41 +74,62 @@
     "links": []
   },
   {
+    "id": "biz-markie",
     "name": "Biz Markie",
+    "illustrations": [
+      {"src":"illustrations/biz-markie/biz-markie.svg","width":420,"height":158,"view":"Corps entier, de face","alt":"Saute bras levé, balaie ce bras en diagonale et remonte les épaules à la réception. Alterne les côtés."}
+    ],
     "aliases": [],
     "description": "Balancer le corps latéralement en laissant une jambe se tendre et revenir avec le rebond.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "fila",
     "name": "Fila",
+    "illustrations": [
+      {"src":"illustrations/fila/fila.svg","width":440,"height":176,"view":"Vue de profil","alt":"Face à droite, avance le pied gauche et laisse descendre le bras droit. Recule sur le pied droit, fais un petit saut et frappe des mains au-dessus de la tête."}
+    ],
     "aliases": ["Rambo","The Fila"],
     "description": "Croiser une jambe devant l’autre, ouvrir, puis répéter en changeant de côté.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "monastery",
     "name": "Monastery",
+    "illustrations": [
+      {"src":"illustrations/monastery/monastery-monestary.svg","width":420,"height":155,"view":"Corps entier de face, en miroir","alt":"Deux dessins de face : pas de côté avec genou du pied touché tourné vers l’intérieur, bras et épaule accompagnant, puis mouvement inversé."}
+    ],
     "aliases": ["Monestary"],
     "description": "Ouvrir alternativement les genoux vers l’extérieur avec un balancement latéral du bassin.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "party-machine",
     "name": "Party Machine",
+    "illustrations": [
+      {"src":"illustrations/party-machine/party-machine.svg","width":500,"height":224,"view":"Jambes de face, en miroir","alt":"Saute sur le pied droit, le gauche plié derrière. Saute vers la droite en lançant le gauche sur le côté. Inverse les deux appuis de l’autre côté."}
+    ],
     "aliases": [],
     "description": "Sauter d’un côté à l’autre, genoux pliés, en accompagnant le déplacement avec les bras.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "harlem-shake",
     "name": "Harlem Shake",
+    "illustrations": [
+      {"src":"illustrations/harlem-shake/harlem-shake.svg","width":420,"height":155,"view":"Épaules et buste","alt":"Une épaule avance pendant que l’autre recule. Inverse rapidement et laisse les bras suivre le buste."}
+    ],
     "aliases": ["Harlem Shake original"],
     "description": "Enchaîner de petits pas pendant que les épaules et le haut du corps tremblent de façon relâchée.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "pepper-seed",
     "name": "Pepper Seed",
     "aliases": [],
     "description": "Rebondir en transférant le poids d’une jambe à l’autre, avec un mouvement de bassin et des bras relâchés.",
@@ -91,6 +137,7 @@
     "links": []
   },
   {
+    "id": "criss-cross",
     "name": "Criss Cross",
     "aliases": [],
     "description": "Sauter en croisant les jambes, puis sauter de nouveau pour les rouvrir.",
@@ -98,6 +145,7 @@
     "links": []
   },
   {
+    "id": "cross-step",
     "name": "Cross Step",
     "aliases": [],
     "description": "Taper à gauche avec le pied droit en le croisant devant le pied gauche, taper à droite avec le même pied, puis ramener le pied droit au centre.",
@@ -105,20 +153,29 @@
     "links": []
   },
   {
+    "id": "chicken-noodle-soup",
     "name": "Chicken Noodle Soup",
+    "illustrations": [
+      {"src":"illustrations/chicken-noodle-soup/chicken-noodle-soup.svg","width":420,"height":160,"view":"De face, en alternance","alt":"Trois phases du Chicken Noodle Soup : pied droit lancé de côté et poings bas, poignets croisés devant le corps, puis pied gauche lancé de côté."}
+    ],
     "aliases": [],
     "description": "Faire glisser un pied vers l’arrière pendant que l’autre jambe rebondit, puis alterner.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "two-step",
     "name": "Two Step",
+    "illustrations": [
+      {"src":"illustrations/two-step/two-step.svg","width":280,"height":246,"view":"Pieds vus de face, en miroir","alt":"Fais un pas à droite et ramène le pied gauche. Fais un pas à gauche et ramène le pied droit."}
+    ],
     "aliases": ["2-step"],
     "description": "Faire un pas sur le côté, rapprocher l’autre pied, puis recommencer dans la direction opposée.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "heel-toe",
     "name": "Heel Toe",
     "aliases": [],
     "description": "Pivoter sur le talon d’un pied et la pointe de l’autre pour orienter les jambes latéralement.",
@@ -126,6 +183,7 @@
     "links": []
   },
   {
+    "id": "kick-ball-change",
     "name": "Kick Ball Change",
     "aliases": [],
     "description": "Donner un petit coup de pied, poser brièvement ce pied sur sa pointe, puis transférer le poids sur l’autre pied.",
@@ -133,6 +191,7 @@
     "links": []
   },
   {
+    "id": "pas-de-bourree",
     "name": "Pas de bourrée (Grapevine)",
     "aliases": [],
     "description": "Croiser le pied droit derrière le pied gauche, décroiser en ouvrant le pied gauche sur le côté, puis taper avec le pied droit.",
@@ -140,6 +199,7 @@
     "links": []
   },
   {
+    "id": "bounce",
     "name": "Bounce",
     "aliases": [],
     "description": "Plier et détendre les genoux en rythme afin de créer un rebond continu dans tout le corps.",
@@ -147,6 +207,7 @@
     "links": []
   },
   {
+    "id": "moonwalk",
     "name": "Moonwalk",
     "aliases": [],
     "description": "Faire glisser un pied vers l’arrière pendant que l’autre reste sur la pointe, puis alterner les appuis.",
@@ -154,6 +215,7 @@
     "links": []
   },
   {
+    "id": "wave",
     "name": "Wave",
     "aliases": [],
     "description": "Faire circuler une ondulation d’une main à l’autre en passant par les bras, les épaules et le buste.",
@@ -161,13 +223,18 @@
     "links": []
   },
   {
+    "id": "patty-duke",
     "name": "Patty Duke",
+    "illustrations": [
+      {"src":"illustrations/patty-duke/patty-duke.svg","width":450,"height":170,"view":"Vue de trois quarts","alt":"Pointe devant. Petit saut sur le pied arrière avec un balancement du bras, main ouverte. Pivote et fais de même de l’autre côté."}
+    ],
     "aliases": [],
     "description": "Taper de la pointe devant, faire un petit saut sur la jambe d’appui en balançant un bras, puis changer de côté.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "skate",
     "name": "Skate",
     "aliases": [],
     "description": "Glisser alternativement les pieds en diagonale comme pour patiner, en transférant le poids d’un côté à l’autre.",
@@ -175,6 +242,7 @@
     "links": []
   },
   {
+    "id": "kick-back",
     "name": "Kick Back",
     "aliases": [],
     "description": "Donner un coup de pied vers l’arrière en gardant le rebond, puis changer de jambe.",
@@ -182,6 +250,7 @@
     "links": []
   },
   {
+    "id": "barbie",
     "name": "Barbie",
     "aliases": [],
     "description": "Description à préciser.",
@@ -189,6 +258,7 @@
     "links": []
   },
   {
+    "id": "janet-jackson",
     "name": "Janet Jackson",
     "aliases": [],
     "description": "Faire un pas latéral pendant que les mains partent dans la direction opposée, puis inverser.",
@@ -196,13 +266,18 @@
     "links": []
   },
   {
+    "id": "cabbage-patch",
     "name": "Cabbage Patch",
+    "illustrations": [
+      {"src":"illustrations/cabbage-patch/cabbage-patch.svg","width":420,"height":182,"view":"Bras vus de dessus","alt":"Les deux poings dessinent ensemble un cercle horizontal, de droite à devant puis à gauche avant de revenir près du buste."}
+    ],
     "aliases": [],
     "description": "Faire tourner les poings ensemble devant le buste tout en accompagnant le cercle avec les hanches et le rebond.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "bobby-brown",
     "name": "Bobby Brown",
     "aliases": [],
     "description": "Description à préciser.",
@@ -210,6 +285,7 @@
     "links": []
   },
   {
+    "id": "step-touch",
     "name": "Step Touch",
     "aliases": [],
     "description": "Faire un pas sur le côté, toucher le sol près du pied d’appui avec l’autre pied, puis inverser.",
@@ -217,13 +293,18 @@
     "links": []
   },
   {
+    "id": "smurf",
     "name": "Smurf",
+    "illustrations": [
+      {"src":"illustrations/smurf/smurf.svg","width":420,"height":168,"view":"Vue de face","alt":"De face, fléchis légèrement les genoux sur le temps. Un bras plié passe devant le buste, puis l’autre prend le relais. Les pieds restent presque en place."}
+    ],
     "aliases": ["The Smurf","Old School Smurf"],
     "description": "Fléchir les genoux sur le rebond en faisant passer alternativement les bras pliés devant le buste.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
+    "id": "shamrock",
     "name": "Shamrock",
     "aliases": [],
     "description": "Description à préciser.",

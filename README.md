@@ -6,7 +6,15 @@ Le répertoire sert d’abord à l’entraînement personnel de son créateur. I
 
 ## Consulter et partager
 
-Ouvre `index.html` dans un navigateur moderne. Le site fonctionne sans serveur ni installation. Utilise la recherche pour retrouver un pas par son nom ou un alias renseigné. Les polices externes et les éventuels liens vidéo nécessitent une connexion.
+Sous Windows, double-clique sur [Ouvrir-HipHopSteps.cmd](Ouvrir-HipHopSteps.cmd). Avec Python 3, le lanceur démarre le site et l’ouvre dans ton navigateur. Garde la fenêtre du lanceur ouverte pendant la consultation.
+
+Tu peux aussi démarrer le site depuis le dossier du projet.
+
+```powershell
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Avec cette commande, ouvre [le site local](http://127.0.0.1:8000/). Dans les deux cas, le navigateur charge automatiquement `HipHopStepsList.json` par HTTP. Si tu ouvres directement `index.html`, sélectionne le JSON à la demande du navigateur. La recherche accepte le nom d’un pas et ses alias. Les polices externes et les liens vidéo nécessitent une connexion.
 
 Pour partager le site, choisis d’abord si le lien doit être public ou réservé au groupe, puis retiens un hébergement adapté à cette visibilité.
 
