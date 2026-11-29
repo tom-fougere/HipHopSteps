@@ -1,0 +1,20 @@
+{
+  "view": "De face, en miroir",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Pas à droite, bras à gauche",
+      "alt": "Pas à droite, bras à gauche."
+    },
+    {
+      "file": "02.svg",
+      "title": "Rapproche et ramène les bras",
+      "alt": "Rapproche et ramène les bras."
+    },
+    {
+      "file": "03.svg",
+      "title": "Pas à gauche, bras à droite",
+      "alt": "Pas à gauche, bras à droite."
+    }
+  ]
+}

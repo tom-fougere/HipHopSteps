@@ -1,0 +1,21 @@
+{
+  "view": "Épaules et buste",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Avance une épaule",
+      "alt": "Avance une épaule."
+    },
+    {
+      "file": "02.svg",
+      "title": "Inverse sur le rebond",
+      "alt": "Inverse sur le rebond."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Accent vers l’avant",
+      "color": "#af3e1d"
+    }
+  ]
+}

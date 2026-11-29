@@ -37,6 +37,7 @@
   },
   {
     "id": "steve-martin",
+    "sequence": "illustrations/steve-martin/illustration.json",
     "name": "Steve Martin",
     "illustrations": [
       {"src":"illustrations/steve-martin/steve-martin.svg","width":540,"height":214,"view":"Profil et demi-tour","alt":"Ramène le talon gauche derrière, monte le genou droit devant, puis ramène à nouveau le talon gauche derrière. Pivote pour monter le genou gauche devant, puis inverse."}
@@ -48,6 +49,7 @@
   },
   {
     "id": "bart-simpson",
+    "sequence": "illustrations/bart-simpson/illustration.json",
     "name": "Bart Simpson",
     "illustrations": [
       {"src":"illustrations/bart-simpson/bart-simpson.svg","width":540,"height":225,"view":"De face, en miroir","alt":"Fais un pas à droite, genoux souples et bras vers la gauche. Rapproche les pieds et ramène les bras. Repars vers la gauche, bras vers la droite."}
@@ -59,6 +61,7 @@
   },
   {
     "id": "happy-feet",
+    "sequence": "illustrations/happy-feet/illustration.json",
     "name": "Happy Feet",
     "illustrations": [
       {"src":"illustrations/happy-feet/happy-feet.svg","width":420,"height":152,"view":"Pieds vus de dessus","alt":"Pivote à droite en gardant la pointe gauche et le talon droit fixes. Reviens à plat, puis pivote à gauche autour du talon gauche et de la pointe droite."}
@@ -70,6 +73,7 @@
   },
   {
     "id": "robocop",
+    "sequence": "illustrations/robocop/illustration.json",
     "name": "Robocop",
     "aliases": [],
     "description": "Avancer latéralement avec des mouvements de bras angulaires et mécaniques.",
@@ -78,6 +82,7 @@
   },
   {
     "id": "biz-markie",
+    "sequence": "illustrations/biz-markie/illustration.json",
     "name": "Biz Markie",
     "illustrations": [
       {"src":"illustrations/biz-markie/biz-markie.svg","width":420,"height":158,"view":"Corps entier, de face","alt":"Saute bras levé, balaie ce bras en diagonale et remonte les épaules à la réception. Alterne les côtés."}
@@ -89,6 +94,7 @@
   },
   {
     "id": "fila",
+    "sequence": "illustrations/fila/illustration.json",
     "name": "Fila",
     "illustrations": [
       {"src":"illustrations/fila/fila.svg","width":440,"height":176,"view":"Vue de profil","alt":"Face à droite, avance le pied gauche et laisse descendre le bras droit. Recule sur le pied droit, fais un petit saut et frappe des mains au-dessus de la tête."}
@@ -100,6 +106,7 @@
   },
   {
     "id": "monastery",
+    "sequence": "illustrations/monastery/illustration.json",
     "name": "Monastery",
     "illustrations": [
       {"src":"illustrations/monastery/monastery-monestary.svg","width":420,"height":155,"view":"Corps entier de face, en miroir","alt":"Deux dessins de face : pas de côté avec genou du pied touché tourné vers l’intérieur, bras et épaule accompagnant, puis mouvement inversé."}
@@ -111,6 +118,7 @@
   },
   {
     "id": "party-machine",
+    "sequence": "illustrations/party-machine/illustration.json",
     "name": "Party Machine",
     "illustrations": [
       {"src":"illustrations/party-machine/party-machine.svg","width":500,"height":224,"view":"Jambes de face, en miroir","alt":"Saute sur le pied droit, le gauche plié derrière. Saute vers la droite en lançant le gauche sur le côté. Inverse les deux appuis de l’autre côté."}
@@ -122,6 +130,7 @@
   },
   {
     "id": "harlem-shake",
+    "sequence": "illustrations/harlem-shake/illustration.json",
     "name": "Harlem Shake",
     "illustrations": [
       {"src":"illustrations/harlem-shake/harlem-shake.svg","width":420,"height":155,"view":"Épaules et buste","alt":"Une épaule avance pendant que l’autre recule. Inverse rapidement et laisse les bras suivre le buste."}
@@ -133,6 +142,7 @@
   },
   {
     "id": "pepper-seed",
+    "sequence": "illustrations/pepper-seed/illustration.json",
     "name": "Pepper Seed",
     "aliases": [],
     "description": "Rebondir en transférant le poids d’une jambe à l’autre, avec un mouvement de bassin et des bras relâchés.",

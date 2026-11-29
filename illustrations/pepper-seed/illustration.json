@@ -1,0 +1,22 @@
+{
+  "view": "De face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Pas à gauche, rebond",
+      "alt": "Pas à gauche, rebond."
+    },
+    {
+      "file": "02.svg",
+      "title": "Reviens au centre",
+      "alt": "Reviens au centre."
+    },
+    {
+      "file": "03.svg",
+      "title": "Pas à droite, rebond",
+      "alt": "Pas à droite, rebond."
+    }
+  ],
+  "note": "Alterne en gardant le rebond.",
+  "source": "https://www.youtube.com/watch?v=4gtZYnX8fas"
+}

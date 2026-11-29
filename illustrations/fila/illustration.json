@@ -1,0 +1,15 @@
+{
+  "view": "Vue de profil",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Avance, bras droit bas",
+      "alt": "Avance, bras droit bas."
+    },
+    {
+      "file": "02.svg",
+      "title": "Recule, saute et frappe",
+      "alt": "Recule, saute et frappe."
+    }
+  ]
+}

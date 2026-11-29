@@ -1,0 +1,15 @@
+{
+  "view": "Corps entier de face, en miroir",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Pas, touche, genou rentré",
+      "alt": "Pas, touche, genou rentré."
+    },
+    {
+      "file": "02.svg",
+      "title": "Inverse le côté",
+      "alt": "Inverse le côté."
+    }
+  ]
+}

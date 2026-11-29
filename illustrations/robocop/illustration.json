@@ -1,0 +1,22 @@
+{
+  "view": "De face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Incline les bras à gauche",
+      "alt": "Incline les bras à gauche."
+    },
+    {
+      "file": "02.svg",
+      "title": "Redresse les bras",
+      "alt": "Redresse les bras."
+    },
+    {
+      "file": "03.svg",
+      "title": "Incline les bras à droite",
+      "alt": "Incline les bras à droite."
+    }
+  ],
+  "note": "Alterne en gardant le rebond.",
+  "source": "https://howcast.com/videos/505185-how-to-do-the-robocop-hip-hop-dancing/"
+}

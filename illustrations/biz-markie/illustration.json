@@ -1,0 +1,20 @@
+{
+  "view": "Corps entier, de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Saute, bras haut",
+      "alt": "Saute, bras haut."
+    },
+    {
+      "file": "02.svg",
+      "title": "Balaie en diagonale",
+      "alt": "Balaie en diagonale."
+    },
+    {
+      "file": "03.svg",
+      "title": "Pose, épaules hautes",
+      "alt": "Pose, épaules hautes."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "view": "Pieds vus de dessus",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Pieds à plat",
+      "alt": "Pieds à plat."
+    },
+    {
+      "file": "02.svg",
+      "title": "Pivote à droite",
+      "alt": "Pivote à droite."
+    },
+    {
+      "file": "03.svg",
+      "title": "Pivote à gauche",
+      "alt": "Pivote à gauche."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Appui pointe",
+      "color": "#185771"
+    },
+    {
+      "label": "Appui talon",
+      "color": "#af3e1d"
+    }
+  ]
+}

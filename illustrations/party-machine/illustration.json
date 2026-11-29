@@ -1,0 +1,39 @@
+{
+  "view": "Jambes de face, en miroir",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Gauche derrière",
+      "alt": "Gauche derrière."
+    },
+    {
+      "file": "02.svg",
+      "title": "Lance à gauche",
+      "alt": "Lance à gauche."
+    },
+    {
+      "file": "03.svg",
+      "title": "Droit derrière",
+      "alt": "Droit derrière."
+    },
+    {
+      "file": "04.svg",
+      "title": "Lance à droite",
+      "alt": "Lance à droite."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Jambe droite",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Sens du saut",
+      "color": "#222323"
+    }
+  ]
+}

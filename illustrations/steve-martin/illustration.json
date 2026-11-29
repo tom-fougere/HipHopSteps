@@ -1,0 +1,36 @@
+{
+  "view": "Profil et demi-tour",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Talon gauche derrière",
+      "alt": "Talon gauche derrière."
+    },
+    {
+      "file": "02.svg",
+      "title": "Genou droit devant",
+      "alt": "Genou droit devant."
+    },
+    {
+      "file": "03.svg",
+      "title": "Talon gauche derrière",
+      "alt": "Talon gauche derrière."
+    },
+    {
+      "file": "04.svg",
+      "title": "Demi-tour, genou gauche",
+      "alt": "Demi-tour, genou gauche."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe gauche",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Jambe droite",
+      "color": "#185771"
+    }
+  ],
+  "note": "Puis inverse les côtés."
+}
