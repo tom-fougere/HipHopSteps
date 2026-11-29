@@ -3,6 +3,7 @@ const search = document.querySelector('#search');
 const styleFilter = document.querySelector('#style-filter');
 const empty = document.querySelector('#empty-state');
 const count = document.querySelector('#step-count');
+const selectedStyles = new Set();
 
 function escapeHtml(value) {
   const entities = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -25,7 +26,8 @@ function renderLinks(links) {
 }
 
 function render(steps) {
-  const visible = steps.filter(step => matchesStep(step, search.value, styleFilter.value));
+  const visible = steps.filter(step => matchesStep(step, search.value, '')
+    && (!selectedStyles.size || step.styles.some(style => selectedStyles.has(style))));
 
   list.innerHTML = visible.map(step => `<article class="step-row${step.illustrations?.length ? '' : ' step-row-without-illustration'}" aria-labelledby="${escapeHtml(step.id)}-name">
     <div class="step-info">
@@ -54,10 +56,22 @@ function showCatalog(steps) {
 
   const styles = [...new Set(steps.flatMap(step => step.styles))].sort((a, b) => a.localeCompare(b, 'fr'));
   const update = () => render(steps);
+  for (const style of styles) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'style-filter-button';
+    button.textContent = style;
+    button.setAttribute('aria-pressed', 'false');
+    button.addEventListener('click', () => {
+      if (selectedStyles.has(style)) selectedStyles.delete(style);
+      else selectedStyles.add(style);
+      button.setAttribute('aria-pressed', String(selectedStyles.has(style)));
+      update();
+    });
+    styleFilter.append(button);
+  }
   update();
-  for (const style of styles) styleFilter.add(new Option(style));
   search.addEventListener('input', update);
-  styleFilter.addEventListener('change', update);
   document.addEventListener('keydown', event => {
     if (event.key === '/' && document.activeElement !== search && !['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) {
       event.preventDefault();

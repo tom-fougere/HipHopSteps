@@ -6,7 +6,7 @@
     <meta name="theme-color" content="#f7f3eb">
     <meta name="description" content="Un répertoire de pas hip-hop pour retrouver et pratiquer les mouvements.">
     <title>Steps — Répertoire de danse</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
     <script src="filters.js" defer></script>
     <script src="app.js" defer></script>
   </head>
@@ -32,9 +32,9 @@
             <input id="search" type="search" placeholder="Chercher un pas…" autocomplete="off">
             <kbd>/</kbd>
           </label>
-          <label class="style-filter">Style
-            <select id="style-filter"><option value="">Tous les styles</option></select>
-          </label>
+          <div class="style-filter">
+            <div id="style-filter" class="style-filter-buttons" role="group" aria-label="Filtrer par style"></div>
+          </div>
         </div>
 
         <div class="catalog-heading" aria-hidden="true"><span>LE PAS</span><span>LA FIGURE</span><span>LE MOUVEMENT</span><span>LES LIENS</span></div>

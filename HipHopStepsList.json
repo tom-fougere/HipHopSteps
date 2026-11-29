@@ -211,7 +211,7 @@
     "name": "Moonwalk",
     "aliases": [],
     "description": "Faire glisser un pied vers l’arrière pendant que l’autre reste sur la pointe, puis alterner les appuis.",
-    "styles": ["Newstyle"],
+    "styles": ["Pop"],
     "links": []
   },
   {
@@ -219,7 +219,7 @@
     "name": "Wave",
     "aliases": [],
     "description": "Faire circuler une ondulation d’une main à l’autre en passant par les bras, les épaules et le buste.",
-    "styles": ["Newstyle"],
+    "styles": ["Pop"],
     "links": []
   },
   {
