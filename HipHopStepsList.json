@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Running Man",
+    "aliases": ["Running Man Step"],
+    "description": "Alterner les genoux levés en faisant glisser vers l’arrière le pied opposé.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Roger Rabbit",
+    "aliases": [],
+    "description": "Envoyer une jambe pliée vers l’arrière, puis ramener les pieds ensemble avec un rebond.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Reebok",
+    "aliases": [],
+    "description": "Ouvrir une jambe sur le côté, la croiser derrière l’autre, puis changer de direction.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Steve Martin",
+    "aliases": [],
+    "description": "Croiser et décroiser les jambes latéralement en balançant les bras dans la direction opposée.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Bart Simpson",
+    "aliases": ["Bart"],
+    "description": "Faire un pas latéral tout en tirant les bras pliés d’un côté du corps.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Happy Feet",
+    "aliases": [],
+    "description": "Faire pivoter simultanément les talons et les pointes pour déplacer les pieds d’un côté à l’autre.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Robocop",
+    "aliases": [],
+    "description": "Avancer latéralement avec des mouvements de bras angulaires et mécaniques.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Biz Markie",
+    "aliases": [],
+    "description": "Balancer le corps latéralement en laissant une jambe se tendre et revenir avec le rebond.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Fila",
+    "aliases": ["Rambo","The Fila"],
+    "description": "Croiser une jambe devant l’autre, ouvrir, puis répéter en changeant de côté.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Monastery",
+    "aliases": ["Monestary"],
+    "description": "Ouvrir alternativement les genoux vers l’extérieur avec un balancement latéral du bassin.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Party Machine",
+    "aliases": [],
+    "description": "Sauter d’un côté à l’autre, genoux pliés, en accompagnant le déplacement avec les bras.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Harlem Shake",
+    "aliases": ["Harlem Shake original"],
+    "description": "Enchaîner de petits pas pendant que les épaules et le haut du corps tremblent de façon relâchée.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Pepper Seed",
+    "aliases": [],
+    "description": "Rebondir en transférant le poids d’une jambe à l’autre, avec un mouvement de bassin et des bras relâchés.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Criss Cross",
+    "aliases": [],
+    "description": "Sauter en croisant les jambes, puis sauter de nouveau pour les rouvrir.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Cross Step",
+    "aliases": [],
+    "description": "Taper à gauche avec le pied droit en le croisant devant le pied gauche, taper à droite avec le même pied, puis ramener le pied droit au centre.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Chicken Noodle Soup",
+    "aliases": [],
+    "description": "Faire glisser un pied vers l’arrière pendant que l’autre jambe rebondit, puis alterner.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Two Step",
+    "aliases": ["2-step"],
+    "description": "Faire un pas sur le côté, rapprocher l’autre pied, puis recommencer dans la direction opposée.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Heel Toe",
+    "aliases": [],
+    "description": "Pivoter sur le talon d’un pied et la pointe de l’autre pour orienter les jambes latéralement.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Kick Ball Change",
+    "aliases": [],
+    "description": "Donner un petit coup de pied, poser brièvement ce pied sur sa pointe, puis transférer le poids sur l’autre pied.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Pas de bourrée (Grapevine)",
+    "aliases": [],
+    "description": "Croiser le pied droit derrière le pied gauche, décroiser en ouvrant le pied gauche sur le côté, puis taper avec le pied droit.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Bounce",
+    "aliases": [],
+    "description": "Plier et détendre les genoux en rythme afin de créer un rebond continu dans tout le corps.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Moonwalk",
+    "aliases": [],
+    "description": "Faire glisser un pied vers l’arrière pendant que l’autre reste sur la pointe, puis alterner les appuis.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Wave",
+    "aliases": [],
+    "description": "Faire circuler une ondulation d’une main à l’autre en passant par les bras, les épaules et le buste.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Patty Duke",
+    "aliases": [],
+    "description": "Taper de la pointe devant, faire un petit saut sur la jambe d’appui en balançant un bras, puis changer de côté.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Skate",
+    "aliases": [],
+    "description": "Glisser alternativement les pieds en diagonale comme pour patiner, en transférant le poids d’un côté à l’autre.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Kick Back",
+    "aliases": [],
+    "description": "Donner un coup de pied vers l’arrière en gardant le rebond, puis changer de jambe.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Barbie",
+    "aliases": [],
+    "description": "Description à préciser.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Janet Jackson",
+    "aliases": [],
+    "description": "Faire un pas latéral pendant que les mains partent dans la direction opposée, puis inverser.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Cabbage Patch",
+    "aliases": [],
+    "description": "Faire tourner les poings ensemble devant le buste tout en accompagnant le cercle avec les hanches et le rebond.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Bobby Brown",
+    "aliases": [],
+    "description": "Description à préciser.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Step Touch",
+    "aliases": [],
+    "description": "Faire un pas sur le côté, toucher le sol près du pied d’appui avec l’autre pied, puis inverser.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Smurf",
+    "aliases": ["The Smurf","Old School Smurf"],
+    "description": "Fléchir les genoux sur le rebond en faisant passer alternativement les bras pliés devant le buste.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "name": "Shamrock",
+    "aliases": [],
+    "description": "Description à préciser.",
+    "styles": ["Newstyle"],
+    "links": []
+  }
+]
