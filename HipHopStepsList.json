@@ -43,7 +43,7 @@
       {"src":"illustrations/steve-martin/steve-martin.svg","width":540,"height":214,"view":"Profil et demi-tour","alt":"Ramène le talon gauche derrière, monte le genou droit devant, puis ramène à nouveau le talon gauche derrière. Pivote pour monter le genou gauche devant, puis inverse."}
     ],
     "aliases": [],
-    "description": "Croiser et décroiser les jambes latéralement en balançant les bras dans la direction opposée.",
+    "description": "Alterne talon derrière et genou devant, puis fais un demi-tour pour inverser les jambes.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -55,7 +55,7 @@
       {"src":"illustrations/bart-simpson/bart-simpson.svg","width":540,"height":225,"view":"De face, en miroir","alt":"Fais un pas à droite, genoux souples et bras vers la gauche. Rapproche les pieds et ramène les bras. Repars vers la gauche, bras vers la droite."}
     ],
     "aliases": ["Bart"],
-    "description": "Faire un pas latéral tout en tirant les bras pliés d’un côté du corps.",
+    "description": "Sur un rebond, fais un pas latéral et glisse l’autre pied pour le rejoindre, les bras vers le côté opposé.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -67,7 +67,7 @@
       {"src":"illustrations/happy-feet/happy-feet.svg","width":420,"height":152,"view":"Pieds vus de dessus","alt":"Pivote à droite en gardant la pointe gauche et le talon droit fixes. Reviens à plat, puis pivote à gauche autour du talon gauche et de la pointe droite."}
     ],
     "aliases": [],
-    "description": "Faire pivoter simultanément les talons et les pointes pour déplacer les pieds d’un côté à l’autre.",
+    "description": "Pivote sur la pointe gauche et le talon droit, reviens pieds à plat, puis inverse les appuis.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -76,7 +76,7 @@
     "sequence": "illustrations/robocop/illustration.json",
     "name": "Robocop",
     "aliases": [],
-    "description": "Avancer latéralement avec des mouvements de bras angulaires et mécaniques.",
+    "description": "Genoux souples, forme un cadre avec les bras, incline-le puis redresse-le sur le rebond.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -88,7 +88,7 @@
       {"src":"illustrations/biz-markie/biz-markie.svg","width":420,"height":158,"view":"Corps entier, de face","alt":"Saute bras levé, balaie ce bras en diagonale et remonte les épaules à la réception. Alterne les côtés."}
     ],
     "aliases": [],
-    "description": "Balancer le corps latéralement en laissant une jambe se tendre et revenir avec le rebond.",
+    "description": "Saute bras levé, balaie-le en diagonale devant le buste, puis relève les épaules à la réception.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -100,7 +100,7 @@
       {"src":"illustrations/fila/fila.svg","width":440,"height":176,"view":"Vue de profil","alt":"Face à droite, avance le pied gauche et laisse descendre le bras droit. Recule sur le pied droit, fais un petit saut et frappe des mains au-dessus de la tête."}
     ],
     "aliases": ["Rambo","The Fila"],
-    "description": "Croiser une jambe devant l’autre, ouvrir, puis répéter en changeant de côté.",
+    "description": "Avance le pied gauche, reviens sur le droit puis saute légèrement en frappant des mains au-dessus de la tête.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -112,7 +112,7 @@
       {"src":"illustrations/monastery/monastery-monestary.svg","width":420,"height":155,"view":"Corps entier de face, en miroir","alt":"Deux dessins de face : pas de côté avec genou du pied touché tourné vers l’intérieur, bras et épaule accompagnant, puis mouvement inversé."}
     ],
     "aliases": ["Monestary"],
-    "description": "Ouvrir alternativement les genoux vers l’extérieur avec un balancement latéral du bassin.",
+    "description": "Sur un pas de côté rebondi, touche avec l’autre pied en rentrant le genou, puis inverse.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -124,7 +124,7 @@
       {"src":"illustrations/party-machine/party-machine.svg","width":500,"height":224,"view":"Jambes de face, en miroir","alt":"Saute sur le pied droit, le gauche plié derrière. Saute vers la droite en lançant le gauche sur le côté. Inverse les deux appuis de l’autre côté."}
     ],
     "aliases": [],
-    "description": "Sauter d’un côté à l’autre, genoux pliés, en accompagnant le déplacement avec les bras.",
+    "description": "Replie la jambe libre derrière, saute de côté et lance-la latéralement, puis inverse les appuis.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -136,7 +136,7 @@
       {"src":"illustrations/harlem-shake/harlem-shake.svg","width":420,"height":155,"view":"Épaules et buste","alt":"Une épaule avance pendant que l’autre recule. Inverse rapidement et laisse les bras suivre le buste."}
     ],
     "aliases": ["Harlem Shake original"],
-    "description": "Enchaîner de petits pas pendant que les épaules et le haut du corps tremblent de façon relâchée.",
+    "description": "Sur un petit rebond, alterne les épaules vers l’avant en laissant les bras suivre le buste.",
     "styles": ["Newstyle"],
     "links": []
   },
@@ -145,7 +145,7 @@
     "sequence": "illustrations/pepper-seed/illustration.json",
     "name": "Pepper Seed",
     "aliases": [],
-    "description": "Rebondir en transférant le poids d’une jambe à l’autre, avec un mouvement de bassin et des bras relâchés.",
+    "description": "Rebondis en passant d’un appui à l’autre, avec les bras relâchés et un accent de l’épaule opposée.",
     "styles": ["Newstyle"],
     "links": []
   },

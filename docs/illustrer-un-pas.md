@@ -39,3 +39,5 @@ Lors de la conversion d’un SVG composite, relève tous les textes et repères 
 ```
 
 Une fois la séquence intégrée au site, vérifie que l’ordre des images, les titres, les repères, la légende et la consigne finale transmettent toujours le mouvement d’origine. Le catalogue référence le fichier de description dans `sequence`. Le site charge sa vue, ses imagettes, titres, repères, textes alternatifs, légende et consigne finale.
+
+Demande aussi à l’agent spécialisé jouant le rôle d’un professeur de hip-hop expérimenté et pédagogue de vérifier chaque illustration et chaque légende par rapport aux sources et au geste distinctif. Corrige les imprécisions avant la relecture avec le propriétaire.

@@ -1,22 +1,26 @@
 {
-  "view": "De face",
+  "view": "De face, en miroir",
   "frames": [
     {
       "file": "01.svg",
-      "title": "Pas à gauche, rebond",
-      "alt": "Pas à gauche, rebond."
+      "title": "Pas à gauche, épaule droite",
+      "alt": "Fais un pas à gauche et avance l’épaule droite sur le rebond."
     },
     {
       "file": "02.svg",
-      "title": "Reviens au centre",
-      "alt": "Reviens au centre."
+      "title": "Rebond au centre",
+      "alt": "Reviens au centre, genoux souples et bras relâchés."
     },
     {
       "file": "03.svg",
-      "title": "Pas à droite, rebond",
-      "alt": "Pas à droite, rebond."
+      "title": "Pas à droite, épaule gauche",
+      "alt": "Fais un pas à droite et avance l’épaule gauche sur le rebond."
     }
   ],
-  "note": "Alterne en gardant le rebond.",
+  "legend": [
+    { "label": "Pied d’appui", "color": "#185771" },
+    { "label": "Épaule en avant", "color": "#af3e1d" }
+  ],
+  "note": "Alterne sur le rebond.",
   "source": "https://www.youtube.com/watch?v=4gtZYnX8fas"
 }

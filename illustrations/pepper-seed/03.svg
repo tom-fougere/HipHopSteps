@@ -1,3 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 130">
-  <g transform="translate(83 20)" fill="none" stroke="#222323" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cy="10" r="9"/><path d="M0 19l6.5 32M-18 29l-7 19 8 10M18 29l7 19-8 10M6.5 51l-20 22-4 24h-9M6.5 51l20 22 4 24h9"/><circle cx="-18" cy="29" r="4" fill="#af3e1d" stroke="none"/></g><path d="M20 119h100" fill="none" stroke="#c1bbae"/>
+  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 6 4 1 7" fill="none" stroke="#af3e1d" stroke-width="1.5"/></marker></defs>
+  <g transform="translate(140 0) scale(-1 1)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#222323" stroke-width="4">
+      <circle cx="79" cy="22" r="9"/><path d="M79 31 82 69M62 45 98 40M62 45 52 62 59 72M98 40 108 58 101 69"/>
+      <path d="M82 69 65 91 56 110h-9"/>
+    </g>
+    <path d="M82 69 98 87 110 110h10" stroke="#185771" stroke-width="4"/>
+    <path d="M62 30q-8 3-8 10" stroke="#af3e1d" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M20 113h105" stroke="#c1bbae"/>
+    <circle cx="62" cy="45" r="4" fill="#af3e1d" stroke="none"/>
+  </g>
 </svg>

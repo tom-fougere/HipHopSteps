@@ -42,7 +42,7 @@ function render(steps) {
   const visible = steps.filter(step => matchesStep(step, search.value, '')
     && (!selectedStyles.size || step.styles.some(style => selectedStyles.has(style))));
 
-  list.innerHTML = visible.map(step => `<article class="step-row${step.illustrations?.length ? '' : ' step-row-without-illustration'}" aria-labelledby="${escapeHtml(step.id)}-name">
+  list.innerHTML = visible.map(step => `<article class="step-row${step.sequenceData || step.illustrations?.length ? '' : ' step-row-without-illustration'}" aria-labelledby="${escapeHtml(step.id)}-name">
     <div class="step-info">
       <span class="step-number">${String(steps.indexOf(step) + 1).padStart(2, '0')} / ${String(steps.length).padStart(2, '0')}</span>
       <h2 id="${escapeHtml(step.id)}-name">${escapeHtml(step.name)}</h2>
