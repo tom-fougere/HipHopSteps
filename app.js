@@ -20,7 +20,7 @@ function renderIllustrations(illustrations) {
 
 function renderLinks(links) {
   return links.filter(link => /^https?:\/\//i.test(link)).map(link =>
-    `<br><a href="${escapeHtml(link)}">${escapeHtml(link)}</a>`
+    `<a href="${escapeHtml(link)}">${escapeHtml(link)}</a>`
   ).join('');
 }
 
@@ -34,7 +34,8 @@ function render(steps) {
       <div class="style-tags">${step.styles.map(style => `<span class="style-tag">${escapeHtml(style)}</span>`).join('')}</div>
     </div>
     ${renderIllustrations(step.illustrations ?? [])}
-    <p class="step-note">${escapeHtml(step.description)}${renderLinks(step.links ?? [])}</p>
+    <p class="step-note">${escapeHtml(step.description)}</p>
+    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [])}</div>
   </article>`).join('');
 
   count.textContent = `${visible.length} pas`;
