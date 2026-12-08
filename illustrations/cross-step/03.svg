@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 130">
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 8 5 1 9" fill="none" stroke="#af3e1d" stroke-width="2"/></marker></defs>
+  <path d="M105 65Q96 55 87 65" fill="none" stroke="#af3e1d" stroke-width="3" marker-end="url(#arrow)"/>
+  <ellipse cx="62" cy="90" rx="10" ry="19" fill="#dbe9ec" stroke="#185771" stroke-width="3"/>
+  <ellipse cx="88" cy="90" rx="10" ry="19" fill="#fae4da" stroke="#af3e1d" stroke-width="3"/>
+</svg>

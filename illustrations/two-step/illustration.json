@@ -1,0 +1,14 @@
+{
+  "view": "Pieds vus de face, en miroir",
+  "frames": [
+    { "file": "01.svg", "title": "Pas à droite", "alt": "Le pied droit se déplace sur le côté droit ; le pied gauche reste posé." },
+    { "file": "02.svg", "title": "Le gauche rejoint", "alt": "Le pied gauche rejoint le pied droit." },
+    { "file": "03.svg", "title": "Pas à gauche", "alt": "Le pied gauche se déplace sur le côté gauche ; le pied droit reste posé." },
+    { "file": "04.svg", "title": "Le droit rejoint", "alt": "Le pied droit rejoint le pied gauche." }
+  ],
+  "legend": [
+    { "label": "Pied qui bouge", "color": "#af3e1d" }
+  ],
+  "note": "Pointillés : position de départ.",
+  "source": "https://www.youtube.com/watch?v=xvmNPLFoDEc"
+}

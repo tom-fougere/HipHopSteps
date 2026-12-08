@@ -1,0 +1,14 @@
+{
+  "view": "De face, en miroir",
+  "frames": [
+    { "file": "01.svg", "title": "Pieds écartés", "alt": "Pieds écartés et genoux souples, prêt à sauter." },
+    { "file": "02.svg", "title": "Saute, croise les pieds", "alt": "Saute et réceptionne les pieds croisés, droit devant le gauche." },
+    { "file": "03.svg", "title": "Saute, rouvre les pieds", "alt": "Saute à nouveau pour rouvrir les pieds, puis recommence." }
+  ],
+  "legend": [
+    { "label": "Jambe droite", "color": "#af3e1d" },
+    { "label": "Jambe gauche", "color": "#185771" }
+  ],
+  "note": "Répète en gardant le rebond.",
+  "source": "https://www.331.cz/criss-cross-hip-hop-dance-tutorial/"
+}

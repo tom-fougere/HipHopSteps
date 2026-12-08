@@ -1,0 +1,11 @@
+{
+  "view": "Buste de face",
+  "frames": [
+    { "file": "01.svg", "title": "Lève les doigts", "alt": "Bras étendus sur les côtés, la vague part des doigts d’une main." },
+    { "file": "02.svg", "title": "Passe au poignet puis au coude", "alt": "La vague progresse du poignet vers le coude, qui se relève." },
+    { "file": "03.svg", "title": "Soulève l’épaule", "alt": "L’épaule du même côté se soulève pour poursuivre l’ondulation." },
+    { "file": "04.svg", "title": "Traverse vers l’autre main", "alt": "La vague traverse le buste puis passe dans le bras opposé jusqu’aux doigts." }
+  ],
+  "legend": [{ "label": "Point de passage", "color": "#af3e1d" }],
+  "source": "https://howcast.com/videos/505194-how-to-wave-hip-hop-dancing/"
+}

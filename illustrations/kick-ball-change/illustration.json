@@ -1,0 +1,13 @@
+{
+  "view": "Pieds vus de dessus",
+  "frames": [
+    { "file": "01.svg", "title": "Kick droit devant", "alt": "En appui sur le pied gauche, donne un petit coup de pied droit vers l’avant. Le pointillé indique sa position initiale." },
+    { "file": "02.svg", "title": "Pose l’avant du droit", "alt": "Pose brièvement l’avant du pied droit au sol et transfère brièvement le poids dessus." },
+    { "file": "03.svg", "title": "Transfère sur le gauche", "alt": "Replace le poids sur le pied gauche pour terminer le ball change." }
+  ],
+  "legend": [
+    { "label": "Pied qui agit", "color": "#af3e1d" },
+    { "label": "Appui", "color": "#185771" }
+  ],
+  "source": "https://eps-pedagogie.web.ac-grenoble.fr/sites/default/files/media-d7/media-fichiers/2019-07/pasdebase_definitions_step.pdf"
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110">
+  <defs><path id="shoe" d="M-8 12Q-10 12-10 6L-11-8Q-11-20-2-20H2Q11-20 11-8L10 6Q10 12 8 12Z"/></defs>
+  <use href="#shoe" x="45" y="85" fill="#fff" stroke="#222323" stroke-width="2"/>
+  <use href="#shoe" x="95" y="78" fill="#f3d0bd" stroke="#af3e1d" stroke-width="2"/>
+  <circle cx="95" cy="60" r="5" fill="#af3e1d"/>
+</svg>

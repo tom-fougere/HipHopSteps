@@ -1,0 +1,14 @@
+{
+  "view": "Pieds de profil, vers la droite",
+  "frames": [
+    { "file": "01.svg", "title": "Poids sur l’avant-pied", "alt": "Pied droit devant, talon levé et poids sur son avant-pied. Le pied gauche reste à plat derrière." },
+    { "file": "02.svg", "title": "Glisse le pied à plat", "alt": "Garde le poids sur l’avant-pied droit et glisse le pied gauche à plat vers l’arrière." },
+    { "file": "03.svg", "title": "Inverse les appuis", "alt": "Pose le pied droit à plat et monte le talon gauche pour transférer le poids sur son avant-pied." }
+  ],
+  "legend": [
+    { "label": "Appui chargé", "color": "#af3e1d" },
+    { "label": "Pied qui glisse", "color": "#185771" }
+  ],
+  "note": "Alterne les pieds en reculant.",
+  "source": "https://www.youtube.com/watch?v=Py82bWcPa0Q"
+}

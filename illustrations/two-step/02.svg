@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100">
+  <defs><path id="shoe" d="M-8 12Q-10 12-10 6L-11-8Q-11-20-2-20H2Q11-20 11-8L10 6Q10 12 8 12Z"/><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 6 4 1 7" fill="none" stroke="#af3e1d" stroke-width="1.5"/></marker></defs>
+  <use href="#shoe" x="35" y="73" fill="none" stroke="#967f70" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <use href="#shoe" x="70" y="73" fill="#f3d0bd" stroke="#af3e1d" stroke-width="2"/>
+  <use href="#shoe" x="105" y="73" fill="#fff" stroke="#222323" stroke-width="2"/>
+  <path d="M35 33h34" fill="none" stroke="#af3e1d" stroke-width="2" marker-end="url(#a)"/>
+</svg>

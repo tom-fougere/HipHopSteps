@@ -1,0 +1,14 @@
+{
+  "view": "Pieds vus de dessus",
+  "frames": [
+    { "file": "01.svg", "title": "Droit croisé derrière", "alt": "Croise et pose le pied droit derrière le pied gauche en y transférant le poids." },
+    { "file": "02.svg", "title": "Gauche ouvre sur le côté", "alt": "Pose le pied gauche sur le côté gauche et transfère le poids dessus." },
+    { "file": "03.svg", "title": "Droit croise devant", "alt": "Pose le pied droit devant le pied gauche et transfère le poids dessus." }
+  ],
+  "legend": [
+    { "label": "Pied droit", "color": "#af3e1d" },
+    { "label": "Pied gauche", "color": "#185771" }
+  ],
+  "note": "Trois transferts : derrière, côté, devant.",
+  "source": "https://howcast.com/videos/501777-how-to-do-the-pas-de-bourree-turn-jazz-dance/"
+}

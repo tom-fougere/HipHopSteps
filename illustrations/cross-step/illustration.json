@@ -1,0 +1,13 @@
+{
+  "view": "Pieds vus de dessus",
+  "frames": [
+    { "file": "01.svg", "title": "Droit croisé à gauche", "alt": "En appui sur le pied gauche, touche le sol à gauche avec le pied droit croisé devant." },
+    { "file": "02.svg", "title": "Droit à droite", "alt": "Avec le même pied droit, touche le sol à droite sans déplacer le pied gauche." },
+    { "file": "03.svg", "title": "Ramène le droit", "alt": "Ramène le pied droit près du pied gauche." }
+  ],
+  "legend": [
+    { "label": "Pied droit", "color": "#af3e1d" },
+    { "label": "Pied gauche", "color": "#185771" }
+  ],
+  "note": "Recommence avec l’autre pied."
+}

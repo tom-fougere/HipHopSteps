@@ -151,6 +151,7 @@
   },
   {
     "id": "criss-cross",
+    "sequence": "illustrations/criss-cross/illustration.json",
     "name": "Criss Cross",
     "aliases": [],
     "description": "Sauter en croisant les jambes, puis sauter de nouveau pour les rouvrir.",
@@ -159,6 +160,7 @@
   },
   {
     "id": "cross-step",
+    "sequence": "illustrations/cross-step/illustration.json",
     "name": "Cross Step",
     "aliases": [],
     "description": "Taper à gauche avec le pied droit en le croisant devant le pied gauche, taper à droite avec le même pied, puis ramener le pied droit au centre.",
@@ -167,17 +169,19 @@
   },
   {
     "id": "chicken-noodle-soup",
+    "sequence": "illustrations/chicken-noodle-soup/illustration.json",
     "name": "Chicken Noodle Soup",
     "illustrations": [
       {"src":"illustrations/chicken-noodle-soup/chicken-noodle-soup.svg","width":420,"height":160,"view":"De face, en alternance","alt":"Trois phases du Chicken Noodle Soup : pied droit lancé de côté et poings bas, poignets croisés devant le corps, puis pied gauche lancé de côté."}
     ],
     "aliases": [],
-    "description": "Faire glisser un pied vers l’arrière pendant que l’autre jambe rebondit, puis alterner.",
+    "description": "Sur le rebond, lance un pied de côté en poussant les poings vers le bas, croise les poignets puis inverse.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
     "id": "two-step",
+    "sequence": "illustrations/two-step/illustration.json",
     "name": "Two Step",
     "illustrations": [
       {"src":"illustrations/two-step/two-step.svg","width":280,"height":246,"view":"Pieds vus de face, en miroir","alt":"Fais un pas à droite et ramène le pied gauche. Fais un pas à gauche et ramène le pied droit."}
@@ -189,6 +193,7 @@
   },
   {
     "id": "heel-toe",
+    "sequence": "illustrations/heel-toe/illustration.json",
     "name": "Heel Toe",
     "aliases": [],
     "description": "Pivoter sur le talon d’un pied et la pointe de l’autre pour orienter les jambes latéralement.",
@@ -197,6 +202,7 @@
   },
   {
     "id": "kick-ball-change",
+    "sequence": "illustrations/kick-ball-change/illustration.json",
     "name": "Kick Ball Change",
     "aliases": [],
     "description": "Donner un petit coup de pied, poser brièvement ce pied sur sa pointe, puis transférer le poids sur l’autre pied.",
@@ -205,14 +211,16 @@
   },
   {
     "id": "pas-de-bourree",
-    "name": "Pas de bourrée (Grapevine)",
+    "sequence": "illustrations/pas-de-bourree/illustration.json",
+    "name": "Pas de bourrée",
     "aliases": [],
-    "description": "Croiser le pied droit derrière le pied gauche, décroiser en ouvrant le pied gauche sur le côté, puis taper avec le pied droit.",
+    "description": "Transfère le poids sur trois appuis : un pied derrière, l’autre sur le côté, puis le premier devant.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
     "id": "bounce",
+    "sequence": "illustrations/bounce/illustration.json",
     "name": "Bounce",
     "aliases": [],
     "description": "Plier et détendre les genoux en rythme afin de créer un rebond continu dans tout le corps.",
@@ -221,14 +229,16 @@
   },
   {
     "id": "moonwalk",
+    "sequence": "illustrations/moonwalk/illustration.json",
     "name": "Moonwalk",
     "aliases": [],
-    "description": "Faire glisser un pied vers l’arrière pendant que l’autre reste sur la pointe, puis alterner les appuis.",
+    "description": "Glisse un pied à plat vers l’arrière en gardant le poids sur l’avant-pied opposé, talon levé, puis inverse.",
     "styles": ["Pop"],
     "links": []
   },
   {
     "id": "wave",
+    "sequence": "illustrations/wave/illustration.json",
     "name": "Wave",
     "aliases": [],
     "description": "Faire circuler une ondulation d’une main à l’autre en passant par les bras, les épaules et le buste.",
@@ -237,6 +247,7 @@
   },
   {
     "id": "patty-duke",
+    "sequence": "illustrations/patty-duke/illustration.json",
     "name": "Patty Duke",
     "illustrations": [
       {"src":"illustrations/patty-duke/patty-duke.svg","width":450,"height":170,"view":"Vue de trois quarts","alt":"Pointe devant. Petit saut sur le pied arrière avec un balancement du bras, main ouverte. Pivote et fais de même de l’autre côté."}

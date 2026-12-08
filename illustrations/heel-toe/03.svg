@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100">
+  <defs><path id="foot" d="M-5 2 Q-7 0-6-7 L-5-15 Q-9-26-7-31 Q-5-36 0-36 Q7-36 8-30 Q9-26 5-15 L5-7 Q7 0 4 2Z"/><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 6 4 1 7" fill="none" stroke="#af3e1d" stroke-width="1.5"/></marker></defs>
+  <g fill="none" stroke="#b4aa99" stroke-dasharray="3 2"><use href="#foot" transform="translate(50 72) scale(-1 1)"/><use href="#foot" x="90" y="72"/></g>
+  <g fill="#f7f3eb" stroke="#20211f" stroke-width="2" stroke-linejoin="round">
+    <use href="#foot" transform="rotate(-36 50 72) translate(50 72) scale(-1 1)"/>
+    <use href="#foot" x="90" y="72" transform="rotate(-36 90 36)"/>
+  </g>
+  <circle cx="50" cy="72" r="4" fill="#af3e1d"/><circle cx="90" cy="36" r="4" fill="#185771"/>
+  <path d="M48 27Q33 26 23 37M98 82Q112 79 118 70" fill="none" stroke="#af3e1d" stroke-width="2" marker-end="url(#a)"/>
+</svg>

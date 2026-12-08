@@ -1,0 +1,14 @@
+{
+  "view": "Pieds vus de dessus",
+  "frames": [
+    { "file": "01.svg", "title": "Pointe gauche, talon droit", "alt": "Pieds à plat, repère la pointe gauche et le talon droit comme axes de pivot." },
+    { "file": "02.svg", "title": "Pivote à droite", "alt": "Tourne les pieds vers la droite autour de la pointe gauche et du talon droit." },
+    { "file": "03.svg", "title": "À plat, pivote à gauche", "alt": "Reviens pieds à plat puis pivote à gauche autour du talon gauche et de la pointe droite." }
+  ],
+  "legend": [
+    { "label": "Appui pointe", "color": "#185771" },
+    { "label": "Appui talon", "color": "#af3e1d" }
+  ],
+  "note": "Les pointillés indiquent la position à plat.",
+  "source": "https://www.youtube.com/watch?v=S0vC0Yfet-w"
+}

@@ -1,0 +1,10 @@
+{
+  "view": "De face, en miroir",
+  "frames": [
+    { "file": "01.svg", "title": "Kick droit, poings bas", "alt": "Lance le pied droit de côté en poussant les poings vers le bas." },
+    { "file": "02.svg", "title": "Croise les poignets", "alt": "Reviens au centre en croisant les poignets devant le buste." },
+    { "file": "03.svg", "title": "Kick gauche, poings bas", "alt": "Lance le pied gauche de côté en poussant les poings vers le bas." }
+  ],
+  "note": "Alterne les côtés sur le rebond.",
+  "source": "https://www.hawaiikinesiology.com/instructional_sequences/dances/dance_steps/chicken_noodle_soup.pdf"
+}
