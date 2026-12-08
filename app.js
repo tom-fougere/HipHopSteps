@@ -52,7 +52,7 @@ function renderStepMarker(step) {
   const shape = isHeart
     ? '<path d="M12 21 3.8 12.8a5.2 5.2 0 0 1 7.4-7.4l.8.8.8-.8a5.2 5.2 0 0 1 7.4 7.4Z"/>'
     : '<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1Z"/>';
-  return ` <svg class="step-marker ${isHeart ? 'step-marker-heart' : 'step-marker-favorite'}" viewBox="0 0 24 24" role="img" aria-label="${label}"><title>${label}</title>${shape}</svg>`;
+  return ` <svg class="step-marker ${isHeart ? 'step-marker-heart' : 'step-marker-favorite'}" width="11" height="11" viewBox="0 0 24 24" role="img" aria-label="${label}"><title>${label}</title>${shape}</svg>`;
 }
 
 function render(steps) {
