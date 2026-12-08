@@ -43,6 +43,18 @@ function stepPriority(step) {
   return step.favorite === true ? 1 : 0;
 }
 
+function renderStepMarker(step) {
+  const priority = stepPriority(step);
+  if (!priority) return '';
+
+  const isHeart = priority === 2;
+  const label = isHeart ? 'Coup de cœur' : 'Favori';
+  const shape = isHeart
+    ? '<path d="M12 21 3.8 12.8a5.2 5.2 0 0 1 7.4-7.4l.8.8.8-.8a5.2 5.2 0 0 1 7.4 7.4Z"/>'
+    : '<path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9-6.2-3.3-6.2 3.3 1.2-6.9-5-4.9 6.9-1Z"/>';
+  return ` <svg class="step-marker ${isHeart ? 'step-marker-heart' : 'step-marker-favorite'}" viewBox="0 0 24 24" role="img" aria-label="${label}"><title>${label}</title>${shape}</svg>`;
+}
+
 function render(steps) {
   const visible = steps.filter(step => matchesStep(step, search.value, '')
     && (!selectedStyles.size || step.styles.some(style => selectedStyles.has(style))));
@@ -50,7 +62,7 @@ function render(steps) {
   list.innerHTML = visible.map(step => `<article class="step-row${step.sequenceData || step.illustrations?.length ? '' : ' step-row-without-illustration'}" aria-labelledby="${escapeHtml(step.id)}-name">
     <div class="step-info">
       <span class="step-number">${String(steps.indexOf(step) + 1).padStart(2, '0')} / ${String(steps.length).padStart(2, '0')}</span>
-      <h2 id="${escapeHtml(step.id)}-name">${escapeHtml(step.name)}</h2>
+      <h2 id="${escapeHtml(step.id)}-name">${escapeHtml(step.name)}${renderStepMarker(step)}</h2>
       <div class="style-tags">${step.styles.map(style => `<span class="style-tag">${escapeHtml(style)}</span>`).join('')}</div>
     </div>
     ${renderIllustrations(step.illustrations ?? [], step.sequenceData)}

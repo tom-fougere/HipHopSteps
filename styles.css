@@ -49,6 +49,9 @@ a:focus-visible { outline: 2px solid var(--orange); outline-offset: 3px; }
 .step-info { grid-column: 1; align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
 .step-number { color: #9b998f; font: 10px var(--mono); }
 .step-info h2 { margin: 13px 0 9px; font: 600 clamp(20px, 2vw, 26px)/1.08 var(--display); letter-spacing: -.055em; }
+.step-marker { width: .72em; height: .72em; margin-inline-start: .14em; vertical-align: .02em; fill: currentColor; }
+.step-marker-heart { color: #b3324b; }
+.step-marker-favorite { color: #8a5c00; }
 .style-tags { display: flex; flex-wrap: wrap; gap: 5px; }
 .style-tag { width: fit-content; padding: 5px 7px 4px; border: 1px solid #c7c2b7; border-radius: 2px; color: #585950; font: 9px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
 .motion { grid-column: 2; grid-row: 1; display: flex; min-width: 0; flex-direction: column; gap: 6px; padding: 0 0 0 12px; container-type: inline-size; }
