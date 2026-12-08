@@ -38,6 +38,11 @@ function renderLinks(links) {
   ).join('');
 }
 
+function stepPriority(step) {
+  if (step.heart === true) return 2;
+  return step.favorite === true ? 1 : 0;
+}
+
 function render(steps) {
   const visible = steps.filter(step => matchesStep(step, search.value, '')
     && (!selectedStyles.size || step.styles.some(style => selectedStyles.has(style))));
@@ -68,7 +73,8 @@ function showCatalog(steps) {
   }
 
   const styles = [...new Set(steps.flatMap(step => step.styles))].sort((a, b) => a.localeCompare(b, 'fr'));
-  const update = () => render(steps);
+  const orderedSteps = [...steps].sort((a, b) => stepPriority(b) - stepPriority(a));
+  const update = () => render(orderedSteps);
   for (const style of styles) {
     const button = document.createElement('button');
     button.type = 'button';
