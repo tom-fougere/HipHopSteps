@@ -26,6 +26,7 @@
   {
     "id": "reebok",
     "name": "Reebok",
+    "favorite": true,
     "sequence": "illustrations/reebok/illustration.json",
     "illustrations": [
       {"src":"illustrations/reebok/reebok.svg","width":420,"height":154,"view":"Bassin et appuis en miroir","alt":"Deux levées du genou droit, puis trois appuis droit, gauche, droit. Recommence en levant le genou gauche."}
@@ -39,6 +40,8 @@
     "id": "steve-martin",
     "sequence": "illustrations/steve-martin/illustration.json",
     "name": "Steve Martin",
+    "favorite": true,
+    "heart": true,
     "illustrations": [
       {"src":"illustrations/steve-martin/steve-martin.svg","width":540,"height":214,"view":"Profil et demi-tour","alt":"Ramène le talon gauche derrière, monte le genou droit devant, puis ramène à nouveau le talon gauche derrière. Pivote pour monter le genou gauche devant, puis inverse."}
     ],
@@ -51,6 +54,7 @@
     "id": "bart-simpson",
     "sequence": "illustrations/bart-simpson/illustration.json",
     "name": "Bart Simpson",
+    "favorite": true,
     "illustrations": [
       {"src":"illustrations/bart-simpson/bart-simpson.svg","width":540,"height":225,"view":"De face, en miroir","alt":"Fais un pas à droite, genoux souples et bras vers la gauche. Rapproche les pieds et ramène les bras. Repars vers la gauche, bras vers la droite."}
     ],
@@ -84,6 +88,7 @@
     "id": "biz-markie",
     "sequence": "illustrations/biz-markie/illustration.json",
     "name": "Biz Markie",
+    "favorite": true,
     "illustrations": [
       {"src":"illustrations/biz-markie/biz-markie.svg","width":420,"height":158,"view":"Corps entier, de face","alt":"Saute bras levé, balaie ce bras en diagonale et remonte les épaules à la réception. Alterne les côtés."}
     ],
@@ -96,6 +101,7 @@
     "id": "fila",
     "sequence": "illustrations/fila/illustration.json",
     "name": "Fila",
+    "favorite": true,
     "illustrations": [
       {"src":"illustrations/fila/fila.svg","width":440,"height":176,"view":"Vue de profil","alt":"Face à droite, avance le pied gauche et laisse descendre le bras droit. Recule sur le pied droit, fais un petit saut et frappe des mains au-dessus de la tête."}
     ],
@@ -195,9 +201,11 @@
     "id": "heel-toe",
     "sequence": "illustrations/heel-toe/illustration.json",
     "name": "Heel Toe",
+    "favorite": true,
+    "heart": true,
     "aliases": [],
     "description": "Pivoter sur le talon d’un pied et la pointe de l’autre pour orienter les jambes latéralement.",
-    "styles": ["Newstyle"],
+    "styles": ["House"],
     "links": []
   },
   {
@@ -213,9 +221,10 @@
     "id": "pas-de-bourree",
     "sequence": "illustrations/pas-de-bourree/illustration.json",
     "name": "Pas de bourrée",
+    "favorite": true,
     "aliases": [],
     "description": "Transfère le poids sur trois appuis : un pied derrière, l’autre sur le côté, puis le premier devant.",
-    "styles": ["Newstyle"],
+    "styles": ["House"],
     "links": []
   },
   {
@@ -240,6 +249,7 @@
     "id": "wave",
     "sequence": "illustrations/wave/illustration.json",
     "name": "Wave",
+    "favorite": true,
     "aliases": [],
     "description": "Faire circuler une ondulation d’une main à l’autre en passant par les bras, les épaules et le buste.",
     "styles": ["Pop"],
@@ -333,6 +343,207 @@
     "aliases": [],
     "description": "Description à préciser.",
     "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "id": "chase",
+    "name": "Chase",
+    "favorite": true,
+    "aliases": [],
+    "description": "Enchaîner rapidement deux transferts de poids en poursuivant un pied avec l’autre sur le rebond.",
+    "styles": ["House"],
+    "links": []
+  },
+  {
+    "id": "set-up",
+    "name": "Set-Up",
+    "favorite": true,
+    "aliases": ["Set Up"],
+    "description": "Décaler un pied puis ramener l’autre en gardant un rebond léger pour préparer le changement de direction.",
+    "styles": ["House"],
+    "links": []
+  },
+  {
+    "id": "salsa-hop",
+    "name": "Salsa Hop",
+    "favorite": true,
+    "aliases": [],
+    "description": "Croiser un appui inspiré de la salsa avec un petit saut, puis changer de côté sur le rebond.",
+    "styles": ["House"],
+    "links": []
+  },
+  {
+    "id": "marge-step",
+    "name": "Marge Step",
+    "favorite": true,
+    "aliases": ["Marge"],
+    "description": "Geste et appellation à confirmer.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "id": "mike-tyson",
+    "name": "Mike Tyson",
+    "favorite": true,
+    "aliases": [],
+    "description": "Rebondir en déplaçant les appuis pendant que les poings esquissent des frappes courtes devant le buste.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "id": "tone-wop",
+    "name": "Tone Wop",
+    "favorite": true,
+    "aliases": ["Tone-Whop"],
+    "description": "Accentuer le rebond en ouvrant les jambes et en balançant les bras d’un côté à l’autre.",
+    "styles": ["Newstyle"],
+    "links": []
+  },
+  {
+    "id": "fresno",
+    "name": "Fresno",
+    "favorite": true,
+    "aliases": [],
+    "description": "Transférer le poids latéralement en contractant puis relâchant le corps, avec le bras opposé qui accompagne.",
+    "styles": ["Pop"],
+    "links": []
+  },
+  {
+    "id": "walk-out",
+    "name": "Walk Out",
+    "favorite": true,
+    "heart": true,
+    "aliases": [],
+    "description": "Pivoter les pieds vers l’extérieur en avançant sur des appuis alternés, avec des arrêts nets dans le corps.",
+    "styles": ["Pop"],
+    "links": []
+  },
+  {
+    "id": "twist-o-flex",
+    "name": "Twist-O-Flex",
+    "favorite": true,
+    "aliases": ["Twist 'O' Flex"],
+    "description": "Faire pivoter séparément les jambes, le bassin et le buste pour créer une torsion segmentée.",
+    "styles": ["Pop"],
+    "links": []
+  },
+  {
+    "id": "neck-o-flex",
+    "name": "Neck-O-Flex",
+    "favorite": true,
+    "aliases": ["Neck 'O' Flex"],
+    "description": "Isoler la tête du buste et alterner leurs orientations pour produire une illusion mécanique.",
+    "styles": ["Pop"],
+    "links": []
+  },
+  {
+    "id": "old-man",
+    "name": "Old Man",
+    "favorite": true,
+    "aliases": [],
+    "description": "Avancer avec le buste légèrement courbé et des appuis traînés, en accentuant les isolations du boogaloo.",
+    "styles": ["Pop"],
+    "links": []
+  },
+  {
+    "id": "up-lock",
+    "name": "Up Lock",
+    "favorite": true,
+    "aliases": ["Up and Lock", "Up & Lock"],
+    "description": "Monter les avant-bras près de la tête puis frapper une position de lock nette sur le rebond.",
+    "styles": ["Locking"],
+    "links": []
+  },
+  {
+    "id": "point",
+    "name": "Point",
+    "favorite": true,
+    "aliases": [],
+    "description": "Pointer franchement dans une direction en suivant le geste du regard, puis revenir dans le groove.",
+    "styles": ["Locking"],
+    "links": []
+  },
+  {
+    "id": "pace",
+    "name": "Pace",
+    "favorite": true,
+    "aliases": ["Pacing"],
+    "description": "Marquer une marche rythmée avec des bras relâchés, puis verrouiller brièvement la position.",
+    "styles": ["Locking"],
+    "links": []
+  },
+  {
+    "id": "scoobot",
+    "name": "Scoobot",
+    "favorite": true,
+    "aliases": [],
+    "description": "Lever un genou pendant que les bras dessinent une action de guidon, puis changer d’appui avec le groove.",
+    "styles": ["Locking"],
+    "links": []
+  },
+  {
+    "id": "scooby-doo",
+    "name": "Scooby Doo",
+    "favorite": true,
+    "aliases": [],
+    "description": "Enchaîner des pas rebondis avec un genou levé et une poussée des bras, puis inverser le côté.",
+    "styles": ["Locking"],
+    "links": []
+  },
+  {
+    "id": "stop-and-go",
+    "name": "Stop and Go",
+    "favorite": true,
+    "aliases": [],
+    "description": "Alterner un déplacement fluide et un arrêt soudain en position verrouillée, puis repartir dans le groove.",
+    "styles": ["Locking"],
+    "links": []
+  },
+  {
+    "id": "push-and-pull",
+    "name": "Push and Pull",
+    "favorite": true,
+    "aliases": [],
+    "description": "Geste et filiation à confirmer.",
+    "styles": ["Soul"],
+    "links": []
+  },
+  {
+    "id": "four-corners",
+    "name": "Four Corners",
+    "favorite": true,
+    "heart": true,
+    "aliases": ["Four Corner"],
+    "description": "Déplacer successivement le bassin vers quatre directions en gardant les genoux souples et le groove.",
+    "styles": ["Soul"],
+    "links": []
+  },
+  {
+    "id": "salsa-step",
+    "name": "Salsa Step",
+    "favorite": true,
+    "aliases": [],
+    "description": "Avancer puis reculer sur des transferts de poids inspirés de la salsa, en gardant un rebond souple.",
+    "styles": ["Soul", "House"],
+    "links": []
+  },
+  {
+    "id": "electric-slide",
+    "name": "Electric Slide",
+    "favorite": true,
+    "heart": true,
+    "aliases": [],
+    "description": "Enchaîner des pas latéraux croisés, un retour et un quart de tour dans une courte phrase de line dance.",
+    "styles": ["Soul"],
+    "links": []
+  },
+  {
+    "id": "leo-walk",
+    "name": "Leo Walk",
+    "favorite": true,
+    "aliases": [],
+    "description": "Marcher avec un groove marqué en lançant les jambes et en laissant les bras accompagner chaque appui.",
+    "styles": ["Soul", "Locking"],
     "links": []
   }
 ]
