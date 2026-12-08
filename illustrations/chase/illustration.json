@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Appui droit, gauche suit",
+      "alt": "Transfère le poids à droite tandis que le pied gauche suit."
+    },
+    {
+      "file": "02.svg",
+      "title": "Appui gauche, droit suit",
+      "alt": "Repars vers la gauche sur le rebond, le pied droit suivant."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

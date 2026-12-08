@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Lance la jambe droite",
+      "alt": "Marche en lançant la jambe droite tandis que les bras accompagnent."
+    },
+    {
+      "file": "02.svg",
+      "title": "Lance la jambe gauche",
+      "alt": "Transfère le poids et lance la jambe gauche sur le groove."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

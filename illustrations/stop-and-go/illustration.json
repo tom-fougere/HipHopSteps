@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Avance dans le groove",
+      "alt": "Fais un pas de côté avec le corps souple et les bras libres."
+    },
+    {
+      "file": "02.svg",
+      "title": "Arrêt verrouillé",
+      "alt": "Fixe les appuis et les bras dans une position de lock."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

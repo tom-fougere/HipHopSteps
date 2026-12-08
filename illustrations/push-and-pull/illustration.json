@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Pied droit en avant, bassin suit",
+      "alt": "Avance le pied droit et transfère le poids en accompagnant avec le bassin."
+    },
+    {
+      "file": "02.svg",
+      "title": "Pied gauche en avant, mains libres",
+      "alt": "Avance ensuite le pied gauche, le bassin suit et les mains accompagnent."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

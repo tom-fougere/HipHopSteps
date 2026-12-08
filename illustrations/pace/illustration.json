@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Marque le rythme à gauche",
+      "alt": "Marche sur un appui gauche et prépare la main près du visage."
+    },
+    {
+      "file": "02.svg",
+      "title": "Accent à droite",
+      "alt": "Transfère l'appui et envoie la main droite sur le temps."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

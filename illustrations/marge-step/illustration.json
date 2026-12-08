@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Genou droit et poings vers le bas",
+      "alt": "Lève le genou droit tandis que les deux poings descendent."
+    },
+    {
+      "file": "02.svg",
+      "title": "Inverse le genou et les poings",
+      "alt": "Repose le pied droit et lève le genou gauche en abaissant les poings."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

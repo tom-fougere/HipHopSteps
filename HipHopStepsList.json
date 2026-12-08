@@ -347,6 +347,7 @@
   },
   {
     "id": "chase",
+    "sequence": "illustrations/chase/illustration.json",
     "name": "Chase",
     "favorite": true,
     "aliases": [],
@@ -356,6 +357,7 @@
   },
   {
     "id": "set-up",
+    "sequence": "illustrations/set-up/illustration.json",
     "name": "Set-Up",
     "favorite": true,
     "aliases": ["Set Up"],
@@ -365,6 +367,7 @@
   },
   {
     "id": "salsa-hop",
+    "sequence": "illustrations/salsa-hop/illustration.json",
     "name": "Salsa Hop",
     "favorite": true,
     "aliases": [],
@@ -374,15 +377,17 @@
   },
   {
     "id": "marge-step",
+    "sequence": "illustrations/marge-step/illustration.json",
     "name": "Marge Step",
     "favorite": true,
     "aliases": ["Marge"],
-    "description": "Geste et appellation à confirmer.",
+    "description": "Sur le rebond, lève un genou en abaissant les poings vers le sol, puis alterne le genou et les poings de l’autre côté.",
     "styles": ["Newstyle"],
     "links": []
   },
   {
     "id": "mike-tyson",
+    "sequence": "illustrations/mike-tyson/illustration.json",
     "name": "Mike Tyson",
     "favorite": true,
     "aliases": [],
@@ -392,6 +397,7 @@
   },
   {
     "id": "tone-wop",
+    "sequence": "illustrations/tone-wop/illustration.json",
     "name": "Tone Wop",
     "favorite": true,
     "aliases": ["Tone-Whop"],
@@ -401,6 +407,7 @@
   },
   {
     "id": "fresno",
+    "sequence": "illustrations/fresno/illustration.json",
     "name": "Fresno",
     "favorite": true,
     "aliases": [],
@@ -410,6 +417,7 @@
   },
   {
     "id": "walk-out",
+    "sequence": "illustrations/walk-out/illustration.json",
     "name": "Walk Out",
     "favorite": true,
     "heart": true,
@@ -420,6 +428,7 @@
   },
   {
     "id": "twist-o-flex",
+    "sequence": "illustrations/twist-o-flex/illustration.json",
     "name": "Twist-O-Flex",
     "favorite": true,
     "aliases": ["Twist 'O' Flex"],
@@ -429,6 +438,7 @@
   },
   {
     "id": "neck-o-flex",
+    "sequence": "illustrations/neck-o-flex/illustration.json",
     "name": "Neck-O-Flex",
     "favorite": true,
     "aliases": ["Neck 'O' Flex"],
@@ -438,6 +448,7 @@
   },
   {
     "id": "old-man",
+    "sequence": "illustrations/old-man/illustration.json",
     "name": "Old Man",
     "favorite": true,
     "aliases": [],
@@ -447,6 +458,7 @@
   },
   {
     "id": "up-lock",
+    "sequence": "illustrations/up-lock/illustration.json",
     "name": "Up Lock",
     "favorite": true,
     "aliases": ["Up and Lock", "Up & Lock"],
@@ -456,6 +468,7 @@
   },
   {
     "id": "point",
+    "sequence": "illustrations/point/illustration.json",
     "name": "Point",
     "favorite": true,
     "aliases": [],
@@ -465,6 +478,7 @@
   },
   {
     "id": "pace",
+    "sequence": "illustrations/pace/illustration.json",
     "name": "Pace",
     "favorite": true,
     "aliases": ["Pacing"],
@@ -474,6 +488,7 @@
   },
   {
     "id": "scoobot",
+    "sequence": "illustrations/scoobot/illustration.json",
     "name": "Scoobot",
     "favorite": true,
     "aliases": [],
@@ -483,6 +498,7 @@
   },
   {
     "id": "scooby-doo",
+    "sequence": "illustrations/scooby-doo/illustration.json",
     "name": "Scooby Doo",
     "favorite": true,
     "aliases": [],
@@ -492,6 +508,7 @@
   },
   {
     "id": "stop-and-go",
+    "sequence": "illustrations/stop-and-go/illustration.json",
     "name": "Stop and Go",
     "favorite": true,
     "aliases": [],
@@ -501,15 +518,17 @@
   },
   {
     "id": "push-and-pull",
+    "sequence": "illustrations/push-and-pull/illustration.json",
     "name": "Push and Pull",
     "favorite": true,
     "aliases": [],
-    "description": "Geste et filiation à confirmer.",
+    "description": "Avance un pied puis l’autre en transférant le poids et en laissant le bassin accompagner chaque appui. Les mains peuvent reprendre le mouvement de poussée et de traction.",
     "styles": ["Soul"],
     "links": []
   },
   {
     "id": "four-corners",
+    "sequence": "illustrations/four-corners/illustration.json",
     "name": "Four Corners",
     "favorite": true,
     "heart": true,
@@ -520,6 +539,7 @@
   },
   {
     "id": "salsa-step",
+    "sequence": "illustrations/salsa-step/illustration.json",
     "name": "Salsa Step",
     "favorite": true,
     "aliases": [],
@@ -529,6 +549,7 @@
   },
   {
     "id": "electric-slide",
+    "sequence": "illustrations/electric-slide/illustration.json",
     "name": "Electric Slide",
     "favorite": true,
     "heart": true,
@@ -539,6 +560,7 @@
   },
   {
     "id": "leo-walk",
+    "sequence": "illustrations/leo-walk/illustration.json",
     "name": "Leo Walk",
     "favorite": true,
     "aliases": [],

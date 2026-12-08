@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Décale le pied droit",
+      "alt": "Ouvre le pied droit sur le côté en gardant les genoux souples."
+    },
+    {
+      "file": "02.svg",
+      "title": "Ramène et prépare le côté gauche",
+      "alt": "Ramène l'appui puis décale le pied gauche."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

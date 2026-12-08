@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Poids à droite, accent",
+      "alt": "Transfère le poids à droite avec un arrêt bref du corps et le bras gauche."
+    },
+    {
+      "file": "02.svg",
+      "title": "Poids à gauche, accent",
+      "alt": "Inverse le transfert et accompagne avec le bras droit."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

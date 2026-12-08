@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Bassin vers les deux premiers coins",
+      "alt": "Déplace le bassin de la droite vers l'avant sur les genoux souples."
+    },
+    {
+      "file": "02.svg",
+      "title": "Bassin vers les deux autres coins",
+      "alt": "Poursuis le déplacement du bassin vers la gauche puis l'arrière."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

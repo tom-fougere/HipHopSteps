@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Croise sur le rebond",
+      "alt": "Croise le pied droit devant la jambe gauche avec un petit saut."
+    },
+    {
+      "file": "02.svg",
+      "title": "Change de côté",
+      "alt": "Dépose le poids puis croise l'autre pied de l'autre côté."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

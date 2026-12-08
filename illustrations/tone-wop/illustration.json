@@ -1,0 +1,25 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Ouvre et balance à droite",
+      "alt": "Ouvre les pieds sur le rebond et balance les bras vers la droite."
+    },
+    {
+      "file": "02.svg",
+      "title": "Balance à gauche",
+      "alt": "Garde les appuis ouverts et balance les bras vers la gauche."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}

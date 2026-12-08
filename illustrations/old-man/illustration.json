@@ -1,0 +1,25 @@
+{
+  "view": "Vue de profil",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Buste penché, pied traîné",
+      "alt": "Penche légèrement le buste et avance un pied en gardant l'autre en arrière."
+    },
+    {
+      "file": "02.svg",
+      "title": "Inversion des appuis",
+      "alt": "Fais glisser l'appui arrière devant en conservant le corps courbé."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ]
+}
