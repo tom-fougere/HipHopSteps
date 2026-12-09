@@ -417,6 +417,7 @@
   },
   {
     "id": "walk-out",
+    "sequence": "illustrations/walk-out/illustration.json",
     "name": "Walk Out",
     "favorite": true,
     "heart": true,

@@ -1,0 +1,26 @@
+{
+  "view": "Pieds vus de dessus et corps de profil",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Talon gauche devant",
+      "alt": "Reste en appui sur le droit et touche le sol devant avec le talon gauche, pointe ouverte."
+    },
+    {
+      "file": "02.svg",
+      "title": "Avant-pied gauche derrière",
+      "alt": "Ramène le pied gauche vers l’arrière et touche de l’avant-pied, avec le poids toujours à droite."
+    },
+    {
+      "file": "03.svg",
+      "title": "Repars en diagonale",
+      "alt": "Enchaîne le déplacement en réorientant les appuis vers la diagonale."
+    }
+  ],
+  "legend": [
+    { "label": "Pied gauche", "color": "#af3e1d" },
+    { "label": "Pied droit", "color": "#185771" }
+  ],
+  "note": "Le point indique le contact avec le sol. Les empreintes pâles montrent la position quittée. Tu peux reprendre en miroir sur l’autre pied.",
+  "source": "https://paec.ca/?wpfb_dl=86#page=32"
+}
