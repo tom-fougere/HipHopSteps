@@ -448,6 +448,7 @@
   },
   {
     "id": "old-man",
+    "sequence": "illustrations/old-man/illustration.json",
     "name": "Old Man",
     "favorite": true,
     "aliases": [],
