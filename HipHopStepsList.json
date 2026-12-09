@@ -438,6 +438,7 @@
   },
   {
     "id": "neck-o-flex",
+    "sequence": "illustrations/neck-o-flex/illustration.json",
     "name": "Neck-O-Flex",
     "favorite": true,
     "aliases": ["Neck 'O' Flex"],
