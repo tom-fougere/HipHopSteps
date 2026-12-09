@@ -518,6 +518,7 @@
   },
   {
     "id": "push-and-pull",
+    "sequence": "illustrations/push-and-pull/illustration.json",
     "name": "Push and Pull",
     "favorite": true,
     "aliases": [],

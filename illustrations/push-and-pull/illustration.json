@@ -1,0 +1,31 @@
+{
+  "view": "Vue de trois quarts",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Prépare les appuis",
+      "alt": "Garde les genoux souples, prêt à avancer."
+    },
+    {
+      "file": "02.svg",
+      "title": "Pied droit devant",
+      "alt": "Pose le pied droit en avant, transfère le poids et laisse le bassin suivre."
+    },
+    {
+      "file": "03.svg",
+      "title": "Pied gauche devant",
+      "alt": "Avance le pied gauche à son tour et laisse le bassin accompagner le nouvel appui."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#185771"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#af3e1d"
+    }
+  ],
+  "note": "Les mains peuvent accompagner le mouvement de poussée et de traction."
+}
