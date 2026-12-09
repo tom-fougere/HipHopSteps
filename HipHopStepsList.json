@@ -377,6 +377,7 @@
   },
   {
     "id": "marge-step",
+    "sequence": "illustrations/marge-step/illustration.json",
     "name": "Marge Step",
     "favorite": true,
     "aliases": ["Marge"],
