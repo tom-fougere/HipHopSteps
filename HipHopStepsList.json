@@ -549,6 +549,7 @@
   },
   {
     "id": "electric-slide",
+    "sequence": "illustrations/electric-slide/illustration.json",
     "name": "Electric Slide",
     "favorite": true,
     "heart": true,
