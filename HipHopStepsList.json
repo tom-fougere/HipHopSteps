@@ -498,10 +498,11 @@
   },
   {
     "id": "scooby-doo",
+    "sequence": "illustrations/scooby-doo/illustration.json",
     "name": "Scooby Doo",
     "favorite": true,
     "aliases": [],
-    "description": "Enchaîner des pas rebondis avec un genou levé et une poussée des bras, puis inverser le côté.",
+    "description": "Lance les deux avant-bras en Up Lock, puis donne un coup de pied et repose ce pied sur le rebond.",
     "styles": ["Locking"],
     "links": []
   },

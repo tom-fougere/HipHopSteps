@@ -1,0 +1,32 @@
+{
+  "view": "Vue de trois quarts",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Annonce en Up Lock",
+      "alt": "Sur le rebond, ouvre les bras et monte les deux avant-bras près de la tête."
+    },
+    {
+      "file": "02.svg",
+      "title": "Donne le coup de pied en avant",
+      "alt": "Prends appui à droite, puis déplie brièvement la jambe gauche vers l’avant pendant que les bras redescendent."
+    },
+    {
+      "file": "03.svg",
+      "title": "Pose le pied du coup de pied",
+      "alt": "Repose le pied gauche devant, reçois le poids genou souple et prépare le pas suivant."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#b54423"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#1d6176"
+    }
+  ],
+  "note": "Version avec annonce à deux bras. Enchaîne le coup de pied et la pose sur le rebond.",
+  "source": "https://www.locking.se/en/steps-and-moves"
+}
