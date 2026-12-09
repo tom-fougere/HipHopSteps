@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 106">
+  <title>Rebondis sur place</title>
+  <desc>Pousse brièvement sur le sol et amortis le petit saut. Les genoux restent souples.</desc>
+  <path d="M17 94H124" stroke="#ada599" stroke-width="1.5"/>
+  
+  <g fill="none" stroke="#222323" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-width="5">
+      <path d="M66 46L57 63L61 81" stroke="#af3e1d"/>
+      <path d="M71 47L84 62L82 80" stroke="#185771"/>
+      <path d="M57 83l12 -1" stroke="#af3e1d" stroke-width="4"/>
+      <path d="M78 82l12 -1" stroke="#185771" stroke-width="4"/>
+      <path d="M62 24L49 36L42 28M71 25L87 31L94 21" stroke-width="3.5"/>
+    </g>
+    <path d="M60 21Q69 17 77 23L76 47Q68 51 60 45Z" fill="#e8e1d6" stroke-width="2.6"/>
+    <path d="M70 18l2-4" stroke-width="2.6"/>
+    <circle cx="73" cy="7" r="8" fill="#f7f3eb" stroke-width="2.4"/>
+    <path d="M79 6l3 2-3 1" stroke-width="1.5"/>
+  </g>
+  <path d="M108 87V58m-4 5 4-5 4 5" fill="none" stroke="#42413e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

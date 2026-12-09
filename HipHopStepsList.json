@@ -367,10 +367,11 @@
   },
   {
     "id": "salsa-hop",
+    "sequence": "illustrations/salsa-hop/illustration.json",
     "name": "Salsa Hop",
     "favorite": true,
     "aliases": [],
-    "description": "Croiser un appui inspiré de la salsa avec un petit saut, puis changer de côté sur le rebond.",
+    "description": "Dans la variante avec pivot, avance le pied gauche, présente le talon droit pointe ouverte, repose le droit derrière et rebondis sur place.",
     "styles": ["House"],
     "links": []
   },
