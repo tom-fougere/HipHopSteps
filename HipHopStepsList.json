@@ -357,6 +357,7 @@
   },
   {
     "id": "set-up",
+    "sequence": "illustrations/set-up/illustration.json",
     "name": "Set-Up",
     "favorite": true,
     "aliases": ["Set Up"],
