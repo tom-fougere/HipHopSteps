@@ -488,10 +488,11 @@
   },
   {
     "id": "scoobot",
+    "sequence": "illustrations/scoobot/illustration.json",
     "name": "Scoobot",
     "favorite": true,
     "aliases": [],
-    "description": "Lever un genou pendant que les bras dessinent une action de guidon, puis changer d’appui avec le groove.",
+    "description": "Sors un talon sur le côté, pointe relevée et poids sur l’autre jambe, puis alterne sur un petit rebond.",
     "styles": ["Locking"],
     "links": []
   },
