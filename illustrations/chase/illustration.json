@@ -1,0 +1,32 @@
+{
+  "view": "Pieds vus de dessus et buste de trois quarts",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Droit en diagonale",
+      "alt": "Le pied droit prend le poids en diagonale avant. Le gauche reste en retrait."
+    },
+    {
+      "file": "02.svg",
+      "title": "Le gauche suit",
+      "alt": "Le pied gauche suit le droit et prend brièvement le poids en restant en retrait."
+    },
+    {
+      "file": "03.svg",
+      "title": "Droit à nouveau en avant",
+      "alt": "Le pied droit repart en diagonale avant et reprend le poids."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ],
+  "note": "La plante pleine et entourée marque l’appui. La silhouette à droite montre le rebond qui accompagne les changements d’appui.",
+  "source": "https://www.michiganlearning.org/learning-hub/educational-videos/house-dance-how-to-if-cities-could-dance/"
+}

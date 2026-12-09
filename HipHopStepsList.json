@@ -347,6 +347,7 @@
   },
   {
     "id": "chase",
+    "sequence": "illustrations/chase/illustration.json",
     "name": "Chase",
     "favorite": true,
     "aliases": [],
