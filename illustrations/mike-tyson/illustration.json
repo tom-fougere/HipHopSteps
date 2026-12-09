@@ -1,0 +1,22 @@
+{
+  "view": "Vue de trois quarts",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Prépare le rebond",
+      "alt": "Fléchis les genoux dans le rebond, les poings proches du buste."
+    },
+    {
+      "file": "02.svg",
+      "title": "Déplace l’appui, marque un poing",
+      "alt": "Déplace le poids d’un côté et esquisse un geste court du poing devant le buste."
+    },
+    {
+      "file": "03.svg",
+      "title": "Rebondis de l’autre côté",
+      "alt": "Passe le poids sur l’autre appui et marque le même accent avec l’autre poing."
+    }
+  ],
+  "note": "Repères de rebond et d’accent dansé. Garde les gestes des poings courts.",
+  "source": "https://www.youtube.com/watch?v=81fiiiWzP_8"
+}

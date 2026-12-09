@@ -387,6 +387,7 @@
   },
   {
     "id": "mike-tyson",
+    "sequence": "illustrations/mike-tyson/illustration.json",
     "name": "Mike Tyson",
     "favorite": true,
     "aliases": [],
