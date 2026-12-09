@@ -468,6 +468,7 @@
   },
   {
     "id": "point",
+    "sequence": "illustrations/point/illustration.json",
     "name": "Point",
     "favorite": true,
     "aliases": [],
