@@ -560,10 +560,11 @@
   },
   {
     "id": "leo-walk",
+    "sequence": "illustrations/leo-walk/illustration.json",
     "name": "Leo Walk",
     "favorite": true,
     "aliases": [],
-    "description": "Marcher avec un groove marqué en lançant les jambes et en laissant les bras accompagner chaque appui.",
+    "description": "Fais un pas latéral, croise le pied opposé devant sur un petit saut, puis rouvre les appuis en laissant le bassin basculer.",
     "styles": ["Soul", "Locking"],
     "links": []
   }
