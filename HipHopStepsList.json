@@ -428,6 +428,7 @@
   },
   {
     "id": "twist-o-flex",
+    "sequence": "illustrations/twist-o-flex/illustration.json",
     "name": "Twist-O-Flex",
     "favorite": true,
     "aliases": ["Twist 'O' Flex"],
