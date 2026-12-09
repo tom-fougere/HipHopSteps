@@ -1,0 +1,28 @@
+{
+  "view": "Corps entier de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Petit pas, bras ouverts",
+      "alt": "Sur le rebond, pose le pied gauche sur le côté et ouvre les bras souplement."
+    },
+    {
+      "file": "02.svg",
+      "title": "Pivote en refermant les bras",
+      "alt": "Pivote sur le pied gauche sur le temps fort. Rapproche les mains, avec un claquement de doigts si tu le souhaites."
+    },
+    {
+      "file": "03.svg",
+      "title": "Rouvre et change de côté",
+      "alt": "Rouvre les bras et transfère le poids pour repartir avec la jambe opposée."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied à suivre",
+      "color": "#185771"
+    }
+  ],
+  "note": "Garde les genoux souples à chaque transfert. Le claquement des doigts est un accent possible.",
+  "source": "https://dancewithceech.com/blog/hip-hop-dance-move-tone-wop"
+}

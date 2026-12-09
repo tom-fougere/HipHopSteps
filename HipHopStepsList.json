@@ -397,6 +397,7 @@
   },
   {
     "id": "tone-wop",
+    "sequence": "illustrations/tone-wop/illustration.json",
     "name": "Tone Wop",
     "favorite": true,
     "aliases": ["Tone-Whop"],
