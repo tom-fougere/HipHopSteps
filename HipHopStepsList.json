@@ -508,6 +508,7 @@
   },
   {
     "id": "stop-and-go",
+    "sequence": "illustrations/stop-and-go/illustration.json",
     "name": "Stop and Go",
     "favorite": true,
     "aliases": [],
