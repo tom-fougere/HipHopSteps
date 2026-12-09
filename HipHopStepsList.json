@@ -407,6 +407,7 @@
   },
   {
     "id": "fresno",
+    "sequence": "illustrations/fresno/illustration.json",
     "name": "Fresno",
     "favorite": true,
     "aliases": [],
