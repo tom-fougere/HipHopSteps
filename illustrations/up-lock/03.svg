@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 118" role="img" aria-labelledby="titre">
+  <title id="titre">Up Lock — Redescends et verrouille</title>
+  <defs>
+    <marker id="fleche" markerWidth="6" markerHeight="7" refX="5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L6 3.5 0 7Z" fill="#624940"/>
+    </marker>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M8 109H104" stroke="#cec5b6" stroke-dasharray="2 3"/>
+    <path d="M46 44L29 62 46 74M66 44L83 62 66 74" fill="none" stroke="#292727" stroke-width="4.3"/>
+    <path d="M46 41Q56 37 66 41L63 73Q56 77 49 73Z" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
+    <circle cx="56" cy="27" r="8" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
+    <path d="M53 26h1m4 0h1" fill="none" stroke="#292727" stroke-width="2"/>
+    <path d="M50 80L40 93 41 104" fill="none" stroke="#b54423" stroke-width="5"/>
+    <path d="M44 104l-3 4h-8" fill="none" stroke="#b54423" stroke-width="3.5"/>
+    <path d="M62 80L72 93 71 104" fill="none" stroke="#1d6176" stroke-width="5"/>
+    <path d="M68 104l3 4h8" fill="none" stroke="#1d6176" stroke-width="3.5"/>
+    <g fill="none" stroke="#624940" stroke-width="1.8" marker-end="url(#fleche)">
+      <path d="M21 45L24 59"/>
+      <path d="M91 45L88 59"/>
+    </g>
+  </g>
+</svg>

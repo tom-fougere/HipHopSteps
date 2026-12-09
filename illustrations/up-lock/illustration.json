@@ -1,0 +1,32 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Genoux souples, bras bas",
+      "alt": "Prépare le rebond sur deux appuis, mains près des hanches."
+    },
+    {
+      "file": "02.svg",
+      "title": "Lance les deux avant-bras",
+      "alt": "Ouvre les coudes et monte les deux mains de part et d’autre de la tête. Marque l’arrêt en haut."
+    },
+    {
+      "file": "03.svg",
+      "title": "Redescends et verrouille",
+      "alt": "Fléchis les genoux et descends les mains vers le bassin, coudes écartés. Arrête la pose."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#b54423"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#1d6176"
+    }
+  ],
+  "note": "L’accent se fait en haut. La dernière pose montre le lock bas dans l’enchaînement Up and Lock.",
+  "source": "https://www.locking.se/en/steps-and-moves"
+}
