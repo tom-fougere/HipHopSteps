@@ -478,10 +478,11 @@
   },
   {
     "id": "pace",
+    "sequence": "illustrations/pace/illustration.json",
     "name": "Pace",
     "favorite": true,
     "aliases": ["Pacing"],
-    "description": "Marquer une marche rythmée avec des bras relâchés, puis verrouiller brièvement la position.",
+    "description": "Sur le rebond, envoie une main fermée du bas vers le côté pour marquer le temps fort, puis ramène-la.",
     "styles": ["Locking"],
     "links": []
   },

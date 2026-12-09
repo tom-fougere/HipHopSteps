@@ -1,0 +1,32 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Main basse sur le rebond",
+      "alt": "Prépare la main gauche près de la hanche, deux genoux souples."
+    },
+    {
+      "file": "02.svg",
+      "title": "Accentue la main sur le côté",
+      "alt": "Envoie la main gauche sur le côté depuis la position basse, coude souple."
+    },
+    {
+      "file": "03.svg",
+      "title": "Ramène la main vers le bas",
+      "alt": "Relâche le poignet et ramène la main gauche près de la hanche pour préparer l’accent suivant."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#b54423"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#1d6176"
+    }
+  ],
+  "note": "Le bras marque le temps fort. Garde le poignet souple.",
+  "source": "https://triaeducativa.gencat.cat/web/.content/proves/proves-acces/arts-esceniques/dansa-urbana/contingut/continguts-dansa-urbana.pdf#page=2"
+}
