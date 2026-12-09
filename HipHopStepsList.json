@@ -539,6 +539,7 @@
   },
   {
     "id": "salsa-step",
+    "sequence": "illustrations/salsa-step/illustration.json",
     "name": "Salsa Step",
     "favorite": true,
     "aliases": [],

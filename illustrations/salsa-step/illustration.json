@@ -1,0 +1,37 @@
+{
+  "view": "Pieds vus de dessus et bassin de trois quarts",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Avance sur le gauche",
+      "alt": "Fais un pas en avant du pied gauche et prends le poids sur ce pied."
+    },
+    {
+      "file": "02.svg",
+      "title": "Touche du droit",
+      "alt": "Le pied droit touche près du gauche, sans prendre le poids."
+    },
+    {
+      "file": "03.svg",
+      "title": "Recule sur le droit",
+      "alt": "Recule le pied droit et transfère le poids dessus."
+    },
+    {
+      "file": "04.svg",
+      "title": "Touche du gauche",
+      "alt": "Le pied gauche rejoint le droit pour une touche sans transfert."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ],
+  "note": "La plante pleine et entourée marque l’appui. Variante en touches. La silhouette montre le bassin qui accompagne les appuis avant et arrière.",
+  "source": "https://dancewithceech.com/blog/house-salsa-step"
+}
