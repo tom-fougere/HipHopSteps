@@ -20,11 +20,11 @@
   "legend": [
     {
       "label": "Jambe droite",
-      "color": "#185771"
+      "color": "#af3e1d"
     },
     {
       "label": "Jambe gauche",
-      "color": "#af3e1d"
+      "color": "#185771"
     }
   ],
   "note": "Les mains peuvent accompagner le mouvement de poussée et de traction."

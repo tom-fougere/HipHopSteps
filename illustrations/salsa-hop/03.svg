@@ -2,19 +2,18 @@
   <title>Replace le droit derrière</title>
   <desc>Retire le talon et repose le pied droit à l’arrière.</desc>
   <path d="M17 94H124" stroke="#ada599" stroke-width="1.5"/>
-  <ellipse cx="44" cy="94" rx="11" ry="3" fill="#d2d3cd"/>
   <g fill="none" stroke="#222323" stroke-linecap="round" stroke-linejoin="round">
     <g stroke-width="5">
       <path d="M69 55L51 70L43 90" stroke="#af3e1d"/>
       <path d="M73 55L89 68L94 90" stroke="#185771"/>
-      <path d="M39 92l12 -1" stroke="#af3e1d" stroke-width="4"/>
-      <path d="M90 92l12 -1" stroke="#185771" stroke-width="4"/>
-      <path d="M62 29L53 43L42 38M69 31L86 41L95 34" stroke-width="3.5"/>
+      <path d="M39 92 h13" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round"/>
+      <path d="M90 92 h13" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round"/>
+      <path d="M62 29L53 43L42 38" stroke="#af3e1d" stroke-width="3.5"/><path d="M69 31L86 41L95 34" stroke="#185771" stroke-width="3.5"/>
     </g>
-    <path d="M58 29Q67 25 75 31L78 56Q70 60 62 54Z" fill="#e8e1d6" stroke-width="2.6"/>
+    <rect x="58" y="29" width="17" height="26" fill="#e8e1d6" stroke-width="2.6"/>
     <path d="M68 26l2-4" stroke-width="2.6"/>
     <circle cx="71" cy="15" r="8" fill="#f7f3eb" stroke-width="2.4"/>
     <path d="M77 14l3 2-3 1" stroke-width="1.5"/>
   </g>
-  <path d="M60 99H32m5-4-5 4 5 4" fill="none" stroke="#42413e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 99H32m5-4-5 4 5 4" fill="none" stroke="#af3e1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

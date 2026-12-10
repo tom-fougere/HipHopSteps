@@ -11,5 +11,9 @@
       "title": "Inverse le côté",
       "alt": "Inverse le côté."
     }
+  ],
+  "legend": [
+    { "label": "Côté droit", "color": "#af3e1d" },
+    { "label": "Côté gauche", "color": "#185771" }
   ]
 }

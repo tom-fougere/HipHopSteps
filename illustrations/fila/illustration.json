@@ -11,5 +11,9 @@
       "title": "Recule, saute et frappe",
       "alt": "Recule, saute et frappe."
     }
+  ],
+  "legend": [
+    { "label": "Côté droit", "color": "#af3e1d" },
+    { "label": "Côté gauche", "color": "#185771" }
   ]
 }

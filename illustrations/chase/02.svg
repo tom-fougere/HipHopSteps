@@ -3,23 +3,23 @@
   <desc>Le pied gauche suit le droit et prend brièvement le poids en restant en retrait.</desc>
   <defs>
     <marker id="arrow" markerWidth="6" markerHeight="6" viewBox="0 0 6 6" refX="5" refY="3" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M1 1L5 3L1 5" fill="none" stroke="#42413e" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1 1L5 3L1 5" fill="none" stroke="#185771" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     </marker>
   </defs>
   <path d="M14 31V13m-4 5 4-5 4 5" fill="none" stroke="#5c5650" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <g transform="translate(65 61) rotate(15)">
-    <ellipse cy="2" rx="14" ry="24" fill="none" stroke="#185771" stroke-width="2"/><path d="M-7 12 C-10 5-7 1-8-7 C-9-17-2-22 4-18 C9-15 9-7 7-1 L5 10 Q1 16-7 12Z" fill="#185771" stroke="#185771" stroke-width="2.6"/>
+    <path d="M-5 12 L-5 -3 Q-9 -19 0 -19 Q9 -19 7 -3 L5 12 Z" fill="#185771" stroke="#185771" stroke-width="2.6"/>
   </g>
   <g transform="translate(89 37) rotate(30)">
-    <path d="M-7 12 C-10 5-7 1-8-7 C-9-17-2-22 4-18 C9-15 9-7 7-1 L5 10 Q1 16-7 12Z" fill="#f7f3eb" stroke="#af3e1d" stroke-width="2.6"/>
+    <path d="M-5 12 L-5 -3 Q-9 -19 0 -19 Q9 -19 7 -3 L5 12 Z" fill="#f7f3eb" stroke="#af3e1d" stroke-width="2.6"/>
   </g>
-  <path d="M43 77 Q47 67 54 64" fill="none" stroke="#42413e" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M43 77 Q47 67 54 64" fill="none" stroke="#185771" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arrow)"/>
   <path d="M127 16V90" stroke="#ada599" stroke-width="1" stroke-dasharray="2 4"/>
   <g fill="none" stroke="#222323" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="163" cy="24" r="7" fill="#f7f3eb"/>
-    <path d="M162 32v5 M151 40Q162 34 174 41L172 49Q164 54 156 49Z" fill="#e8e1d6"/>
-    <path d="M151 40l-7 12 4 5m26-16 7 11 5-2"/>
-    <path d="M159 51L151 72l-3 15 M169 51L177 70l3 15"/>
+    <path d="M162 32v5" /><rect x="151" y="39" width="23" height="19" fill="#e8e1d6"/>
+    <path d="M151 40l-7 12 4 5" stroke="#af3e1d"/><path d="M174 41l7 11 5-2" stroke="#185771"/>
+    <path d="M159 51L151 72l-3 15" stroke="#af3e1d"/><path d="M169 51L177 70l3 15" stroke="#185771"/>
     <path d="M144 87h7m27-2h7"/>
   </g>
   <path d="M152 40q8 6 22 0" fill="none" stroke="#af3e1d" stroke-width="2" stroke-linecap="round"/>

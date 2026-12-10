@@ -6,9 +6,9 @@
     { "file": "03.svg", "title": "À plat, pivote à gauche", "alt": "Reviens pieds à plat puis pivote à gauche autour du talon gauche et de la pointe droite." }
   ],
   "legend": [
-    { "label": "Appui pointe", "color": "#185771" },
-    { "label": "Appui talon", "color": "#af3e1d" }
+    { "label": "Pied gauche", "color": "#185771" },
+    { "label": "Pied droit", "color": "#af3e1d" }
   ],
-  "note": "Les pointillés indiquent la position à plat.",
+  "note": "Le rond indique l’axe d’appui sur la pointe ou le talon.",
   "source": "https://www.youtube.com/watch?v=S0vC0Yfet-w"
 }

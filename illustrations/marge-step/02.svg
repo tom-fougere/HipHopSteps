@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 120">
   <defs>
-    <marker id="red" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#af3e1d"/></marker>
-    <marker id="blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#185771"/></marker>
-    <path id="shoe" d="M-5 10Q-8 9-7 3L-6-4Q-7-12 0-13Q6-13 7-7L5 3V8Q5 11-5 10Z"/>
+    <marker id="red" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#185771"/></marker>
+    <marker id="blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#af3e1d"/></marker>
+    <path id="shoe" d="M-4 10 L-4 0 L-7 -7 Q-7 -14 0 -14 Q7 -14 7 -7 L4 0 L4 10 Z"/>
   </defs>
   <g stroke-linecap="round" stroke-linejoin="round">
     <path d="M25 108H129" fill="none" stroke="#b7b1a5" stroke-width="1" />
     <g transform="translate(0)">
     <circle cx="77" cy="24" r="9" fill="#f7f3eb" stroke="#252726" stroke-width="3"/>
-    <path d="M77 33l2 8-2 23m-14-23q14-7 28 0" fill="none" stroke="#252726" stroke-width="3" />
-    <path d="M63 41l-10 9 10 5m28-14 10 9-10 5" fill="none" stroke="#252726" stroke-width="3" />
-    <path d="M77 64l-12 19-4 23h-9" fill="none" stroke="#185771" stroke-width="4" />
-    <path d="M77 64l18 17 2 25h10" fill="none" stroke="#af3e1d" stroke-width="4" />
+    <rect x="63" y="37" width="28" height="27" fill="#f7f3eb" stroke="#252726" stroke-width="3"/>
+    <path d="M63 41l-10 9 10 5" fill="none" stroke="#af3e1d" stroke-width="3"/><path d="M91 41l10 9-10 5" fill="none" stroke="#185771" stroke-width="3"/>
+    <path d="M77 64l-12 19-4 23h-9" fill="none" stroke="#af3e1d" stroke-width="4" />
+    <path d="M77 64l18 17 2 25h10" fill="none" stroke="#185771" stroke-width="4" />
     </g>
   </g>
 </svg>

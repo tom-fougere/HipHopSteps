@@ -19,12 +19,12 @@
   ],
   "legend": [
     {
-      "label": "Jambe droite",
-      "color": "#b54423"
+      "label": "Côté droit",
+      "color": "#af3e1d"
     },
     {
-      "label": "Jambe gauche",
-      "color": "#1d6176"
+      "label": "Côté gauche",
+      "color": "#185771"
     }
   ],
   "note": "Version de base avec les talons. Laisse la jambe de soutien porter le poids et garde les accents de bras libres.",

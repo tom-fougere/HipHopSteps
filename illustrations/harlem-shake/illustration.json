@@ -14,8 +14,12 @@
   ],
   "legend": [
     {
-      "label": "Accent vers l’avant",
+      "label": "Côté droit",
       "color": "#af3e1d"
+    },
+    {
+      "label": "Côté gauche",
+      "color": "#185771"
     }
   ]
 }

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 154 120">
   <defs>
-    <marker id="red" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#af3e1d"/></marker>
-    <marker id="blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#185771"/></marker>
-    <path id="shoe" d="M-5 10Q-8 9-7 3L-6-4Q-7-12 0-13Q6-13 7-7L5 3V8Q5 11-5 10Z"/>
+    <marker id="red" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#185771"/></marker>
+    <marker id="blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#af3e1d"/></marker>
+    <path id="shoe" d="M-4 10 L-4 0 L-7 -7 Q-7 -14 0 -14 Q7 -14 7 -7 L4 0 L4 10 Z"/>
   </defs>
   <g stroke-linecap="round" stroke-linejoin="round">
-    <use href="#shoe" transform="translate(49 59) rotate(0)" fill="#f7f3eb" stroke="#af3e1d" stroke-width="2.5"/>
-    <use href="#shoe" transform="translate(105 59) rotate(0)" fill="#f7f3eb" stroke="#185771" stroke-width="2.5"/>
+    <use href="#shoe" transform="translate(49 59) rotate(0)" fill="#f7f3eb" stroke="#185771" stroke-width="2.5"/>
+    <use href="#shoe" transform="translate(105 59) rotate(0)" fill="#f7f3eb" stroke="#af3e1d" stroke-width="2.5"/>
     <path d="M77 42 112 74 77 100 42 74Z" fill="none" stroke="#b7b1a5" stroke-width="1.5" stroke-dasharray="3 4"/>
-    <ellipse cx="77" cy="74" rx="14" ry="5" fill="none" stroke="#b7b1a5" stroke-dasharray="3 3"/>
-    <path d="M77 74 L51.8 74" fill="none" stroke="#af3e1d" stroke-width="2" marker-end="url(#red)"/>
-    <ellipse cx="42" cy="74" rx="14" ry="5" fill="#f7f3eb" stroke="#af3e1d" stroke-width="3"/>
+    <rect x="63" y="69" width="28" height="10" fill="none" stroke="#b7b1a5" stroke-dasharray="3 3"/>
+    <path d="M77 74 L51.8 74" fill="none" stroke="#185771" stroke-width="2" marker-end="url(#red)"/>
+    <rect x="28" y="69" width="28" height="10" fill="#f7f3eb" stroke="#185771" stroke-width="3"/>
   </g>
 </svg>

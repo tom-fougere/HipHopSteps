@@ -16,5 +16,9 @@
       "title": "Genou gauche levé, appui droit",
       "alt": "En appui sur la jambe droite, soulève le genou gauche."
     }
+  ],
+  "legend": [
+    { "label": "Jambe droite", "color": "#af3e1d" },
+    { "label": "Jambe gauche", "color": "#185771" }
   ]
 }

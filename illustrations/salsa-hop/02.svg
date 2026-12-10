@@ -2,19 +2,19 @@
   <title>Talon droit, pointe ouverte</title>
   <desc>Présente le talon droit vers l’avant et oriente la pointe vers l’extérieur. Le gauche te stabilise.</desc>
   <path d="M17 94H124" stroke="#ada599" stroke-width="1.5"/>
-  <ellipse cx="86" cy="94" rx="11" ry="3" fill="#d2d3cd"/>
   <g fill="none" stroke="#222323" stroke-linecap="round" stroke-linejoin="round">
     <g stroke-width="5">
       <path d="M66 55L87 71L107 90" stroke="#af3e1d"/>
       <path d="M71 57L79 73L85 90" stroke="#185771"/>
-      <path d="M103 92l10 -6" stroke="#af3e1d" stroke-width="4"/>
-      <path d="M81 92l12 -1" stroke="#185771" stroke-width="4"/>
-      <path d="M64 30L54 44L43 43M73 31L86 40L94 34" stroke-width="3.5"/>
+      <path d="M103 92 h11" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round"/>
+      <path d="M81 92 h13" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round"/>
+      <path d="M64 30L54 44L43 43" stroke="#af3e1d" stroke-width="3.5"/><path d="M73 31L86 40L94 34" stroke="#185771" stroke-width="3.5"/>
     </g>
-    <path d="M62 29Q71 25 79 31L76 56Q68 60 60 54Z" fill="#e8e1d6" stroke-width="2.6"/>
+    <rect x="62" y="29" width="17" height="26" fill="#e8e1d6" stroke-width="2.6"/>
     <path d="M72 26l2-4" stroke-width="2.6"/>
     <circle cx="75" cy="15" r="8" fill="#f7f3eb" stroke-width="2.4"/>
     <path d="M81 14l3 2-3 1" stroke-width="1.5"/>
   </g>
-  <path d="M101 74Q112 65 122 67m-5-4 5 4-5 4" fill="none" stroke="#42413e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="104" cy="90" r="2.5" fill="#f7f3eb" stroke="#af3e1d" stroke-width="1"/>
+  <path d="M101 74Q112 65 122 67m-5-4 5 4-5 4" fill="none" stroke="#af3e1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

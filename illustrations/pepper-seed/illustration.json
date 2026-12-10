@@ -18,8 +18,8 @@
     }
   ],
   "legend": [
-    { "label": "Pied d’appui", "color": "#185771" },
-    { "label": "Épaule en avant", "color": "#af3e1d" }
+    { "label": "Côté droit", "color": "#af3e1d" },
+    { "label": "Côté gauche", "color": "#185771" }
   ],
   "note": "Alterne sur le rebond.",
   "source": "https://www.youtube.com/watch?v=4gtZYnX8fas"

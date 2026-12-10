@@ -16,5 +16,9 @@
       "title": "Pas à gauche, bras à droite",
       "alt": "Pas à gauche, bras à droite."
     }
+  ],
+  "legend": [
+    { "label": "Côté droit", "color": "#af3e1d" },
+    { "label": "Côté gauche", "color": "#185771" }
   ]
 }

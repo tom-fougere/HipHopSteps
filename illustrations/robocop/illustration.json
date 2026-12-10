@@ -17,6 +17,10 @@
       "alt": "Genoux souples, incline à droite le cadre formé par les bras pliés."
     }
   ],
+  "legend": [
+    { "label": "Côté droit", "color": "#af3e1d" },
+    { "label": "Côté gauche", "color": "#185771" }
+  ],
   "note": "Alterne en gardant le rebond.",
   "source": "https://howcast.com/videos/505185-how-to-do-the-robocop-hip-hop-dancing/"
 }

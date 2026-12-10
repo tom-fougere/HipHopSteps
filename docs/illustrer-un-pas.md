@@ -4,6 +4,16 @@
 2. Dessine **un SVG original par imagette, sur fond transparent**. Privilégie des traits simples et un cadrage lisible à petite taille. Choisis la vue qui révèle le geste et conserve la même échelle pour les images prises sous le même angle. Ajoute une flèche si elle rend le mouvement plus clair.
 3. Range les fichiers `01.svg`, `02.svg`, etc. et un fichier `illustration.json` dans `illustrations/<id-du-pas>/`.
 
+## Conventions graphiques
+
+- Représente le corps par un rectangle et les membres par des barres simples. Choisis la vue qui montre le geste, y compris le bassin, le buste ou les bras lorsqu’ils sont importants.
+- Dans une vue centrée sur les pieds, dessine-les comme des poires rectangulaires : le devant est plus large et arrondi, le talon plus étroit. Sur un personnage entier ou partiel, représente les jambes et les pieds par des barres simples.
+- Pour montrer un appui sur le talon ou sur la pointe, place un rond directement sur cette zone du pied. Évite les cercles autour des pieds.
+- Représente le mouvement en couleur. Distingue toujours la droite et la gauche avec les couleurs du répertoire : rouge `#af3e1d` pour la droite et bleu `#185771` pour la gauche. Identifie ces côtés dans la légende et les textes alternatifs.
+- Limite chaque séquence à 3 ou 4 imagettes maximum. Deux suffisent si elles montrent clairement le geste.
+- Ajoute une flèche uniquement lorsqu’elle aide vraiment à comprendre la direction.
+- Pour un mouvement symétrique, montre de préférence la signature d’un seul côté et indique comment l’inverser dans la consigne.
+
 ## Données à conserver avec les SVG
 
 Lors de la conversion d’un SVG composite, relève tous les textes et repères avant de découper la séquence. Garde dans chaque SVG le dessin, les flèches de mouvement et les couleurs qui identifient les membres ou les appuis. Les titres, légendes et consignes vont dans `illustration.json`. Les cadres et séparateurs relèvent de la mise en page du site.
