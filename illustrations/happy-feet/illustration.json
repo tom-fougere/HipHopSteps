@@ -19,11 +19,11 @@
   ],
   "legend": [
     {
-      "label": "Pied droit",
+      "label": "Côté droit en mouvement",
       "color": "#af3e1d"
     },
     {
-      "label": "Pied gauche",
+      "label": "Côté gauche en mouvement",
       "color": "#185771"
     }
   ],

@@ -8,11 +8,11 @@
   <path d="M34 105 H48" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round"/>
   <path d="M76 67 L91 82 L98 102" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M92 105 H105" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round"/>
-  <path d="M52 39 L44 56 L63 42" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M82 42 L88 55 L78 40" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M52 39 L44 56 L63 42" fill="none" stroke="#252726" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M82 42 L88 55 L78 40" fill="none" stroke="#252726" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="52" y="39" width="27" height="29" fill="#e8e1d6" stroke="#20211f" stroke-width="2.6"/>
   <path d="M65 29 L68 35" fill="none" stroke="#20211f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="65" cy="23" r="8" fill="#f7f3eb" stroke="#20211f" stroke-width="2.3"/>
   <path d="M32 63 V78" fill="none" stroke="#af3e1d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
-  <path d="M108 63 V78" fill="none" stroke="#af3e1d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+  <path d="M108 63 V78" fill="none" stroke="#185771" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
 </svg>

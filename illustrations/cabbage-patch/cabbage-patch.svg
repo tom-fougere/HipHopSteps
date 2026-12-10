@@ -12,15 +12,16 @@
     <path d="M133 88 Q144 112 198 115"/>
     <path d="M222 115 Q278 112 287 87"/>
   </g>
-  <g fill="#185771">
-    <circle cx="281" cy="79" r="4"/><circle cx="294" cy="79" r="4"/>
-    <circle cx="203" cy="41" r="4"/><circle cx="216" cy="41" r="4"/>
-    <circle cx="126" cy="79" r="4"/><circle cx="139" cy="79" r="4"/>
-    <circle cx="203" cy="115" r="4"/><circle cx="216" cy="115" r="4"/>
+  <g>
+    <circle cx="281" cy="79" r="4" fill="#af3e1d"/><circle cx="294" cy="79" r="4" fill="#185771"/>
+    <circle cx="203" cy="41" r="4" fill="#af3e1d"/><circle cx="216" cy="41" r="4" fill="#185771"/>
+    <circle cx="126" cy="79" r="4" fill="#af3e1d"/><circle cx="139" cy="79" r="4" fill="#185771"/>
+    <circle cx="203" cy="115" r="4" fill="#af3e1d"/><circle cx="216" cy="115" r="4" fill="#185771"/>
   </g>
   <g fill="none" stroke="#222323" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <path d="M194 130 Q209 136 224 130"/>
-    <path d="M194 130 185 117 203 115 M224 130 233 117 216 115"/>
+    <path d="M194 130 185 117 203 115" stroke="#af3e1d"/>
+    <path d="M224 130 233 117 216 115" stroke="#185771"/>
     <circle cx="209" cy="140" r="9"/>
   </g>
   <g font-family="system-ui,sans-serif" font-size="13" text-anchor="middle" fill="#222323">

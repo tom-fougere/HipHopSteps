@@ -11,10 +11,10 @@
     <rect x="45.35" y="33" width="20" height="32" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
     <circle cx="55.35" cy="20" r="8" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
     <path d="M52.35 19h1m4 0h1" fill="none" stroke="#292727" stroke-width="2"/>
-    <path d="M49 72L44 94 42 104" fill="none" stroke="#af3e1d" stroke-width="5"/>
-    <path d="M35 105 h10" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round"/>
-    <path d="M61 72L66 93 70 104" fill="none" stroke="#185771" stroke-width="5"/>
-    <path d="M68 105 h10" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round"/>
+    <path d="M49 72L44 94 42 104" fill="none" stroke="#292727" stroke-width="5"/>
+    <path d="M35 105 h10" fill="none" stroke="#292727" stroke-width="4" stroke-linecap="round"/>
+    <path d="M61 72L66 93 70 104" fill="none" stroke="#292727" stroke-width="5"/>
+    <path d="M68 105 h10" fill="none" stroke="#292727" stroke-width="4" stroke-linecap="round"/>
     <g fill="none" stroke="#af3e1d" stroke-width="1.8" marker-end="url(#fleche)">
 
     </g>

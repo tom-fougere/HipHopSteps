@@ -8,7 +8,7 @@
   </defs>
   <path d="M14 31V13m-4 5 4-5 4 5" fill="none" stroke="#5c5650" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <g transform="translate(79 60) rotate(0)">
-    <path d="M-5 12 L-5 -3 Q-9 -19 0 -19 Q9 -19 7 -3 L5 12 Z" fill="#f7f3eb" stroke="#185771" stroke-width="2.6"/>
+    <path d="M-5 12 L-5 -3 Q-9 -19 0 -19 Q9 -19 7 -3 L5 12 Z" fill="#f7f3eb" stroke="#252726" stroke-width="2.6"/>
   </g>
   <g transform="translate(108 27) rotate(34)">
     <path d="M-5 12 L-5 -3 Q-9 -19 0 -19 Q9 -19 7 -3 L5 12 Z" fill="#af3e1d" stroke="#af3e1d" stroke-width="2.6"/>

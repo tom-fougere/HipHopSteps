@@ -11,7 +11,7 @@
     <path d="M-5 12 L-5 -3 Q-9 -19 0 -19 Q9 -19 7 -3 L5 12 Z" fill="#185771" stroke="#185771" stroke-width="2.6"/>
   </g>
   <g transform="translate(104 61) rotate(18)">
-    <path d="M-5 12 L-5 -3 Q-9 -19 0 -19 Q9 -19 7 -3 L5 12 Z" fill="#f7f3eb" stroke="#af3e1d" stroke-width="2.6"/>
+    <path d="M-5 12 L-5 -3 Q-9 -19 0 -19 Q9 -19 7 -3 L5 12 Z" fill="#f7f3eb" stroke="#252726" stroke-width="2.6"/>
   </g>
   <path d="M49 73 Q59 73 70 68" fill="none" stroke="#185771" stroke-width="1.8" stroke-linecap="round" marker-end="url(#arrow)"/>
 </svg>

@@ -22,16 +22,6 @@
       "alt": "Ramène le bassin derrière pour terminer la boucle."
     }
   ],
-  "legend": [
-    {
-      "label": "Pied droit",
-      "color": "#af3e1d"
-    },
-    {
-      "label": "Pied gauche",
-      "color": "#185771"
-    }
-  ],
   "note": "Les rectangles montrent une trajectoire du bassin. Recommence la boucle sur les genoux souples ; les appuis peuvent accompagner.",
   "source": "https://www.youtube.com/watch?v=2SFBK4qnoTI"
 }

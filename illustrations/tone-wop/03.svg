@@ -7,8 +7,8 @@
     <path d="M47 48l-18 8-16-7" stroke="#af3e1d"/>
     <path d="M88 48l18 8 16-7" stroke="#185771"/>
     <path d="M55 73l-9 18 8 27 14 2" stroke="#af3e1d"/>
-    <path d="M82 73l8 20 2 21 13 2" stroke="#185771"/>
+    <path d="M82 73l8 20 2 21 13 2" stroke="#252726"/>
   </g>
   
-  <circle cx="54" cy="118" r="3" fill="#f7f3eb" stroke="#185771" stroke-width="1.5"/>
+  <circle cx="54" cy="118" r="3" fill="#f7f3eb" stroke="#af3e1d" stroke-width="1.5"/>
 </svg>

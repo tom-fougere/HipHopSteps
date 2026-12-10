@@ -5,12 +5,12 @@
     <path id="foot" d="M-5 12 L-5 1 L-8-10 Q-8-18 0-18 Q8-18 8-10 L5 1 L5 12 Z"/>
   </defs>
   <use href="#foot" x="48" y="28" fill="#f7f3eb" stroke="#185771" stroke-width="2.5"/>
-  <use href="#foot" x="85" y="62" fill="#f7f3eb" stroke="#af3e1d" stroke-width="2.5"/>
+  <use href="#foot" x="85" y="62" fill="#f7f3eb" stroke="#292727" stroke-width="2.5"/>
   <path d="M122 12 V92" fill="none" stroke="#d4cec3" stroke-width="1" stroke-dasharray="2 4"/>
   <circle cx="163" cy="21" r="7" fill="#f7f3eb" stroke="#252726" stroke-width="2"/>
   <rect x="157" y="29" width="21" height="27" fill="#f7f3eb" stroke="#252726" stroke-width="2"/>
   <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
-    <path d="M157 35 l-8 12 4 5 M157 56 l-7 14 -3 16" stroke="#185771"/>
-    <path d="M178 35 l8 12 -4 5 M178 56 l7 14 3 16" stroke="#af3e1d"/>
+    <path d="M157 35 l-8 12 4 5" stroke="#292727"/><path d="M157 56 l-7 14 -3 16" stroke="#185771"/>
+    <path d="M178 35 l8 12 -4 5" stroke="#292727"/><path d="M178 56 l7 14 3 16" stroke="#292727"/>
   </g>
 </svg>

@@ -10,7 +10,7 @@
     <path d="M94 23l4 2-4 2" fill="none" stroke="#252726" stroke-width="3"/><rect x="73" y="35" width="18" height="30" fill="#f7f3eb" stroke="#252726" stroke-width="3"/>
     <path d="M82 41l-8 13 14 2" fill="none" stroke="#af3e1d" stroke-width="3" />
     <path d="M78 65l14 15 10 26h8" fill="none" stroke="#af3e1d" stroke-width="4" />
-    <path d="M78 65l-7 19-9 22h7" fill="none" stroke="#185771" stroke-width="4" />
+    <path d="M78 65l-7 19-9 22h7" fill="none" stroke="#292727" stroke-width="4" />
     <path d="M77 98q7-7 19-5" fill="none" stroke="#af3e1d" stroke-width="2" marker-end="url(#blue)"/>
     <path d="M58 65q4-8 13-6" fill="none" stroke="#185771" stroke-width="2" marker-end="url(#red)"/>
   </g>

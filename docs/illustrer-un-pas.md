@@ -9,7 +9,7 @@
 - Représente le corps par un rectangle et les membres par des barres simples. Choisis la vue qui montre le geste, y compris le bassin, le buste ou les bras lorsqu’ils sont importants.
 - Dans une vue centrée sur les pieds, dessine-les comme des poires rectangulaires : le devant est plus large et arrondi, le talon plus étroit. Sur un personnage entier ou partiel, représente les jambes et les pieds par des barres simples.
 - Pour montrer un appui sur le talon ou sur la pointe, place un rond directement sur cette zone du pied. Évite les cercles autour des pieds.
-- Représente le mouvement en couleur. Distingue toujours la droite et la gauche avec les couleurs du répertoire : rouge `#af3e1d` pour la droite et bleu `#185771` pour la gauche. Identifie ces côtés dans la légende et les textes alternatifs.
+- Colore uniquement les membres qui bougent dans l’imagette : rouge `#af3e1d` pour le membre droit, bleu `#185771` pour le membre gauche. Dessine les membres immobiles en couleur neutre. Un rond d’appui indique séparément la zone de contact au sol, sans signifier que le membre bouge. Identifie les mouvements et les côtés dans la légende et les textes alternatifs.
 - Limite chaque séquence à 3 ou 4 imagettes maximum. Deux suffisent si elles montrent clairement le geste.
 - Ajoute une flèche uniquement lorsqu’elle aide vraiment à comprendre la direction.
 - Pour un mouvement symétrique, montre de préférence la signature d’un seul côté et indique comment l’inverser dans la consigne.

@@ -11,8 +11,8 @@
     <rect x="42.75" y="36" width="20" height="32" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
     <circle cx="52.75" cy="22" r="8" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
     <path d="M49.75 21h1m4 0h1" fill="none" stroke="#292727" stroke-width="2"/>
-    <path d="M45 75L43 93 43 104" fill="none" stroke="#af3e1d" stroke-width="5"/>
-    <path d="M36 105 h10" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round"/>
+    <path d="M45 75L43 93 43 104" fill="none" stroke="#292727" stroke-width="5"/>
+    <path d="M36 105 h10" fill="none" stroke="#292727" stroke-width="4" stroke-linecap="round"/>
     <path d="M57 75L68 81 91 82" fill="none" stroke="#185771" stroke-width="5"/>
     <path d="M89 82l4 4 5-7" fill="none" stroke="#185771" stroke-width="3.5"/>
     <g fill="none" stroke="#af3e1d" stroke-width="1.8" marker-end="url(#fleche)">

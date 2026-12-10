@@ -1,13 +1,31 @@
 {
   "view": "Bassin et appuis en miroir",
   "frames": [
-    { "file": "01.svg", "title": "Repose après la première levée", "alt": "Après avoir levé le genou droit vers l’intérieur, repose le pied droit." },
-    { "file": "02.svg", "title": "Relève le genou droit", "alt": "Lève à nouveau le genou droit vers l’intérieur, en appui sur le pied gauche." },
-    { "file": "03.svg", "title": "Appuis droit · gauche · droit", "alt": "Enchaîne trois appuis, droit, gauche, droit." }
+    {
+      "file": "01.svg",
+      "title": "Repose après la première levée",
+      "alt": "Après avoir levé le genou droit vers l’intérieur, repose le pied droit."
+    },
+    {
+      "file": "02.svg",
+      "title": "Relève le genou droit",
+      "alt": "Lève à nouveau le genou droit vers l’intérieur, en appui sur le pied gauche."
+    },
+    {
+      "file": "03.svg",
+      "title": "Appuis droit · gauche · droit",
+      "alt": "Enchaîne trois appuis, droit, gauche, droit."
+    }
   ],
   "legend": [
-    { "label": "Jambe droite", "color": "#af3e1d" },
-    { "label": "Jambe gauche", "color": "#185771" }
+    {
+      "label": "Côté droit en mouvement",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Côté gauche en mouvement",
+      "color": "#185771"
+    }
   ],
   "note": "Recommence en levant le genou gauche."
 }

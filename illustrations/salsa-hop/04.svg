@@ -9,7 +9,7 @@
       <path d="M71 47L84 62L82 80" stroke="#185771"/>
       <path d="M57 83 h13" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round"/>
       <path d="M78 82 h13" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round"/>
-      <path d="M62 24L49 36L42 28" stroke="#af3e1d" stroke-width="3.5"/><path d="M71 25L87 31L94 21" stroke="#185771" stroke-width="3.5"/>
+      <path d="M62 24L49 36L42 28" stroke="#252726" stroke-width="3.5"/><path d="M71 25L87 31L94 21" stroke="#252726" stroke-width="3.5"/>
     </g>
     <rect x="60" y="21" width="17" height="26" fill="#e8e1d6" stroke-width="2.6"/>
     <path d="M70 18l2-4" stroke-width="2.6"/>

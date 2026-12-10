@@ -18,8 +18,14 @@
     }
   ],
   "legend": [
-    { "label": "Côté droit", "color": "#af3e1d" },
-    { "label": "Côté gauche", "color": "#185771" }
+    {
+      "label": "Côté droit en mouvement",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Côté gauche en mouvement",
+      "color": "#185771"
+    }
   ],
   "note": "Alterne sur le rebond.",
   "source": "https://www.youtube.com/watch?v=4gtZYnX8fas"

@@ -9,12 +9,12 @@
     {
       "file": "02.svg",
       "title": "Déplace l’appui, marque un poing",
-      "alt": "Déplace le poids d’un côté et esquisse un geste court du poing devant le buste."
+      "alt": "Déplace l’appui vers la gauche et esquisse un geste court du poing gauche devant le buste."
     },
     {
       "file": "03.svg",
       "title": "Rebondis de l’autre côté",
-      "alt": "Passe le poids sur l’autre appui et marque le même accent avec l’autre poing."
+      "alt": "Passe l’appui vers la droite et marque le même accent avec le poing droit."
     }
   ],
   "note": "Repères de rebond et d’accent dansé. Garde les gestes des poings courts.",

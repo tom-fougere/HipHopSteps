@@ -5,8 +5,8 @@
     <path id="shoe" d="M-4 10 L-4 0 L-7 -7 Q-7 -14 0 -14 Q7 -14 7 -7 L4 0 L4 10 Z"/>
   </defs>
   <g stroke-linecap="round" stroke-linejoin="round">
-    <use href="#shoe" transform="translate(49 59) rotate(0)" fill="#f7f3eb" stroke="#185771" stroke-width="2.5"/>
-    <use href="#shoe" transform="translate(105 59) rotate(0)" fill="#f7f3eb" stroke="#af3e1d" stroke-width="2.5"/>
+    <use href="#shoe" transform="translate(49 59) rotate(0)" fill="#f7f3eb" stroke="#292727" stroke-width="2.5"/>
+    <use href="#shoe" transform="translate(105 59) rotate(0)" fill="#f7f3eb" stroke="#292727" stroke-width="2.5"/>
     <path d="M77 42 112 74 77 100 42 74Z" fill="none" stroke="#b7b1a5" stroke-width="1.5" stroke-dasharray="3 4"/>
     <rect x="63" y="69" width="28" height="10" fill="none" stroke="#b7b1a5" stroke-dasharray="3 3"/>
     <path d="M77 74 L77 92.72" fill="none" stroke="#185771" stroke-width="2" marker-end="url(#red)"/>
