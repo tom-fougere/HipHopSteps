@@ -1,0 +1,32 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Talon droit dehors, poids à gauche",
+      "alt": "Pose le talon droit sur le côté, pointe relevée. Le genou gauche fléchit sous le poids du corps."
+    },
+    {
+      "file": "02.svg",
+      "title": "Ramène le droit sous toi",
+      "alt": "Ramène le pied droit sous le bassin dans une transition légère et prépare le transfert sur cet appui."
+    },
+    {
+      "file": "03.svg",
+      "title": "Talon gauche dehors, poids à droite",
+      "alt": "Inverse. Pose le talon gauche sur le côté, pointe relevée, pendant que la jambe droite soutient le corps."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#b54423"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#1d6176"
+    }
+  ],
+  "note": "Version de base avec les talons. Laisse la jambe de soutien porter le poids et garde les accents de bras libres.",
+  "source": "https://www.youtube.com/watch?v=c11qFFGuxCw"
+}

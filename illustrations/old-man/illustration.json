@@ -1,0 +1,22 @@
+{
+  "view": "Vue de trois quarts",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Sur le pied gauche, lève le genou droit",
+      "alt": "Garde l’appui gauche, et laisse les hanches accompagner le genou droit levé."
+    },
+    {
+      "file": "02.svg",
+      "title": "Balaye le pied droit vers l’extérieur",
+      "alt": "Ouvre le genou puis pose le pied droit à droite pendant que le bassin revient."
+    },
+    {
+      "file": "03.svg",
+      "title": "Transfère sur le pied droit",
+      "alt": "Charge l’appui droit. Le pied gauche se libère pour reprendre le mouvement en miroir."
+    }
+  ],
+  "note": "Enchaîne de l’autre côté pour retrouver le balancement boogaloo.",
+  "source": "https://www.youtube.com/watch?v=qR4S8jOjKs8"
+}

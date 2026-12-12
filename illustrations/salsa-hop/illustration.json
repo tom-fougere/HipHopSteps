@@ -1,0 +1,37 @@
+{
+  "view": "Corps entier de trois quarts",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Avance sur le pied gauche",
+      "alt": "Pose le gauche devant et prends le poids. Le droit reste en retrait et les bras s’équilibrent."
+    },
+    {
+      "file": "02.svg",
+      "title": "Talon droit, pointe ouverte",
+      "alt": "Présente le talon droit vers l’avant et oriente la pointe vers l’extérieur. Le gauche te stabilise."
+    },
+    {
+      "file": "03.svg",
+      "title": "Replace le droit derrière",
+      "alt": "Retire le talon et repose le pied droit à l’arrière."
+    },
+    {
+      "file": "04.svg",
+      "title": "Rebondis sur place",
+      "alt": "Pousse brièvement sur le sol et amortis le petit saut. Les genoux restent souples."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Jambe droite",
+      "color": "#af3e1d"
+    }
+  ],
+  "note": "Variante avec pivot du talon. Garde le saut bas et laisse les bras accompagner le rebond.",
+  "source": "https://library.upol.cz/arl-upol/cs/csg/?key=81108960267&repo=upolrepo#page=37"
+}

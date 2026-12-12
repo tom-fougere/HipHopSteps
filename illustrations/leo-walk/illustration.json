@@ -1,0 +1,32 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Pas à droite, bassin sur l’appui",
+      "alt": "Fais un pas à droite, fléchis le genou et laisse le bassin suivre l’appui."
+    },
+    {
+      "file": "02.svg",
+      "title": "Croise le gauche devant",
+      "alt": "Avec un petit saut latéral, passe le pied gauche devant le droit. La jambe qui croise est au premier plan."
+    },
+    {
+      "file": "03.svg",
+      "title": "Rouvre les pieds et bascule",
+      "alt": "Réceptionne en rouvrant les pieds, puis balance le bassin vers l’autre appui."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#b54423"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#1d6176"
+    }
+  ],
+  "note": "Fais le même petit pas latéral de l’autre côté. Laisse les bras accompagner la bascule.",
+  "source": "https://triaeducativa.gencat.cat/web/.content/proves/proves-acces/arts-esceniques/dansa-urbana/contingut/continguts-dansa-urbana.pdf#page=2"
+}

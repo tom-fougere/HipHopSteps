@@ -1,0 +1,17 @@
+{
+  "view": "Schéma des axes et corps vu de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Tête tournée, épaules fixes",
+      "alt": "Tourne la tête vers la droite. Les épaules et les appuis restent orientés de face."
+    },
+    {
+      "file": "02.svg",
+      "title": "Les épaules suivent",
+      "alt": "Laisse les épaules rejoindre la direction du regard. Garde le regard et les appuis fixes pendant ce temps."
+    }
+  ],
+  "note": "La tête donne le départ. Garde un arrêt visible entre les deux orientations.",
+  "source": "https://czhao17.wixsite.com/popping/blank-wi71l"
+}

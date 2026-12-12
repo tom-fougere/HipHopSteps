@@ -1,0 +1,22 @@
+{
+  "view": "Vue de face en miroir",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Appui droit, accent droit",
+      "alt": "Charge le pied droit. Contracte brièvement le bras et la jambe droits ensemble."
+    },
+    {
+      "file": "02.svg",
+      "title": "Relâche en passant au milieu",
+      "alt": "Relâche l’accent et fais passer le poids d’un pied à l’autre."
+    },
+    {
+      "file": "03.svg",
+      "title": "Appui gauche, accent gauche",
+      "alt": "Charge le pied gauche. Contracte brièvement le bras et la jambe gauches ensemble."
+    }
+  ],
+  "note": "Le bras et la jambe du côté chargé marquent ensemble un accent bref. Les genoux restent souples.",
+  "source": "https://www.steezy.co/posts/how-to-learn-popping"
+}

@@ -1,0 +1,37 @@
+{
+  "view": "Pieds vus de dessus, version 18 temps",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Croise derrière à droite",
+      "alt": "Pas droit de côté, puis croise le gauche derrière. Ouvre de nouveau à droite et effleure le sol du talon gauche."
+    },
+    {
+      "file": "02.svg",
+      "title": "Inverse à gauche",
+      "alt": "Pas gauche de côté, croise le droit derrière, puis ouvre à gauche. Effleure le sol du talon droit."
+    },
+    {
+      "file": "03.svg",
+      "title": "Recule, puis avance et recule",
+      "alt": "Recule droit, gauche, droit, puis touche à côté du droit avec le gauche. Avance à gauche avec une touche du droit, puis recule à droite avec une touche du gauche."
+    },
+    {
+      "file": "04.svg",
+      "title": "Pivote d’un quart à gauche",
+      "alt": "Avance le gauche. Effleure le sol du talon droit et utilise cet élan pour tourner d’un quart à gauche."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    }
+  ],
+  "note": "Chaque imagette résume un motif. Recommence face au nouveau mur.",
+  "source": "https://www.copperknob.co.uk/stepsheets/XCZW7BV/electric-slide"
+}

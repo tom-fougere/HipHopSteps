@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 8 136 120">
+  <title>Rouvre et change de côté</title>
+  <desc>Rouvre les bras et transfère le poids pour repartir avec la jambe opposée.</desc>
+  <g fill="none" stroke="#222323" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="68" cy="27" r="8"/>
+    <path d="M68 35v9 M47 48l20-4 21 4 M52 48l3 25h27l2-25 M47 48l-18 8-16-7 M88 48l18 8 16-7 M55 73l-9 18 8 27 14 2 M82 73l8 20 2 21 13 2"/>
+  </g>
+  
+  <circle cx="54" cy="118" r="4" fill="#185771"/>
+</svg>

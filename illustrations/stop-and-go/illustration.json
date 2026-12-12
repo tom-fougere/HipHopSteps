@@ -1,0 +1,32 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Déplace le poids à droite",
+      "alt": "Ouvre le pied droit sur le côté et commence à basculer le poids vers ce pied."
+    },
+    {
+      "file": "02.svg",
+      "title": "Arrête le corps sur l’appui",
+      "alt": "Fléchis le genou droit, pose le poids dessus et fige brièvement la silhouette en lock, coudes ouverts."
+    },
+    {
+      "file": "03.svg",
+      "title": "Repars vers l’autre côté",
+      "alt": "Relâche l’arrêt et repousse sur la jambe droite pour déplacer le poids vers le pied gauche."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#b54423"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#1d6176"
+    }
+  ],
+  "note": "Exercice de base latéral. Il existe aussi des variantes avec un pas arrière et un pivot.",
+  "source": "https://dancewithceech.com/blog/master-the-funky-stop-n-go-a-locking-dance-move-that-oozes-swagger"
+}

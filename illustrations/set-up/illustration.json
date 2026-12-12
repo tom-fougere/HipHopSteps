@@ -1,0 +1,32 @@
+{
+  "view": "Pieds vus de dessus",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Ouvre à droite",
+      "alt": "Décale le pied droit sur le côté et prends le poids, genoux souples."
+    },
+    {
+      "file": "02.svg",
+      "title": "Rassemble les appuis",
+      "alt": "Rapproche le pied gauche et transfère brièvement le poids pour libérer le droit."
+    },
+    {
+      "file": "03.svg",
+      "title": "Change de direction",
+      "alt": "Repose le pied droit dans la nouvelle diagonale pour préparer le pas suivant."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    }
+  ],
+  "note": "La plante pleine et entourée marque l’appui. Garde le rebond entre les deux appuis et utilise la dernière ouverture pour lancer le prochain pas.",
+  "source": "https://www.youtube.com/watch?v=_D0F3rXqESc&t=78s"
+}

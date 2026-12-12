@@ -1,0 +1,32 @@
+{
+  "view": "Vue de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Prépare la main près de l’épaule",
+      "alt": "Sur deux appuis souples, plie le bras gauche et ramène la main près de l’épaule opposée."
+    },
+    {
+      "file": "02.svg",
+      "title": "Pointe et suis du regard",
+      "alt": "Déplie le bras gauche à la hauteur de l’épaule. L’index et le regard visent le même côté."
+    },
+    {
+      "file": "03.svg",
+      "title": "Relâche le bras, reprends le rebond",
+      "alt": "Ramène le bras gauche près du corps en reprenant le rebond dans les genoux."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#b54423"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#1d6176"
+    }
+  ],
+  "note": "Garde le regard dans la direction du doigt au moment de l’arrêt.",
+  "source": "https://www.locking.se/en/steps-and-moves"
+}

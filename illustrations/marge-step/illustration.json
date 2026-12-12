@@ -1,0 +1,32 @@
+{
+  "view": "Vue de face, en miroir",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Genou droit et poings vers le bas",
+      "alt": "Lève le genou droit sur le rebond en abaissant les deux poings. Garde l’appui sur la jambe gauche."
+    },
+    {
+      "file": "02.svg",
+      "title": "Repose et change d’appui",
+      "alt": "Repose le pied droit et relève les avant-bras pour préparer le prochain accent."
+    },
+    {
+      "file": "03.svg",
+      "title": "Genou gauche et poings vers le bas",
+      "alt": "Passe sur l’appui droit, lève le genou gauche et abaisse les deux poings."
+    }
+  ],
+  "legend": [
+    {
+      "label": "Jambe droite",
+      "color": "#185771"
+    },
+    {
+      "label": "Jambe gauche",
+      "color": "#af3e1d"
+    }
+  ],
+  "note": "Garde le rebond entre les deux accents.",
+  "source": "https://www.youtube.com/watch?v=YooXE445-C4"
+}

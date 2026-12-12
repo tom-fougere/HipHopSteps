@@ -1,0 +1,22 @@
+{
+  "view": "Schéma des axes et corps vu de face",
+  "frames": [
+    {
+      "file": "01.svg",
+      "title": "Pivote les pieds",
+      "alt": "Pivote les appuis vers un côté, les épaules et le regard restant de face."
+    },
+    {
+      "file": "02.svg",
+      "title": "Oriente le buste à son tour",
+      "alt": "Tourne les épaules dans la même direction. Garde les pieds et le regard fixes pendant ce temps."
+    },
+    {
+      "file": "03.svg",
+      "title": "Le regard rejoint l’axe",
+      "alt": "Termine avec la tête dans la même direction, sans reprendre la rotation des épaules ni des pieds."
+    }
+  ],
+  "note": "Marque chaque orientation séparément. La flèche désigne la partie qui tourne.",
+  "source": "https://czhao17.wixsite.com/popping/blank-byra8"
+}
