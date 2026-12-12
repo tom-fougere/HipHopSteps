@@ -29,10 +29,10 @@
     "favorite": true,
     "sequence": "illustrations/reebok/illustration.json",
     "illustrations": [
-      {"src":"illustrations/reebok/reebok.svg","width":420,"height":154,"view":"Bassin et appuis en miroir","alt":"Deux levées du genou droit, puis trois appuis droit, gauche, droit. Recommence en levant le genou gauche."}
+      {"src":"illustrations/reebok/reebok.svg","width":420,"height":154,"view":"Bassin et appuis en miroir","alt":"Une levée du genou droit, puis trois appuis droit, gauche, droit. Recommence en levant le genou gauche."}
     ],
     "aliases": [],
-    "description": "Ouvrir une jambe sur le côté, la croiser derrière l’autre, puis changer de direction.",
+    "description": "Lever le genou, puis enchaîner trois appuis. Recommencer de l’autre côté.",
     "styles": ["Newstyle"],
     "links": []
   },
