@@ -1,20 +1,188 @@
 {
-  "view": "Corps entier, de face",
+  "view": "De face",
   "frames": [
     {
       "file": "01.svg",
       "title": "Saute, bras haut",
-      "alt": "Saute, bras haut."
+      "alt": "Saute, bras haut.",
+      "pose": {
+        "bras_d": [
+          [
+            53,
+            53
+          ],
+          [
+            56,
+            66
+          ]
+        ],
+        "bras_g": [
+          [
+            90,
+            25
+          ],
+          [
+            93,
+            9
+          ]
+        ],
+        "jambe_d": [
+          [
+            60,
+            82
+          ],
+          [
+            58,
+            99
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            80,
+            82
+          ],
+          [
+            82,
+            99
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "bras_g",
+          "jambe_d",
+          "jambe_g"
+        ],
+        "fleches": [
+          {
+            "d": "M102 26 V12",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "02.svg",
       "title": "Balaie en diagonale",
-      "alt": "Balaie en diagonale."
+      "alt": "Balaie en diagonale.",
+      "pose": {
+        "bras_d": [
+          [
+            53,
+            53
+          ],
+          [
+            56,
+            66
+          ]
+        ],
+        "bras_g": [
+          [
+            74,
+            50
+          ],
+          [
+            56,
+            64
+          ]
+        ],
+        "jambe_d": [
+          [
+            60,
+            85
+          ],
+          [
+            59,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            80,
+            85
+          ],
+          [
+            81,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "bras_g"
+        ],
+        "fleches": [
+          {
+            "d": "M100 18 Q98 52 64 72",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "03.svg",
       "title": "Pose, épaules hautes",
-      "alt": "Pose, épaules hautes."
+      "alt": "Pose, épaules hautes.",
+      "pose": {
+        "bras_d": [
+          [
+            52,
+            50
+          ],
+          [
+            60,
+            58
+          ]
+        ],
+        "bras_g": [
+          [
+            88,
+            50
+          ],
+          [
+            80,
+            58
+          ]
+        ],
+        "jambe_d": [
+          [
+            56,
+            86
+          ],
+          [
+            60,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            84,
+            86
+          ],
+          [
+            80,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "bras_d",
+          "bras_g"
+        ],
+        "appui": [
+          "d",
+          "g"
+        ],
+        "fleches": [
+          {
+            "d": "M50 40 V28"
+          },
+          {
+            "d": "M90 40 V28"
+          }
+        ]
+      }
     }
   ],
   "legend": [
@@ -26,5 +194,6 @@
       "label": "Côté gauche en mouvement",
       "color": "#185771"
     }
-  ]
+  ],
+  "pose_vue": "face"
 }
