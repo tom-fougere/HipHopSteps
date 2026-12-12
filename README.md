@@ -20,6 +20,7 @@ Pour partager le site, choisis d’abord si le lien doit être public ou réserv
 
 ## Contribuer
 
+- [Liste des pas et préférences](docs/liste-des-pas.md)
 - [Liste des pas sélectionnés](HipHopStepsList.json)
 - [Guide pour ajouter un pas](docs/ajouter-un-pas.md)
 - [Consignes de travail pour l’agent](AGENTS.md)
