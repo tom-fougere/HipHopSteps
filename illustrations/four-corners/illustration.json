@@ -1,27 +1,105 @@
 {
-  "view": "Repères du bassin vus de dessus",
+  "view": "Vue de dessus, bassin et pieds",
   "frames": [
     {
       "file": "01.svg",
       "title": "Droite",
-      "alt": "Décale le bassin vers ta droite en gardant les genoux souples."
+      "alt": "Décale le bassin vers ta droite en gardant les genoux souples.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 36,
+            "y": 78
+          },
+          "d": {
+            "x": 104,
+            "y": 78
+          }
+        },
+        "bassin": {
+          "x": 82,
+          "y": 70
+        },
+        "bouge": [
+          "bassin"
+        ]
+      }
     },
     {
       "file": "02.svg",
       "title": "Devant",
-      "alt": "Amène ensuite le bassin devant, entre les deux appuis."
+      "alt": "Amène ensuite le bassin devant, entre les deux appuis.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 36,
+            "y": 78
+          },
+          "d": {
+            "x": 104,
+            "y": 78
+          }
+        },
+        "bassin": {
+          "x": 70,
+          "y": 56
+        },
+        "bouge": [
+          "bassin"
+        ]
+      }
     },
     {
       "file": "03.svg",
       "title": "Gauche",
-      "alt": "Décale le bassin vers ta gauche sur les genoux souples."
+      "alt": "Décale le bassin vers ta gauche sur les genoux souples.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 36,
+            "y": 78
+          },
+          "d": {
+            "x": 104,
+            "y": 78
+          }
+        },
+        "bassin": {
+          "x": 58,
+          "y": 70
+        },
+        "bouge": [
+          "bassin"
+        ]
+      }
     },
     {
       "file": "04.svg",
       "title": "Derrière",
-      "alt": "Ramène le bassin derrière pour terminer la boucle."
+      "alt": "Ramène le bassin derrière pour terminer la boucle.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 36,
+            "y": 78
+          },
+          "d": {
+            "x": 104,
+            "y": 78
+          }
+        },
+        "bassin": {
+          "x": 70,
+          "y": 84
+        },
+        "bouge": [
+          "bassin"
+        ]
+      }
     }
   ],
-  "note": "Les rectangles montrent une trajectoire du bassin. Recommence la boucle sur les genoux souples ; les appuis peuvent accompagner.",
-  "source": "https://www.youtube.com/watch?v=2SFBK4qnoTI"
+  "note": "Le danseur regarde vers le haut. Le rectangle est le bassin, le pointillé sa position précédente. Garde les genoux souples et recommence la boucle.",
+  "source": "https://www.youtube.com/watch?v=2SFBK4qnoTI",
+  "pose_vue": "dessus",
+  "boucle": true
 }

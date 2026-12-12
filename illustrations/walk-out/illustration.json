@@ -1,32 +1,107 @@
 {
-  "view": "Pieds vus de dessus et corps de profil",
+  "view": "Pieds vus de dessus",
   "frames": [
     {
       "file": "01.svg",
       "title": "Talon gauche devant",
-      "alt": "Reste en appui sur le droit et touche le sol devant avec le talon gauche, pointe ouverte."
+      "alt": "Reste en appui sur le droit et touche le sol devant avec le talon gauche, pointe ouverte.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 48,
+            "y": 44,
+            "rot": -30,
+            "appui": "talon"
+          },
+          "d": {
+            "x": 88,
+            "y": 72,
+            "appui": "plat"
+          }
+        },
+        "bouge": [
+          "g"
+        ],
+        "fleches": [
+          {
+            "d": "M40 82 Q32 66 38 56",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "02.svg",
       "title": "Avant-pied gauche derrière",
-      "alt": "Ramène le pied gauche vers l’arrière et touche de l’avant-pied, avec le poids toujours à droite."
+      "alt": "Ramène le pied gauche vers l’arrière et touche de l’avant-pied, avec le poids toujours à droite.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 50,
+            "y": 98,
+            "rot": -30,
+            "appui": "pointe"
+          },
+          "d": {
+            "x": 88,
+            "y": 72,
+            "appui": "plat"
+          }
+        },
+        "bouge": [
+          "g"
+        ],
+        "fleches": [
+          {
+            "d": "M34 50 Q26 70 36 88",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "03.svg",
       "title": "Repars en diagonale",
-      "alt": "Enchaîne le déplacement en réorientant les appuis vers la diagonale."
+      "alt": "Enchaîne le déplacement en réorientant les appuis vers la diagonale.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 38,
+            "y": 50,
+            "rot": -35,
+            "appui": "plat"
+          },
+          "d": {
+            "x": 88,
+            "y": 72,
+            "rot": -25,
+            "appui": "pointe"
+          }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M58 100 Q60 80 50 64",
+            "cote": "g"
+          }
+        ]
+      }
     }
   ],
   "legend": [
     {
-      "label": "Pied gauche en mouvement",
-      "color": "#185771"
+      "label": "Pied droit",
+      "color": "#af3e1d"
     },
     {
-      "label": "Pied droit en mouvement",
-      "color": "#af3e1d"
+      "label": "Pied gauche",
+      "color": "#185771"
     }
   ],
-  "note": "Le point indique le contact avec le sol. Les empreintes pâles montrent la position quittée. Tu peux reprendre en miroir sur l’autre pied.",
-  "source": "https://paec.ca/?wpfb_dl=86#page=32"
+  "note": "Le rond montre l’appui : talon, pointe ou pied à plat. Le pointillé montre la position quittée. Reprends en miroir sur l’autre pied.",
+  "source": "https://paec.ca/?wpfb_dl=86#page=32",
+  "pose_vue": "dessus"
 }

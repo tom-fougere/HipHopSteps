@@ -1,36 +1,260 @@
 {
-  "view": "Profil et demi-tour",
+  "view": "De profil",
   "frames": [
     {
       "file": "01.svg",
       "title": "Talon gauche derrière",
-      "alt": "Talon gauche derrière."
+      "alt": "Talon gauche derrière.",
+      "pose": {
+        "bras_d": [
+          [
+            77,
+            52
+          ],
+          [
+            80,
+            63
+          ]
+        ],
+        "bras_g": [
+          [
+            63,
+            52
+          ],
+          [
+            61,
+            63
+          ]
+        ],
+        "sens": "droite",
+        "jambe_d": [
+          [
+            72,
+            85
+          ],
+          [
+            70,
+            104
+          ]
+        ],
+        "pied_d": 0,
+        "jambe_g": [
+          [
+            63,
+            84
+          ],
+          [
+            48,
+            74
+          ]
+        ],
+        "pied_g": 230,
+        "bouge": [
+          "jambe_g"
+        ],
+        "appui": [
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M58 96 Q44 94 42 82",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "02.svg",
       "title": "Genou droit devant",
-      "alt": "Genou droit devant."
+      "alt": "Genou droit devant.",
+      "pose": {
+        "bras_d": [
+          [
+            77,
+            52
+          ],
+          [
+            80,
+            63
+          ]
+        ],
+        "bras_g": [
+          [
+            63,
+            52
+          ],
+          [
+            61,
+            63
+          ]
+        ],
+        "sens": "droite",
+        "jambe_d": [
+          [
+            90,
+            67
+          ],
+          [
+            89,
+            87
+          ]
+        ],
+        "pied_d": 0,
+        "jambe_g": [
+          [
+            69,
+            85
+          ],
+          [
+            70,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "jambe_d"
+        ],
+        "appui": [
+          "g"
+        ],
+        "fleches": [
+          {
+            "d": "M99 88 V72",
+            "cote": "d"
+          }
+        ]
+      }
     },
     {
       "file": "03.svg",
       "title": "Talon gauche derrière",
-      "alt": "Talon gauche derrière."
+      "alt": "Talon gauche derrière.",
+      "pose": {
+        "bras_d": [
+          [
+            77,
+            52
+          ],
+          [
+            80,
+            63
+          ]
+        ],
+        "bras_g": [
+          [
+            63,
+            52
+          ],
+          [
+            61,
+            63
+          ]
+        ],
+        "sens": "droite",
+        "jambe_d": [
+          [
+            72,
+            85
+          ],
+          [
+            70,
+            104
+          ]
+        ],
+        "pied_d": 0,
+        "jambe_g": [
+          [
+            63,
+            84
+          ],
+          [
+            48,
+            74
+          ]
+        ],
+        "pied_g": 230,
+        "bouge": [
+          "jambe_g",
+          "jambe_d"
+        ],
+        "appui": [
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M58 96 Q44 94 42 82",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "04.svg",
       "title": "Demi-tour, genou gauche",
-      "alt": "Demi-tour, genou gauche."
+      "alt": "Demi-tour, genou gauche.",
+      "pose": {
+        "bras_d": [
+          [
+            77,
+            52
+          ],
+          [
+            79,
+            63
+          ]
+        ],
+        "bras_g": [
+          [
+            63,
+            52
+          ],
+          [
+            60,
+            63
+          ]
+        ],
+        "sens": "gauche",
+        "jambe_g": [
+          [
+            50,
+            67
+          ],
+          [
+            51,
+            87
+          ]
+        ],
+        "pied_g": 180,
+        "jambe_d": [
+          [
+            69,
+            85
+          ],
+          [
+            70,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "bouge": [
+          "jambe_g"
+        ],
+        "appui": [
+          "d"
+        ]
+      }
     }
   ],
   "legend": [
     {
-      "label": "Côté gauche en mouvement",
-      "color": "#185771"
-    },
-    {
       "label": "Côté droit en mouvement",
       "color": "#af3e1d"
+    },
+    {
+      "label": "Côté gauche en mouvement",
+      "color": "#185771"
     }
   ],
-  "note": "Puis inverse les côtés."
+  "note": "Après le demi-tour, recommence avec les jambes inversées.",
+  "pose_vue": "profil"
 }

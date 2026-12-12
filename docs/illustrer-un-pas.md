@@ -1,18 +1,31 @@
 # Illustrer un pas
 
 1. Découpe le geste en **2, 3 ou 4 moments clés** dans l’ordre où on les danse. Chaque imagette doit montrer clairement un appui, une position ou un déplacement.
-2. Dessine **un SVG original par imagette, sur fond transparent**. Privilégie des traits simples et un cadrage lisible à petite taille. Choisis la vue qui révèle le geste et conserve la même échelle pour les images prises sous le même angle. Ajoute une flèche si elle rend le mouvement plus clair.
+2. Décris **une pose par imagette** dans `illustration.json`, puis génère les SVG avec le script (voir [Générer les SVG](#générer-les-svg)). Le script garde la même échelle et le même cadrage pour toute la séquence.
 3. Range les fichiers `01.svg`, `02.svg`, etc. et un fichier `illustration.json` dans `illustrations/<id-du-pas>/`.
 
 ## Conventions graphiques
 
-- Représente le corps par un rectangle et les membres par des barres simples. Choisis la vue qui montre le geste, y compris le bassin, le buste ou les bras lorsqu’ils sont importants.
-- Dans une vue centrée sur les pieds, dessine-les comme des poires rectangulaires : le devant est plus large et arrondi, le talon plus étroit. Sur un personnage entier ou partiel, représente les jambes et les pieds par des barres simples.
-- Pour montrer un appui sur le talon ou sur la pointe, place un rond directement sur cette zone du pied. Évite les cercles autour des pieds.
-- Colore uniquement les membres qui bougent dans l’imagette : rouge `#af3e1d` pour le membre droit, bleu `#185771` pour le membre gauche. Dessine les membres immobiles en couleur neutre. Un rond d’appui indique séparément la zone de contact au sol, sans signifier que le membre bouge. Identifie les mouvements et les côtés dans la légende et les textes alternatifs.
-- Limite chaque séquence à 3 ou 4 imagettes maximum. Deux suffisent si elles montrent clairement le geste.
-- Ajoute une flèche uniquement lorsqu’elle aide vraiment à comprendre la direction.
-- Pour un mouvement symétrique, montre de préférence la signature d’un seul côté et indique comment l’inverser dans la consigne.
+- **Toujours le même personnage.** Tête ronde, buste en rectangle arrondi, membres en barres avec genoux et coudes marqués. En vue de profil, un petit nez indique le sens du regard. En vue de face, deux yeux rappellent qu’on voit le danseur de face.
+- **La meilleure vue pour le pas, une seule par séquence.** Pieds seuls vus de dessus (Heel Toe, Walk Out), bassin vu de dessus (Four Corners), de face (Bart Simpson) ou de profil (Steve Martin). En vue de dessus, le danseur regarde vers le haut de l’écran. En vue de face, son côté droit est à gauche de l’écran, comme une personne face à toi.
+- **Couleur seulement sur les membres qui bougent.** Rouge `#af3e1d` toujours pour le côté droit, bleu `#185771` toujours pour le côté gauche. Le reste du corps est en noir.
+- **Rond d’appui quand l’appui compte.** Il se place sur la zone du pied en contact avec le sol (talon, pointe ou pied à plat), dans la couleur de son côté. Évite les cercles autour des pieds.
+- **Pas de surcharge.** La position précédente apparaît en pâle, seulement pour les membres qui viennent de bouger (traits pâles pour le corps, pointillés pour les pieds et le bassin). Une ou deux flèches au plus par imagette, seulement quand elles aident à comprendre la direction.
+- Limite chaque séquence à 2, 3 ou 4 imagettes. Pour un mouvement symétrique, montre un seul côté et indique comment l’inverser dans la consigne.
+
+## Générer les SVG
+
+Les SVG ne se dessinent plus à la main. Chaque entrée de `frames` porte une clé `pose`, et le script dessine le personnage commun.
+
+```powershell
+python scripts/dessiner-imagettes.py illustrations/<id-du-pas>
+```
+
+Dans `illustration.json`, `pose_vue` choisit la vue : `face`, `profil` ou `dessus`. Avec `"boucle": true`, la première imagette garde la trace de la dernière.
+
+- **Face et profil.** Le buste occupe le rectangle de 57 à 83 en x et de 34 à 66 en y, et la tête est centrée en (70, 23). Le sol est à y = 111, une cheville posée est vers y = 104. Chaque membre (`bras_d`, `bras_g`, `jambe_d`, `jambe_g`) liste deux points : coude puis main, ou genou puis cheville. `pied_d` et `pied_g` donnent l’angle du pied en degrés (0 vers la droite de l’écran, 180 vers la gauche). `inclinaison` tourne le buste, `sens` (`droite` ou `gauche`) oriente le profil.
+- **Dessus.** `pieds.g` et `pieds.d` donnent `x`, `y`, `rot` et l’`appui` éventuel (`talon`, `pointe` ou `plat`). `bassin` donne le centre du bassin.
+- **Commun.** `bouge` liste les membres, pieds ou le bassin qui bougent. `appui` liste les pieds d’appui en face ou en profil (`d`, `g`). `fleches` liste des tracés SVG (`d`) avec leur `cote` (`d`, `g`, ou rien pour une flèche noire).
 
 ## Données à conserver avec les SVG
 

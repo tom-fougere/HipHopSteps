@@ -1,14 +1,109 @@
 {
   "view": "Pieds vus de dessus",
   "frames": [
-    { "file": "01.svg", "title": "Pointe gauche, talon droit", "alt": "Pieds à plat, repère la pointe gauche et le talon droit comme axes de pivot." },
-    { "file": "02.svg", "title": "Pivote à droite", "alt": "Tourne les pieds vers la droite autour de la pointe gauche et du talon droit." },
-    { "file": "03.svg", "title": "À plat, pivote à gauche", "alt": "Reviens pieds à plat puis pivote à gauche autour du talon gauche et de la pointe droite." }
+    {
+      "file": "01.svg",
+      "title": "Pointe gauche, talon droit",
+      "alt": "Pieds à plat, repère la pointe gauche et le talon droit comme axes de pivot.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 49,
+            "y": 68,
+            "rot": 0,
+            "appui": "pointe"
+          },
+          "d": {
+            "x": 93,
+            "y": 68,
+            "rot": 0,
+            "appui": "talon"
+          }
+        }
+      }
+    },
+    {
+      "file": "02.svg",
+      "title": "Pivote à droite",
+      "alt": "Tourne les pieds vers la droite autour de la pointe gauche et du talon droit.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 49,
+            "y": 68,
+            "rot": -30,
+            "appui": "pointe"
+          },
+          "d": {
+            "x": 93,
+            "y": 68,
+            "rot": -30,
+            "appui": "talon"
+          }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M44.0 83.3 A24 24 0 0 0 56.0 80.1",
+            "cote": "g"
+          },
+          {
+            "d": "M97.0 50.9 A24 24 0 0 0 85.0 54.1",
+            "cote": "d"
+          }
+        ]
+      }
+    },
+    {
+      "file": "03.svg",
+      "title": "À plat, pivote à gauche",
+      "alt": "Reviens pieds à plat puis pivote à gauche autour du talon gauche et de la pointe droite.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 49,
+            "y": 68,
+            "rot": 30,
+            "appui": "talon"
+          },
+          "d": {
+            "x": 93,
+            "y": 68,
+            "rot": 30,
+            "appui": "pointe"
+          }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M33.0 54.1 A24 24 0 0 1 57.0 54.1",
+            "cote": "g"
+          },
+          {
+            "d": "M110.0 80.1 A24 24 0 0 1 86.0 80.1",
+            "cote": "d"
+          }
+        ]
+      }
+    }
   ],
   "legend": [
-    { "label": "Pied gauche", "color": "#185771" },
-    { "label": "Pied droit", "color": "#af3e1d" }
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    }
   ],
-  "note": "Le rond indique l’axe d’appui sur la pointe ou le talon.",
-  "source": "https://www.youtube.com/watch?v=S0vC0Yfet-w"
+  "note": "Le rond montre l’appui qui sert d’axe : pointe ou talon. Le pointillé montre la position quittée.",
+  "source": "https://www.youtube.com/watch?v=S0vC0Yfet-w",
+  "pose_vue": "dessus"
 }

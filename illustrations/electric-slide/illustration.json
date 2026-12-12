@@ -1,25 +1,129 @@
 {
-  "view": "Pieds vus de dessus, version 18 temps",
+  "view": "Pieds vus de dessus",
   "frames": [
     {
       "file": "01.svg",
       "title": "Croise derrière à droite",
-      "alt": "Pas droit de côté, puis croise le gauche derrière. Ouvre de nouveau à droite et effleure le sol du talon gauche."
+      "alt": "Pas droit de côté, puis croise le gauche derrière. Ouvre de nouveau à droite et effleure le sol du talon gauche.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 112,
+            "y": 88,
+            "appui": "pointe"
+          },
+          "d": {
+            "x": 100,
+            "y": 64,
+            "appui": "plat"
+          }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M82 44 H104",
+            "cote": "d"
+          },
+          {
+            "d": "M62 100 Q86 106 100 98",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "02.svg",
       "title": "Inverse à gauche",
-      "alt": "Pas gauche de côté, croise le droit derrière, puis ouvre à gauche. Effleure le sol du talon droit."
+      "alt": "Pas gauche de côté, croise le droit derrière, puis ouvre à gauche. Effleure le sol du talon droit.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 40,
+            "y": 64,
+            "appui": "plat"
+          },
+          "d": {
+            "x": 28,
+            "y": 88,
+            "appui": "pointe"
+          }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M58 44 H36",
+            "cote": "g"
+          },
+          {
+            "d": "M78 100 Q54 106 40 98",
+            "cote": "d"
+          }
+        ]
+      }
     },
     {
       "file": "03.svg",
       "title": "Recule, puis avance et recule",
-      "alt": "Recule droit, gauche, droit, puis touche à côté du droit avec le gauche. Avance à gauche avec une touche du droit, puis recule à droite avec une touche du gauche."
+      "alt": "Recule droit, gauche, droit, puis touche à côté du droit avec le gauche. Avance à gauche avec une touche du droit, puis recule à droite avec une touche du gauche.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 52,
+            "y": 92,
+            "appui": "pointe"
+          },
+          "d": {
+            "x": 88,
+            "y": 92,
+            "appui": "plat"
+          }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M70 52 V84"
+          }
+        ]
+      }
     },
     {
       "file": "04.svg",
       "title": "Pivote d’un quart à gauche",
-      "alt": "Avance le gauche. Effleure le sol du talon droit et utilise cet élan pour tourner d’un quart à gauche."
+      "alt": "Avance le gauche. Effleure le sol du talon droit et utilise cet élan pour tourner d’un quart à gauche.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 62,
+            "y": 56,
+            "rot": -90,
+            "appui": "plat"
+          },
+          "d": {
+            "x": 62,
+            "y": 86,
+            "rot": -90,
+            "appui": "talon"
+          }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M100 58 A30 30 0 0 0 76 36"
+          }
+        ]
+      }
     }
   ],
   "legend": [
@@ -32,6 +136,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Chaque imagette résume un motif. Recommence face au nouveau mur.",
-  "source": "https://www.copperknob.co.uk/stepsheets/XCZW7BV/electric-slide"
+  "note": "Chaque imagette résume un motif. Le pointillé montre la position de départ. Recommence face au nouveau mur.",
+  "source": "https://www.copperknob.co.uk/stepsheets/XCZW7BV/electric-slide",
+  "pose_vue": "dessus"
 }

@@ -1,20 +1,193 @@
 {
-  "view": "De face, en miroir",
+  "view": "De face",
   "frames": [
     {
       "file": "01.svg",
       "title": "Pas à droite, bras à gauche",
-      "alt": "Pas à droite, bras à gauche."
+      "alt": "Pas à droite, bras à gauche.",
+      "pose": {
+        "inclinaison": 8,
+        "bras_d": [
+          [
+            75,
+            52
+          ],
+          [
+            92,
+            56
+          ]
+        ],
+        "bras_g": [
+          [
+            97,
+            54
+          ],
+          [
+            110,
+            54
+          ]
+        ],
+        "jambe_d": [
+          [
+            52,
+            85
+          ],
+          [
+            42,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            79,
+            85
+          ],
+          [
+            80,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "bras_d",
+          "bras_g",
+          "jambe_d"
+        ],
+        "fleches": [
+          {
+            "d": "M88 31 Q102 33 108 43"
+          },
+          {
+            "d": "M56 109 H38",
+            "cote": "d"
+          }
+        ]
+      }
     },
     {
       "file": "02.svg",
       "title": "Rapproche et ramène les bras",
-      "alt": "Rapproche et ramène les bras."
+      "alt": "Rapproche et ramène les bras.",
+      "pose": {
+        "bras_d": [
+          [
+            53,
+            53
+          ],
+          [
+            58,
+            63
+          ]
+        ],
+        "bras_g": [
+          [
+            87,
+            53
+          ],
+          [
+            82,
+            63
+          ]
+        ],
+        "jambe_d": [
+          [
+            52,
+            85
+          ],
+          [
+            42,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            68,
+            85
+          ],
+          [
+            58,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "bras_d",
+          "bras_g",
+          "jambe_g"
+        ],
+        "fleches": [
+          {
+            "d": "M84 109 H70",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "03.svg",
       "title": "Pas à gauche, bras à droite",
-      "alt": "Pas à gauche, bras à droite."
+      "alt": "Pas à gauche, bras à droite.",
+      "pose": {
+        "inclinaison": -8,
+        "bras_d": [
+          [
+            43,
+            54
+          ],
+          [
+            30,
+            54
+          ]
+        ],
+        "bras_g": [
+          [
+            65,
+            52
+          ],
+          [
+            48,
+            56
+          ]
+        ],
+        "jambe_d": [
+          [
+            61,
+            85
+          ],
+          [
+            60,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            88,
+            85
+          ],
+          [
+            98,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "bras_d",
+          "bras_g",
+          "jambe_g"
+        ],
+        "fleches": [
+          {
+            "d": "M52 31 Q38 33 32 43"
+          },
+          {
+            "d": "M80 109 H98",
+            "cote": "g"
+          }
+        ]
+      }
     }
   ],
   "legend": [
@@ -26,5 +199,6 @@
       "label": "Côté gauche en mouvement",
       "color": "#185771"
     }
-  ]
+  ],
+  "pose_vue": "face"
 }
