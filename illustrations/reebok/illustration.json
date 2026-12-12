@@ -3,18 +3,13 @@
   "frames": [
     {
       "file": "01.svg",
-      "title": "Repose après la première levée",
-      "alt": "Après avoir levé le genou droit vers l’intérieur, repose le pied droit."
+      "title": "Lève le genou droit",
+      "alt": "Lève le genou droit vers l’intérieur, en appui sur le pied gauche."
     },
     {
       "file": "02.svg",
-      "title": "Relève le genou droit",
-      "alt": "Lève à nouveau le genou droit vers l’intérieur, en appui sur le pied gauche."
-    },
-    {
-      "file": "03.svg",
       "title": "Appuis droit · gauche · droit",
-      "alt": "Enchaîne trois appuis, droit, gauche, droit."
+      "alt": "Repose le pied droit et enchaîne trois appuis, droit, gauche, droit."
     }
   ],
   "legend": [
