@@ -24,16 +24,12 @@
   ],
   "legend": [
     {
-      "label": "Jambe gauche",
+      "label": "Côté gauche en mouvement",
       "color": "#185771"
     },
     {
-      "label": "Jambe droite",
+      "label": "Côté droit en mouvement",
       "color": "#af3e1d"
-    },
-    {
-      "label": "Sens du saut",
-      "color": "#222323"
     }
   ]
 }

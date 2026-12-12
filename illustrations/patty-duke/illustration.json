@@ -1,9 +1,9 @@
 {
   "view": "Vue de trois quarts",
   "frames": [
-    { "file": "01.svg", "title": "Pointe devant", "alt": "Touche le sol devant avec la pointe du pied libre." },
-    { "file": "02.svg", "title": "Petit saut et bras", "alt": "Fais un petit saut sur le pied d’appui en balançant un bras, main ouverte." },
-    { "file": "03.svg", "title": "Pivote et inverse", "alt": "Pivote légèrement et recommence de l’autre côté." }
+    { "file": "01.svg", "title": "Pointe gauche devant", "alt": "Touche le sol devant avec la pointe du pied gauche, en appui sur le droit." },
+    { "file": "02.svg", "title": "Saute et balance le bras", "alt": "Fais un petit saut sur le pied droit en balançant le bras gauche, main ouverte." },
+    { "file": "03.svg", "title": "Inverse la pointe", "alt": "Pivote légèrement et touche devant avec la pointe du pied droit, en appui sur le gauche." }
   ],
   "note": "Variante enseignée par MDS-Duo.",
   "source": "https://www.youtube.com/watch?v=rsumczyKEVI"

@@ -2,7 +2,7 @@
   <defs>
     <marker id="red" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#af3e1d"/></marker>
     <marker id="blue" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#185771"/></marker>
-    <path id="shoe" d="M-5 10Q-8 9-7 3L-6-4Q-7-12 0-13Q6-13 7-7L5 3V8Q5 11-5 10Z"/>
+    <path id="shoe" d="M-4 10 L-4 0 L-7 -7 Q-7 -14 0 -14 Q7 -14 7 -7 L4 0 L4 10 Z"/>
   </defs>
   <g stroke-linecap="round" stroke-linejoin="round">
     <use href="#shoe" transform="translate(63 37) rotate(0)" fill="none" stroke="#185771" stroke-width="2.5" stroke-dasharray="3 3" opacity=".55"/>

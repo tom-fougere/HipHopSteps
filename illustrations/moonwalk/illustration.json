@@ -6,8 +6,8 @@
     { "file": "03.svg", "title": "Inverse les appuis", "alt": "Pose le pied droit à plat et monte le talon gauche pour transférer le poids sur son avant-pied." }
   ],
   "legend": [
-    { "label": "Appui chargé", "color": "#af3e1d" },
-    { "label": "Pied qui glisse", "color": "#185771" }
+    { "label": "Jambe droite", "color": "#af3e1d" },
+    { "label": "Jambe gauche", "color": "#185771" }
   ],
   "note": "Alterne les pieds en reculant.",
   "source": "https://www.youtube.com/watch?v=Py82bWcPa0Q"

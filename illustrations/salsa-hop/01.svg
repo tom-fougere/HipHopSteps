@@ -2,19 +2,18 @@
   <title>Avance sur le pied gauche</title>
   <desc>Pose le gauche devant et prends le poids. Le droit reste en retrait et les bras s’équilibrent.</desc>
   <path d="M17 94H124" stroke="#ada599" stroke-width="1.5"/>
-  <ellipse cx="100" cy="94" rx="11" ry="3" fill="#d2d3cd"/>
   <g fill="none" stroke="#222323" stroke-linecap="round" stroke-linejoin="round">
     <g stroke-width="5">
-      <path d="M61 54L49 73L40 90" stroke="#af3e1d"/>
+      <path d="M61 54L49 73L40 90" stroke="#252726"/>
       <path d="M68 55L87 68L99 90" stroke="#185771"/>
-      <path d="M36 92l12 -1" stroke="#af3e1d" stroke-width="4"/>
-      <path d="M95 92l12 -1" stroke="#185771" stroke-width="4"/>
-      <path d="M59 29L53 47L45 46M67 29L83 36L89 29" stroke-width="3.5"/>
+      <path d="M36 92 h13" fill="none" stroke="#252726" stroke-width="4" stroke-linecap="round"/>
+      <path d="M95 92 h13" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round"/>
+      <path d="M59 29L53 47L45 46" stroke="#252726" stroke-width="3.5"/><path d="M67 29L83 36L89 29" stroke="#252726" stroke-width="3.5"/>
     </g>
-    <path d="M58 27Q67 23 75 29L70 55Q62 59 54 53Z" fill="#e8e1d6" stroke-width="2.6"/>
+    <rect x="58" y="27" width="17" height="26" fill="#e8e1d6" stroke-width="2.6"/>
     <path d="M68 24l2-4" stroke-width="2.6"/>
     <circle cx="71" cy="13" r="8" fill="#f7f3eb" stroke-width="2.4"/>
     <path d="M77 12l3 2-3 1" stroke-width="1.5"/>
   </g>
-  <path d="M79 98H111m-5-4 5 4-5 4" fill="none" stroke="#42413e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M79 98H111m-5-4 5 4-5 4" fill="none" stroke="#185771" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

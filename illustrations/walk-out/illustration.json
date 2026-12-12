@@ -18,8 +18,14 @@
     }
   ],
   "legend": [
-    { "label": "Pied gauche", "color": "#af3e1d" },
-    { "label": "Pied droit", "color": "#185771" }
+    {
+      "label": "Pied gauche en mouvement",
+      "color": "#185771"
+    },
+    {
+      "label": "Pied droit en mouvement",
+      "color": "#af3e1d"
+    }
   ],
   "note": "Le point indique le contact avec le sol. Les empreintes pâles montrent la position quittée. Tu peux reprendre en miroir sur l’autre pied.",
   "source": "https://paec.ca/?wpfb_dl=86#page=32"

@@ -19,12 +19,13 @@
   ],
   "legend": [
     {
-      "label": "Appui pointe",
-      "color": "#185771"
+      "label": "Côté droit en mouvement",
+      "color": "#af3e1d"
     },
     {
-      "label": "Appui talon",
-      "color": "#af3e1d"
+      "label": "Côté gauche en mouvement",
+      "color": "#185771"
     }
-  ]
+  ],
+  "note": "Le rond indique l’appui sur la pointe ou le talon."
 }

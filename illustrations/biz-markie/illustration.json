@@ -16,5 +16,15 @@
       "title": "Pose, épaules hautes",
       "alt": "Pose, épaules hautes."
     }
+  ],
+  "legend": [
+    {
+      "label": "Côté droit en mouvement",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Côté gauche en mouvement",
+      "color": "#185771"
+    }
   ]
 }

@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 100">
-  <defs><path id="foot" d="M-5 2 Q-7 0-6-7 L-5-15 Q-9-26-7-31 Q-5-36 0-36 Q7-36 8-30 Q9-26 5-15 L5-7 Q7 0 4 2Z"/></defs>
-  <g fill="#f7f3eb" stroke="#20211f" stroke-width="2" stroke-linejoin="round">
-    <use href="#foot" transform="translate(50 72) scale(-1 1)"/>
-    <use href="#foot" x="90" y="72"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <g transform="translate(93 68) rotate(0)"><path d="M-5 12 L-5 1 L-8 -9 Q-8 -16 0 -16 Q8 -16 8 -9 L5 1 L5 12 Z" fill="#f7f3eb" stroke="#252726" stroke-width="2.5"/><circle cx="0" cy="8" r="3" fill="#af3e1d"/></g><g transform="translate(49 68) rotate(0)"><path d="M-5 12 L-5 1 L-8 -9 Q-8 -16 0 -16 Q8 -16 8 -9 L5 1 L5 12 Z" fill="#f7f3eb" stroke="#252726" stroke-width="2.5"/><circle cx="0" cy="-10" r="3" fill="#185771"/></g>
   </g>
-  <circle cx="50" cy="36" r="4" fill="#185771"/><circle cx="90" cy="72" r="4" fill="#af3e1d"/>
 </svg>

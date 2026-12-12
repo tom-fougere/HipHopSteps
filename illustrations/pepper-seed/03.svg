@@ -1,13 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 130">
-  <defs><marker id="arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M1 1 6 4 1 7" fill="none" stroke="#af3e1d" stroke-width="1.5"/></marker></defs>
-  <g transform="translate(140 0) scale(-1 1)" fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <g stroke="#222323" stroke-width="4">
-      <circle cx="79" cy="22" r="9"/><path d="M79 31 82 69M62 45 98 40M62 45 52 62 59 72M98 40 108 58 101 69"/>
-      <path d="M82 69 65 91 56 110h-9"/>
-    </g>
-    <path d="M82 69 98 87 110 110h10" stroke="#185771" stroke-width="4"/>
-    <path d="M62 30q-8 3-8 10" stroke="#af3e1d" stroke-width="2.5" marker-end="url(#arrow)"/>
-    <path d="M20 113h105" stroke="#c1bbae"/>
-    <circle cx="62" cy="45" r="4" fill="#af3e1d" stroke="none"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120">
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="70" cy="18" r="8" fill="#f7f3eb" stroke="#252726" stroke-width="2"/><rect x="57" y="28" width="26" height="33" fill="#f7f3eb" stroke="#252726" stroke-width="2"/><path d="M57 35 44 52 48 66" fill="none" stroke="#252726" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M83 35 98 47 104 61" fill="none" stroke="#252726" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M62 61 52 82 39 104" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M78 61 92 82 100 104" fill="none" stroke="#252726" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
+  <path d="M74 31 H82" stroke="#185771" stroke-width="4" stroke-linecap="round"/>
 </svg>

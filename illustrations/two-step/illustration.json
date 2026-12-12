@@ -7,8 +7,9 @@
     { "file": "04.svg", "title": "Le droit rejoint", "alt": "Le pied droit rejoint le pied gauche." }
   ],
   "legend": [
-    { "label": "Pied qui bouge", "color": "#af3e1d" }
+    { "label": "Pied droit", "color": "#af3e1d" },
+    { "label": "Pied gauche", "color": "#185771" }
   ],
-  "note": "Pointillés : position de départ.",
+  "note": "Transfère le poids à chaque pas et garde un rebond souple.",
   "source": "https://www.youtube.com/watch?v=xvmNPLFoDEc"
 }

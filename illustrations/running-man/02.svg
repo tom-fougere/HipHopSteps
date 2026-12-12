@@ -1,15 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 38 180 154">
-  <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto">
-      <path d="m2 1 6 4-6 4" fill="none" stroke="#185771" stroke-width="1.6"/>
-    </marker>
-  </defs>
-  <path d="M29 170h122" fill="none" stroke="#c1bbae" stroke-width="2"/>
-  <g transform="translate(0 3)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
-    <circle cx="98" cy="62" r="10" stroke="#222323"/>
-    <path d="m106 60 5 4-5 3m-10 7-7 21-4 24M89 87 71 102 82 110M89 89l12 15 15-4" stroke="#222323"/>
-    <path d="M83 118 65 140 51 165h10" stroke="#185771"/>
-    <path d="M87 118 113 140 115 165h11" stroke="#af3e1d"/>
-    <path d="M88 181H44" stroke="#185771" stroke-width="3" marker-end="url(#arrow)"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120">
+  <path d="M24 111H116" stroke="#cbc5b9" stroke-width="1"/>
+  <rect x="57" y="34" width="26" height="32" fill="#f7f3eb" stroke="#252726" stroke-width="3" transform="rotate(0 70 50)"/><circle cx="70" cy="25" r="8" fill="#f7f3eb" stroke="#252726" stroke-width="2.5"/>
+  <polyline points="57,40 45,52 53,59" fill="none" stroke="#252726" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="83,40 96,53 105,51" fill="none" stroke="#252726" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="62,66 88,84 93,105" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="78,66 57,86 44,105" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M0 0 H10" transform="translate(93 105) rotate(0)" fill="none" stroke="#af3e1d" stroke-width="4" stroke-linecap="round"/><path d="M0 0 H10" transform="translate(44 105) rotate(0)" fill="none" stroke="#185771" stroke-width="4" stroke-linecap="round"/>
 </svg>

@@ -2,20 +2,20 @@
   <title id="titre">Scooby Doo — Annonce en Up Lock</title>
   <defs>
     <marker id="fleche" markerWidth="6" markerHeight="7" refX="5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M0 0L6 3.5 0 7Z" fill="#624940"/>
+      <path d="M0 0L6 3.5 0 7Z" fill="#af3e1d"/>
     </marker>
   </defs>
   <g stroke-linecap="round" stroke-linejoin="round">
     <path d="M8 109H104" stroke="#cec5b6" stroke-dasharray="2 3"/>
-    <path d="M45.35 36L27 43 28 23M65.35 36L82 45 85 24" fill="none" stroke="#292727" stroke-width="4.3"/>
-    <path d="M45.35 33Q55.35 29 65.35 33L62 65Q55 69 48 65Z" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
+    <path d="M45.35 36L27 43 28 23" fill="none" stroke="#af3e1d" stroke-width="4.3"/><path d="M65.35 36L82 45 85 24" fill="none" stroke="#185771" stroke-width="4.3"/>
+    <rect x="45.35" y="33" width="20" height="32" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
     <circle cx="55.35" cy="20" r="8" fill="#f3ebdc" stroke="#292727" stroke-width="2.6"/>
     <path d="M52.35 19h1m4 0h1" fill="none" stroke="#292727" stroke-width="2"/>
-    <path d="M49 72L44 94 42 104" fill="none" stroke="#b54423" stroke-width="5"/>
-    <path d="M45 104l-3 4h-8" fill="none" stroke="#b54423" stroke-width="3.5"/>
-    <path d="M61 72L66 93 70 104" fill="none" stroke="#1d6176" stroke-width="5"/>
-    <path d="M67 104l3 4h8" fill="none" stroke="#1d6176" stroke-width="3.5"/>
-    <g fill="none" stroke="#624940" stroke-width="1.8" marker-end="url(#fleche)">
+    <path d="M49 72L44 94 42 104" fill="none" stroke="#292727" stroke-width="5"/>
+    <path d="M35 105 h10" fill="none" stroke="#292727" stroke-width="4" stroke-linecap="round"/>
+    <path d="M61 72L66 93 70 104" fill="none" stroke="#292727" stroke-width="5"/>
+    <path d="M68 105 h10" fill="none" stroke="#292727" stroke-width="4" stroke-linecap="round"/>
+    <g fill="none" stroke="#af3e1d" stroke-width="1.8" marker-end="url(#fleche)">
 
     </g>
   </g>

@@ -19,12 +19,12 @@
   ],
   "legend": [
     {
-      "label": "Jambe droite",
-      "color": "#b54423"
+      "label": "Côté droit",
+      "color": "#af3e1d"
     },
     {
-      "label": "Jambe gauche",
-      "color": "#1d6176"
+      "label": "Côté gauche",
+      "color": "#185771"
     }
   ],
   "note": "L’accent se fait en haut. La dernière pose montre le lock bas dans l’enchaînement Up and Lock.",
