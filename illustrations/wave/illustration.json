@@ -1,14 +1,281 @@
 {
-  "view": "Buste de face",
+  "view": "De face",
   "frames": [
-    { "file": "01.svg", "title": "Lève la main droite", "alt": "Bras étendus sur les côtés, commence l’ondulation par la main droite." },
-    { "file": "02.svg", "title": "Passe au poignet puis au coude", "alt": "La vague progresse du poignet vers le coude, qui se relève." },
-    { "file": "03.svg", "title": "Soulève l’épaule", "alt": "L’épaule du même côté se soulève pour poursuivre l’ondulation." },
-    { "file": "04.svg", "title": "Traverse vers l’autre main", "alt": "La vague traverse le buste puis passe dans le bras opposé jusqu’aux doigts." }
+    {
+      "file": "01.svg",
+      "title": "Lève la main droite",
+      "alt": "Bras étendus sur les côtés, commence l’ondulation par la main droite.",
+      "pose": {
+        "jambe_d": [
+          [
+            61,
+            85
+          ],
+          [
+            60,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            79,
+            85
+          ],
+          [
+            80,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bras_d": [
+          [
+            45,
+            38
+          ],
+          [
+            32,
+            38
+          ],
+          [
+            26,
+            29
+          ]
+        ],
+        "bras_g": [
+          [
+            95,
+            38
+          ],
+          [
+            108,
+            38
+          ],
+          [
+            116,
+            38
+          ]
+        ],
+        "bouge": [
+          "bras_d"
+        ],
+        "fleches": [
+          {
+            "d": "M18 40 Q16 30 22 24",
+            "cote": "d"
+          }
+        ]
+      }
+    },
+    {
+      "file": "02.svg",
+      "title": "Passe au poignet puis au coude",
+      "alt": "La vague progresse du poignet vers le coude, qui se relève.",
+      "pose": {
+        "jambe_d": [
+          [
+            61,
+            85
+          ],
+          [
+            60,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            79,
+            85
+          ],
+          [
+            80,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bras_d": [
+          [
+            46,
+            31
+          ],
+          [
+            34,
+            27
+          ],
+          [
+            25,
+            32
+          ]
+        ],
+        "bras_g": [
+          [
+            95,
+            38
+          ],
+          [
+            108,
+            38
+          ],
+          [
+            116,
+            38
+          ]
+        ],
+        "bouge": [
+          "bras_d"
+        ],
+        "fleches": [
+          {
+            "d": "M40 42 V32",
+            "cote": "d"
+          }
+        ]
+      }
+    },
+    {
+      "file": "03.svg",
+      "title": "Soulève l’épaule",
+      "alt": "L’épaule du même côté se soulève pour poursuivre l’ondulation.",
+      "pose": {
+        "jambe_d": [
+          [
+            61,
+            85
+          ],
+          [
+            60,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            79,
+            85
+          ],
+          [
+            80,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "inclinaison": 6,
+        "bras_d": [
+          [
+            46,
+            32
+          ],
+          [
+            33,
+            36
+          ],
+          [
+            24,
+            40
+          ]
+        ],
+        "bras_g": [
+          [
+            95,
+            38
+          ],
+          [
+            108,
+            38
+          ],
+          [
+            116,
+            38
+          ]
+        ],
+        "bouge": [
+          "bras_d"
+        ],
+        "fleches": [
+          {
+            "d": "M52 34 V22",
+            "cote": "d"
+          }
+        ]
+      }
+    },
+    {
+      "file": "04.svg",
+      "title": "Traverse vers l’autre main",
+      "alt": "La vague traverse le buste puis passe dans le bras opposé jusqu’aux doigts.",
+      "pose": {
+        "jambe_d": [
+          [
+            61,
+            85
+          ],
+          [
+            60,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "jambe_g": [
+          [
+            79,
+            85
+          ],
+          [
+            80,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bras_d": [
+          [
+            45,
+            38
+          ],
+          [
+            32,
+            38
+          ],
+          [
+            24,
+            38
+          ]
+        ],
+        "bras_g": [
+          [
+            95,
+            38
+          ],
+          [
+            108,
+            38
+          ],
+          [
+            114,
+            29
+          ]
+        ],
+        "bouge": [
+          "bras_g"
+        ],
+        "fleches": [
+          {
+            "d": "M58 48 H82"
+          }
+        ]
+      }
+    }
   ],
   "legend": [
-    { "label": "Bras droit", "color": "#af3e1d" },
-    { "label": "Bras gauche", "color": "#185771" }
+    {
+      "label": "Côté droit en mouvement",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Côté gauche en mouvement",
+      "color": "#185771"
+    }
   ],
-  "source": "https://howcast.com/videos/505194-how-to-wave-hip-hop-dancing/"
+  "source": "https://howcast.com/videos/505194-how-to-wave-hip-hop-dancing/",
+  "pose_vue": "face"
 }

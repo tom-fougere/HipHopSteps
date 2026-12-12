@@ -1,32 +1,108 @@
 {
-  "view": "Pieds vus de dessus et buste de trois quarts",
+  "view": "Pieds vus de dessus",
   "frames": [
     {
       "file": "01.svg",
       "title": "Droit en diagonale",
-      "alt": "Le pied droit prend le poids en diagonale avant. Le gauche reste en retrait."
+      "alt": "Le pied droit prend le poids en diagonale avant. Le gauche reste en retrait.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 56,
+            "y": 84,
+            "rot": 15,
+            "appui": "pointe"
+          },
+          "d": {
+            "x": 92,
+            "y": 56,
+            "rot": 20,
+            "appui": "plat"
+          }
+        },
+        "bouge": [
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M106 86 Q108 72 104 64",
+            "cote": "d"
+          }
+        ]
+      }
     },
     {
       "file": "02.svg",
       "title": "Le gauche suit",
-      "alt": "Le pied gauche suit le droit et prend brièvement le poids en restant en retrait."
+      "alt": "Le pied gauche suit le droit et prend brièvement le poids en restant en retrait.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 74,
+            "y": 70,
+            "rot": 15,
+            "appui": "plat"
+          },
+          "d": {
+            "x": 92,
+            "y": 56,
+            "rot": 20,
+            "appui": "pointe"
+          }
+        },
+        "bouge": [
+          "g"
+        ],
+        "fleches": [
+          {
+            "d": "M46 74 Q50 66 58 64",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "03.svg",
       "title": "Droit à nouveau en avant",
-      "alt": "Le pied droit repart en diagonale avant et reprend le poids."
+      "alt": "Le pied droit repart en diagonale avant et reprend le poids.",
+      "pose": {
+        "pieds": {
+          "g": {
+            "x": 74,
+            "y": 70,
+            "rot": 15,
+            "appui": "pointe"
+          },
+          "d": {
+            "x": 108,
+            "y": 34,
+            "rot": 20,
+            "appui": "plat"
+          }
+        },
+        "bouge": [
+          "d"
+        ],
+        "fleches": [
+          {
+            "d": "M112 70 Q118 56 116 46",
+            "cote": "d"
+          }
+        ]
+      }
     }
   ],
   "legend": [
     {
-      "label": "Pied gauche",
-      "color": "#185771"
-    },
-    {
       "label": "Pied droit",
       "color": "#af3e1d"
+    },
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
     }
   ],
-  "note": "Le pied en couleur indique le mouvement. La silhouette à droite montre le rebond qui accompagne les changements d’appui.",
-  "source": "https://www.michiganlearning.org/learning-hub/educational-videos/house-dance-how-to-if-cities-could-dance/"
+  "note": "Le rond montre le pied qui prend le poids. Le pointillé montre la position quittée. Garde un petit rebond à chaque changement d’appui.",
+  "source": "https://www.michiganlearning.org/learning-hub/educational-videos/house-dance-how-to-if-cities-could-dance/",
+  "pose_vue": "dessus"
 }

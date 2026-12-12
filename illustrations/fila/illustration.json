@@ -1,15 +1,130 @@
 {
-  "view": "Vue de profil",
+  "view": "De profil",
   "frames": [
     {
       "file": "01.svg",
       "title": "Avance, bras droit bas",
-      "alt": "Avance, bras droit bas."
+      "alt": "Avance, bras droit bas.",
+      "pose": {
+        "sens": "droite",
+        "bras_d": [
+          [
+            68,
+            53
+          ],
+          [
+            64,
+            66
+          ]
+        ],
+        "bras_g": [
+          [
+            76,
+            52
+          ],
+          [
+            82,
+            62
+          ]
+        ],
+        "jambe_g": [
+          [
+            82,
+            84
+          ],
+          [
+            92,
+            103
+          ]
+        ],
+        "pied_g": 0,
+        "jambe_d": [
+          [
+            64,
+            85
+          ],
+          [
+            56,
+            104
+          ]
+        ],
+        "pied_d": 0,
+        "bouge": [
+          "jambe_g",
+          "bras_d"
+        ],
+        "appui": [
+          "g"
+        ],
+        "fleches": [
+          {
+            "d": "M84 110 H100",
+            "cote": "g"
+          }
+        ]
+      }
     },
     {
       "file": "02.svg",
       "title": "Recule, saute et frappe",
-      "alt": "Recule, saute et frappe."
+      "alt": "Recule, saute et frappe.",
+      "pose": {
+        "sens": "droite",
+        "bras_d": [
+          [
+            85,
+            30
+          ],
+          [
+            78,
+            9
+          ]
+        ],
+        "bras_g": [
+          [
+            83,
+            29
+          ],
+          [
+            75,
+            10
+          ]
+        ],
+        "jambe_g": [
+          [
+            74,
+            82
+          ],
+          [
+            74,
+            100
+          ]
+        ],
+        "pied_g": 0,
+        "jambe_d": [
+          [
+            66,
+            82
+          ],
+          [
+            62,
+            100
+          ]
+        ],
+        "pied_d": 0,
+        "bouge": [
+          "jambe_g",
+          "jambe_d",
+          "bras_d",
+          "bras_g"
+        ],
+        "fleches": [
+          {
+            "d": "M98 104 H82",
+            "cote": "g"
+          }
+        ]
+      }
     }
   ],
   "legend": [
@@ -21,5 +136,6 @@
       "label": "Côté gauche en mouvement",
       "color": "#185771"
     }
-  ]
+  ],
+  "pose_vue": "profil"
 }
