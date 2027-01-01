@@ -188,19 +188,22 @@ async function loadCatalog() {
   }
 
   try {
-    const response = await fetch('./HipHopStepsList.json');
+    // "no-cache" : le navigateur redemande si le fichier a changé au lieu de resservir l'ancienne version
+    const response = await fetch('./HipHopStepsList.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const steps = await response.json();
     await Promise.all(steps.filter(step => step.sequence).map(async step => {
       try {
-        const response = await fetch(step.sequence);
+        const response = await fetch(step.sequence, { cache: 'no-cache' });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const sequence = await response.json();
         if (!Array.isArray(sequence.frames) || !sequence.frames.length) throw new Error('Séquence invalide');
         const base = new URL(step.sequence, location.href);
+        // la date de la séquence dans l'adresse évite d'afficher d'anciens dessins gardés en cache
+        const version = Date.parse(response.headers.get('Last-Modified')) || '';
         const withSources = part => ({
           ...part,
-          frames: part.frames.map(frame => ({ ...frame, src: new URL(frame.file, base).href }))
+          frames: part.frames.map(frame => ({ ...frame, src: new URL(version ? `${frame.file}?v=${version}` : frame.file, base).href }))
         });
         step.sequenceData = withSources(sequence);
         if (sequence.complement) step.sequenceData.complement = withSources(sequence.complement);
