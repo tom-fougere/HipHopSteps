@@ -231,7 +231,8 @@ def dessiner_sequence(dossier, data):
         if vue == 'dessus':
             corps, pts = vue_dessus(pose, precedente, n)
         else:
-            corps, pts = personnage(pose, vue, precedente, n)
+            # "vue" : une imagette du corps peut changer de vue dans la séquence
+            corps, pts = personnage(pose, pose.get('vue', vue), precedente, n)
             pts += [(p[0], SOL_Y) for p in pts[:1]]
         tous += pts + points_fleches(pose)
         rendus.append((frame['file'], corps))
