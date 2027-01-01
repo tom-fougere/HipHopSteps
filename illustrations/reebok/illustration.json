@@ -1,10 +1,10 @@
 {
-  "view": "De profil, puis de face",
+  "view": "De profil, puis pieds vus de dessus",
   "frames": [
     {
       "file": "01.svg",
-      "title": "Genou gauche devant",
-      "alt": "Le genou gauche monte devant, en appui sur le pied droit. Coudes pliés, main droite haute près du menton, main gauche basse.",
+      "title": "Pas gauche",
+      "alt": "Le genou gauche se plie et le pied se lève sous le corps, en appui sur le pied droit. Main droite haute, main gauche basse.",
       "pose": {
         "sens": "droite",
         "bras_d": [
@@ -29,11 +29,11 @@
         ],
         "jambe_g": [
           [
-            87,
-            74
+            86,
+            77
           ],
           [
-            86,
+            78,
             93
           ]
         ],
@@ -57,19 +57,13 @@
         "trace": false,
         "appui": [
           "d"
-        ],
-        "fleches": [
-          {
-            "d": "M101 92 V77",
-            "cote": "g"
-          }
         ]
       }
     },
     {
       "file": "02.svg",
-      "title": "Pied droit levé derrière",
-      "alt": "Le pied gauche est posé devant et porte le poids. Le pied droit se lève derrière, genou plié, buste un peu penché. Main gauche haute devant, main droite basse.",
+      "title": "Pas droit",
+      "alt": "Le genou droit se plie et le pied se lève sous le corps, en appui sur le pied gauche. Main gauche haute, main droite basse.",
       "pose": {
         "sens": "droite",
         "inclinaison": 8,
@@ -106,15 +100,15 @@
         "pied_g": 0,
         "jambe_d": [
           [
-            64,
+            71,
             84
           ],
           [
-            46,
-            89
+            57,
+            93
           ]
         ],
-        "pied_d": 75,
+        "pied_d": 50,
         "bouge": [
           "jambe_d",
           "bras_d",
@@ -123,134 +117,39 @@
         "trace": false,
         "appui": [
           "g"
-        ],
-        "fleches": [
-          {
-            "d": "M52 104 Q40 103 36 93",
-            "cote": "d"
-          }
         ]
       }
     },
     {
       "file": "03.svg",
-      "title": "Genou gauche devant",
-      "alt": "Le genou gauche monte devant, en appui sur le pied droit. Coudes pliés, main droite haute près du menton, main gauche basse.",
+      "title": "Gauche, droite, gauche : change de sens",
+      "alt": "Trois petits pas numérotés, gauche, droite, gauche, font tourner le corps de la droite vers la gauche.",
       "pose": {
-        "sens": "droite",
-        "bras_d": [
-          [
-            80,
-            51
-          ],
-          [
-            87,
-            37
-          ]
-        ],
-        "bras_g": [
-          [
-            78,
-            52
-          ],
-          [
-            97,
-            56
-          ]
-        ],
-        "jambe_g": [
-          [
-            87,
-            74
-          ],
-          [
-            86,
-            93
-          ]
-        ],
-        "pied_g": 10,
-        "jambe_d": [
-          [
-            71,
-            84
-          ],
-          [
-            68,
-            104
-          ]
-        ],
-        "pied_d": 0,
-        "bouge": [
-          "jambe_g",
-          "bras_d",
-          "bras_g"
-        ],
-        "trace": false,
-        "appui": [
-          "d"
+        "vue": "dessus",
+        "pas": [
+          {
+            "cote": "g",
+            "x": 36,
+            "y": 60,
+            "rot": 40
+          },
+          {
+            "cote": "d",
+            "x": 72,
+            "y": 52
+          },
+          {
+            "cote": "g",
+            "x": 36,
+            "y": 96,
+            "rot": -40
+          }
         ],
         "fleches": [
           {
-            "d": "M101 92 V77",
-            "cote": "g"
+            "d": "M84 26 Q60 10 34 24"
           }
         ]
-      }
-    },
-    {
-      "file": "04.svg",
-      "title": "Pieds joints, change de côté",
-      "alt": "Le pied gauche se pose à côté du droit, corps de face, coudes pliés et mains devant la poitrine.",
-      "pose": {
-        "vue": "face",
-        "bras_d": [
-          [
-            49,
-            52
-          ],
-          [
-            64,
-            52
-          ]
-        ],
-        "bras_g": [
-          [
-            91,
-            52
-          ],
-          [
-            76,
-            52
-          ]
-        ],
-        "jambe_d": [
-          [
-            64,
-            84
-          ],
-          [
-            65,
-            104
-          ]
-        ],
-        "pied_d": 180,
-        "jambe_g": [
-          [
-            76,
-            84
-          ],
-          [
-            75,
-            104
-          ]
-        ],
-        "pied_g": 0,
-        "bouge": [
-          "jambe_g",
-          "bras_d",
-          "bras_g"
-        ],
-        "trace": false
       }
     }
   ],
@@ -264,7 +163,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Repose le pied levé entre chaque imagette. Garde les coudes pliés et alterne les mains : la main haute est à l’opposé de la jambe levée. Recommence de l’autre côté. Dans la vidéo, suis la version « Level 1 ».",
+  "note": "Plie le genou pour lever le pied sous le corps, coudes pliés, mains alternées. Les 3 petits pas numérotés te retournent. Recommence de l’autre côté, en partant du pied droit.",
   "pose_vue": "profil",
   "source": "https://www.youtube.com/shorts/-ubUEdjI3VM"
 }

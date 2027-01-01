@@ -185,6 +185,13 @@ def vue_dessus(pose, precedente, n):
         if p:
             o.append(pied(p, COULEUR[c] if c in bouge else ENCRE, cote=c))
             pts += [(p['x'] - 17, p['y'] - 17), (p['x'] + 17, p['y'] + 17)]
+    # "pas" : plusieurs petits pas numérotés dans une même imagette
+    for i, p in enumerate(pose.get('pas', []), 1):
+        couleur, a = COULEUR[p['cote']], math.radians(p.get('rot', 0))
+        o.append(pied(p, couleur))
+        o.append(f'<text x="{p["x"] + 7 * math.sin(a):.1f}" y="{p["y"] - 7 * math.cos(a) + 4:.1f}" text-anchor="middle" '
+                 f'font-family="Arial, sans-serif" font-size="11.5" font-weight="700" fill="{couleur}">{i}</text>')
+        pts += [(p['x'] - 17, p['y'] - 17), (p['x'] + 17, p['y'] + 17)]
     if 'bassin' in pose:
         b = pose['bassin']
         o.append(bassin_svg(b, ENCRE))
@@ -221,26 +228,33 @@ def dessiner_sequence(dossier, data):
     vue = data.get('pose_vue')
     if not vue:
         raise SystemExit(f'{dossier}: ajoute "pose_vue" (face, dos, profil ou dessus) dans illustration.json')
-    rendus, tous = [], []
+    groupes = {}   # le corps et les pieds vus de dessus ont chacun leur cadrage
     # "boucle": la première imagette garde la trace de la dernière (pas qui se répète)
     precedente = data['frames'][-1]['pose'] if data.get('boucle') else None
     for n, frame in enumerate(data['frames']):
         pose = frame['pose']
+        # "vue" : une imagette peut changer de vue dans la séquence
+        vue_pose = pose.get('vue', vue)
         # "depart" remplace la position précédente pour dessiner la trace
         precedente = pose.get('depart', precedente)
-        if vue == 'dessus':
+        if vue_pose == 'dessus':
             corps, pts = vue_dessus(pose, precedente, n)
         else:
-            # "vue" : une imagette du corps peut changer de vue dans la séquence
-            corps, pts = personnage(pose, pose.get('vue', vue), precedente, n)
+            corps, pts = personnage(pose, vue_pose, precedente, n)
             pts += [(p[0], SOL_Y) for p in pts[:1]]
-        tous += pts + points_fleches(pose)
-        rendus.append((frame['file'], corps))
+        groupes.setdefault(vue_pose == 'dessus', []).append((frame['file'], corps, pts + points_fleches(pose)))
         precedente = pose
+    for dessus, rendus in groupes.items():
+        ecrire(dossier, rendus, dessus)
+
+
+def ecrire(dossier, rendus, dessus):
+    """Écrit les SVG d'un groupe d'imagettes avec un cadrage commun."""
+    tous = [p for _, _, pts in rendus for p in pts]
     marge = 7
     x0 = min(p[0] for p in tous) - marge; x1 = max(p[0] for p in tous) + marge
-    y0 = min(p[1] for p in tous) - marge; y1 = max(p[1] for p in tous) + (3 if vue != 'dessus' else marge)
-    if vue != 'dessus':
+    y0 = min(p[1] for p in tous) - marge; y1 = max(p[1] for p in tous) + (marge if dessus else 3)
+    if not dessus:
         y1 = max(y1, SOL_Y + 2)
     # même format partout : on élargit le cadre le plus court pour un rapport proche de 1
     w, h = x1 - x0, y1 - y0
@@ -249,8 +263,8 @@ def dessiner_sequence(dossier, data):
     elif h < w * 0.8:
         y0 -= (w * 0.8 - h) / 2; h = w * 0.8
     vb = f'{x0:.0f} {y0:.0f} {w:.0f} {h:.0f}'
-    for fichier, corps in rendus:
-        sol = '' if vue == 'dessus' else f'<path d="M{x0 + 4:.0f} {SOL_Y}H{x0 + w - 4:.0f}" stroke="{SOL}" stroke-width="1.4"/>'
+    for fichier, corps, _ in rendus:
+        sol = '' if dessus else f'<path d="M{x0 + 4:.0f} {SOL_Y}H{x0 + w - 4:.0f}" stroke="{SOL}" stroke-width="1.4"/>'
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{vb}">\n{sol}{corps}\n</svg>\n')
         (dossier / fichier).write_text(svg, encoding='utf-8')
     print(f'{dossier.name}: {len(rendus)} imagettes, cadre {vb}')
