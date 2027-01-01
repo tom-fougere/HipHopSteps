@@ -3,42 +3,45 @@
   "frames": [
     {
       "file": "01.svg",
-      "title": "Pointe gauche, talon droit",
-      "alt": "Pieds à plat, repère la pointe gauche et le talon droit comme axes de pivot.",
+      "title": "Gauche devant sur le talon",
+      "alt": "Le pied gauche est devant, en appui sur le talon, pointe tournée vers la droite. Le pied droit est croisé derrière.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 49,
-            "y": 68,
-            "rot": 0,
-            "appui": "pointe"
+            "x": 58,
+            "y": 42,
+            "rot": 22,
+            "appui": "talon"
           },
           "d": {
-            "x": 93,
-            "y": 68,
-            "rot": 0,
-            "appui": "talon"
+            "x": 55,
+            "y": 88,
+            "rot": 14
           }
-        }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "trace": false
       }
     },
     {
       "file": "02.svg",
-      "title": "Pivote à droite",
-      "alt": "Tourne les pieds vers la droite autour de la pointe gauche et du talon droit.",
+      "title": "Pivote, saute à droite",
+      "alt": "Le pied gauche pivote sur le talon et ouvre la pointe vers la gauche. En même temps, le pied droit saute de derrière vers la droite.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 49,
-            "y": 68,
-            "rot": -30,
-            "appui": "pointe"
+            "x": 50,
+            "y": 43,
+            "rot": -40,
+            "appui": "talon"
           },
           "d": {
-            "x": 93,
-            "y": 68,
-            "rot": -30,
-            "appui": "talon"
+            "x": 107,
+            "y": 76,
+            "rot": -40
           }
         },
         "bouge": [
@@ -47,11 +50,11 @@
         ],
         "fleches": [
           {
-            "d": "M44.0 83.3 A24 24 0 0 0 56.0 80.1",
+            "d": "M66 18 Q54 11 42 19",
             "cote": "g"
           },
           {
-            "d": "M97.0 50.9 A24 24 0 0 0 85.0 54.1",
+            "d": "M70 98 Q84 104 97 92",
             "cote": "d"
           }
         ]
@@ -59,21 +62,45 @@
     },
     {
       "file": "03.svg",
-      "title": "À plat, pivote à gauche",
-      "alt": "Reviens pieds à plat puis pivote à gauche autour du talon gauche et de la pointe droite.",
+      "title": "Droit devant sur le talon",
+      "alt": "Le pied droit est devant, en appui sur le talon, pointe tournée vers la gauche. Le pied gauche est croisé derrière.",
       "pose": {
         "pieds": {
-          "g": {
-            "x": 49,
-            "y": 68,
-            "rot": 30,
+          "d": {
+            "x": 92,
+            "y": 42,
+            "rot": -22,
             "appui": "talon"
           },
+          "g": {
+            "x": 95,
+            "y": 88,
+            "rot": -14
+          }
+        },
+        "bouge": [
+          "g",
+          "d"
+        ],
+        "trace": false
+      }
+    },
+    {
+      "file": "04.svg",
+      "title": "Pivote, saute à gauche",
+      "alt": "Le pied droit pivote sur le talon et ouvre la pointe vers la droite. En même temps, le pied gauche saute de derrière vers la gauche.",
+      "pose": {
+        "pieds": {
           "d": {
-            "x": 93,
-            "y": 68,
-            "rot": 30,
-            "appui": "pointe"
+            "x": 100,
+            "y": 43,
+            "rot": 40,
+            "appui": "talon"
+          },
+          "g": {
+            "x": 43,
+            "y": 76,
+            "rot": 40
           }
         },
         "bouge": [
@@ -82,12 +109,12 @@
         ],
         "fleches": [
           {
-            "d": "M33.0 54.1 A24 24 0 0 1 57.0 54.1",
-            "cote": "g"
+            "d": "M84 18 Q96 11 108 19",
+            "cote": "d"
           },
           {
-            "d": "M110.0 80.1 A24 24 0 0 1 86.0 80.1",
-            "cote": "d"
+            "d": "M80 98 Q66 104 53 92",
+            "cote": "g"
           }
         ]
       }
@@ -103,7 +130,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Le rond montre l’appui qui sert d’axe : pointe ou talon. Le pointillé montre la position quittée.",
-  "source": "https://www.youtube.com/watch?v=S0vC0Yfet-w",
+  "note": "Le rond montre l’appui sur le talon. La pointe du pied avant pivote pendant que le pied arrière saute de l’autre côté. Change de pied avant et recommence.",
+  "source": "https://www.youtube.com/shorts/rSiSsu-lSCk",
   "pose_vue": "dessus"
 }

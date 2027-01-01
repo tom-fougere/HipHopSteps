@@ -201,7 +201,7 @@
     {
       "file": "04.svg",
       "title": "Demi-tour, genou gauche",
-      "alt": "Demi-tour. Le genou gauche monte devant. Le bras droit est devant et le bras gauche derrière, coudes à 90 degrés.",
+      "alt": "Demi-tour sans reposer le pied gauche : il passe de derrière à devant, genou levé. Le bras droit est devant et le bras gauche derrière, coudes à 90 degrés.",
       "pose": {
         "bras_d": [
           [
@@ -268,7 +268,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Penche le buste quand la jambe part derrière, cheville pliée. Pied gauche derrière, bras droit devant, et inversement. Garde les coudes à 90°. Dans la vidéo, suis la version « Level 1 ».",
+  "note": "Penche le buste quand la jambe part derrière, cheville pliée. Bras inversés : pied gauche derrière, bras droit devant, coudes à 90°. Pendant le demi-tour, ne repose pas le pied. Dans la vidéo, suis la version « Level 1 ».",
   "pose_vue": "profil",
   "source": "https://www.youtube.com/shorts/4Lnu477M2WI"
 }
