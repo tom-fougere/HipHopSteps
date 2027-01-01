@@ -3,8 +3,8 @@
   "frames": [
     {
       "file": "01.svg",
-      "title": "Gauche en diagonale, bassin tourné",
-      "alt": "Le pied gauche avance en diagonale vers la gauche, pointe ouverte. Le bassin tourne vers la gauche avec lui.",
+      "title": "Gauche et bassin en diagonale",
+      "alt": "Le pied gauche avance en diagonale vers la gauche, pointe ouverte. Le bassin avance avec lui et tourne vers la gauche.",
       "pose": {
         "pieds": {
           "g": {
@@ -18,8 +18,8 @@
           }
         },
         "bassin": {
-          "x": 66,
-          "y": 102,
+          "x": 48,
+          "y": 88,
           "rot": -28
         },
         "depart": {
@@ -35,7 +35,7 @@
           },
           "bassin": {
             "x": 70,
-            "y": 104
+            "y": 110
           }
         },
         "bouge": [
@@ -48,7 +48,7 @@
             "cote": "g"
           },
           {
-            "d": "M90 114 Q100 102 92 90"
+            "d": "M92 112 Q94 94 71 90"
           }
         ]
       }
@@ -56,7 +56,7 @@
     {
       "file": "02.svg",
       "title": "Ramène au centre",
-      "alt": "Le pied gauche revient à côté du droit et le bassin revient de face.",
+      "alt": "Le pied gauche revient à côté du droit. Le bassin recule au centre et revient de face.",
       "pose": {
         "pieds": {
           "g": {
@@ -70,7 +70,7 @@
         },
         "bassin": {
           "x": 70,
-          "y": 104
+          "y": 110
         },
         "bouge": [
           "g",
@@ -86,8 +86,8 @@
     },
     {
       "file": "03.svg",
-      "title": "Droit en diagonale, bassin tourné",
-      "alt": "Le pied droit avance en diagonale vers la droite, pointe ouverte. Le bassin tourne vers la droite avec lui.",
+      "title": "Droit et bassin en diagonale",
+      "alt": "Le pied droit avance en diagonale vers la droite, pointe ouverte. Le bassin avance avec lui et tourne vers la droite.",
       "pose": {
         "pieds": {
           "g": {
@@ -101,8 +101,8 @@
           }
         },
         "bassin": {
-          "x": 74,
-          "y": 102,
+          "x": 92,
+          "y": 88,
           "rot": 28
         },
         "bouge": [
@@ -115,7 +115,7 @@
             "cote": "d"
           },
           {
-            "d": "M50 114 Q40 102 48 90"
+            "d": "M48 112 Q46 94 69 90"
           }
         ]
       }
@@ -131,7 +131,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Le rectangle est le bassin : il tourne du côté du pied qui avance, puis revient de face. Ramène le pied droit au centre et recommence.",
+  "note": "Le rectangle est le bassin : il avance et tourne avec le pied, puis revient au centre. Ramène le pied droit et recommence.",
   "source": "https://www.youtube.com/shorts/WbK2Lgge22c",
   "pose_vue": "dessus"
 }

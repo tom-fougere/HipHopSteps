@@ -530,7 +530,7 @@
     "favorite": true,
     "heart": true,
     "aliases": ["Four Corner"],
-    "description": "Avancer un pied en diagonale avec une rotation du bassin du même côté, revenir au centre, puis faire pareil de l’autre côté.",
+    "description": "Avancer un pied en diagonale en poussant le bassin vers l’avant et en le tournant du même côté, revenir au centre, puis faire pareil de l’autre côté.",
     "styles": ["Soul"],
     "links": ["https://www.youtube.com/shorts/WbK2Lgge22c"]
   },
