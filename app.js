@@ -37,22 +37,14 @@ function renderIllustrations(illustrations, sequence) {
     </div>`;
 }
 
-// "videoSurYoutube" : l'auteur interdit la lecture hors de YouTube, la vignette ouvre donc YouTube.
-function renderLinks(links, name, surYoutube) {
+function renderLinks(links, name) {
   return links.filter(link => /^https?:\/\//i.test(link)).map(link => {
     const id = youtubeId(link);
     if (!id) return `<a href="${escapeHtml(link)}">${escapeHtml(link)}</a>`;
     const vertical = /\/shorts\//i.test(link);
-    const classes = `video-button${vertical ? ' video-vertical' : ''}`;
-    const thumbnail = `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy">
-        <span class="video-play" aria-hidden="true"></span>`;
-    if (surYoutube) {
-      return `<a class="${classes}" href="${escapeHtml(link)}" target="_blank" rel="noopener" title="Voir sur YouTube" aria-label="Voir la vidéo sur YouTube : ${escapeHtml(name)}">
-        ${thumbnail}
-      </a>`;
-    }
-    return `<button type="button" class="${classes}" data-video="${id}" data-link="${escapeHtml(link)}" data-name="${escapeHtml(name)}" aria-label="Lire la vidéo : ${escapeHtml(name)}">
-        ${thumbnail}
+    return `<button type="button" class="video-button${vertical ? ' video-vertical' : ''}" data-video="${id}" data-link="${escapeHtml(link)}" data-name="${escapeHtml(name)}" aria-label="Lire la vidéo : ${escapeHtml(name)}">
+        <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy">
+        <span class="video-play" aria-hidden="true"></span>
       </button>`;
   }).join('');
 }
@@ -76,7 +68,7 @@ function openVideo({ video, link, name }, vertical) {
 function setUpVideos() {
   const dialog = document.querySelector('#video-dialog');
   list.addEventListener('click', event => {
-    const button = event.target.closest('button.video-button');
+    const button = event.target.closest('.video-button');
     if (button) openVideo(button.dataset, button.classList.contains('video-vertical'));
   });
   dialog.addEventListener('click', event => {
@@ -114,7 +106,7 @@ function render(steps) {
     </div>
     ${renderIllustrations(step.illustrations ?? [], step.sequenceData)}
     <p class="step-note">${escapeHtml(step.description)}</p>
-    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [], step.name, step.videoSurYoutube)}</div>
+    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [], step.name)}</div>
   </article>`).join('');
 
   count.textContent = `${visible.length} pas`;
