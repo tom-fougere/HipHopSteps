@@ -3,8 +3,8 @@
   "frames": [
     {
       "file": "01.svg",
-      "title": "Saute à droite, bras écartés",
-      "alt": "Saute sur le côté, vers la droite, pieds écartés et bras tendus sur les côtés à hauteur d’épaule.",
+      "title": "Saute à gauche, bras écartés",
+      "alt": "Saute sur le côté, vers la gauche, pieds écartés et bras tendus sur les côtés à hauteur d’épaule.",
       "pose": {
         "bras_d": [
           [
@@ -56,7 +56,7 @@
         ],
         "fleches": [
           {
-            "d": "M48 73 Q36 50 24 72"
+            "d": "M92 73 Q104 50 116 72"
           }
         ]
       }
@@ -142,5 +142,5 @@
     }
   ],
   "pose_vue": "face",
-  "note": "Le buste penche en avant, le bassin reste derrière. Saute ensuite à gauche et recommence avec le bras gauche."
+  "note": "Le buste penche en avant, le bassin reste derrière. Saute ensuite à droite et recommence avec le bras gauche."
 }
