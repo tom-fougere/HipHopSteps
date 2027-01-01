@@ -32,10 +32,44 @@ function renderIllustrations(illustrations, sequence) {
     </div>`;
 }
 
-function renderLinks(links) {
-  return links.filter(link => /^https?:\/\//i.test(link)).map(link =>
-    `<a href="${escapeHtml(link)}">${escapeHtml(link)}</a>`
-  ).join('');
+function renderLinks(links, name) {
+  return links.filter(link => /^https?:\/\//i.test(link)).map(link => {
+    const id = youtubeId(link);
+    if (!id) return `<a href="${escapeHtml(link)}">${escapeHtml(link)}</a>`;
+    const vertical = /\/shorts\//i.test(link);
+    return `<button type="button" class="video-button${vertical ? ' video-vertical' : ''}" data-video="${id}" data-link="${escapeHtml(link)}" data-name="${escapeHtml(name)}" aria-label="Lire la vidéo : ${escapeHtml(name)}">
+        <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy">
+        <span class="video-play" aria-hidden="true"></span>
+      </button>`;
+  }).join('');
+}
+
+// Le lecteur YouTube n'est chargé qu'au clic, et retiré à la fermeture pour couper le son.
+function openVideo({ video, link, name }, vertical) {
+  const dialog = document.querySelector('#video-dialog');
+  dialog.classList.toggle('video-vertical', vertical);
+  dialog.querySelector('#video-title').textContent = name;
+  dialog.querySelector('#video-source').href = link;
+  const player = document.createElement('iframe');
+  player.src = `https://www.youtube-nocookie.com/embed/${video}?autoplay=1&loop=1&playlist=${video}&playsinline=1&rel=0`;
+  player.title = `Vidéo : ${name}`;
+  player.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+  player.referrerPolicy = 'strict-origin-when-cross-origin';
+  player.allowFullscreen = true;
+  dialog.querySelector('.video-player').replaceChildren(player);
+  dialog.showModal();
+}
+
+function setUpVideos() {
+  const dialog = document.querySelector('#video-dialog');
+  list.addEventListener('click', event => {
+    const button = event.target.closest('.video-button');
+    if (button) openVideo(button.dataset, button.classList.contains('video-vertical'));
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog || event.target.closest('.video-close')) dialog.close();
+  });
+  dialog.addEventListener('close', () => dialog.querySelector('.video-player').replaceChildren());
 }
 
 function stepPriority(step) {
@@ -67,7 +101,7 @@ function render(steps) {
     </div>
     ${renderIllustrations(step.illustrations ?? [], step.sequenceData)}
     <p class="step-note">${escapeHtml(step.description)}</p>
-    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [])}</div>
+    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [], step.name)}</div>
   </article>`).join('');
 
   count.textContent = `${visible.length} pas`;
@@ -175,4 +209,5 @@ async function loadCatalog() {
   }
 }
 
+setUpVideos();
 loadCatalog();
