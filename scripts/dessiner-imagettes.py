@@ -21,7 +21,7 @@ SOL = '#b9b2a5'
 MEMBRE = 6.5
 PIED = 'M-5 12 L-5 1 L-8 -9 Q-8 -16 0 -16 Q8 -16 8 -9 L5 1 L5 12 Z'
 CENTRE = (70, 50)          # centre de rotation du buste
-SOL_Y = 111
+SOL_Y = 108
 
 # Points d'attache du personnage selon la vue (avant inclinaison du buste).
 # Vue de face : on voit le danseur face à soi, son côté droit à gauche de l'écran.
