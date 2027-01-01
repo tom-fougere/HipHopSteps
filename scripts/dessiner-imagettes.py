@@ -132,7 +132,9 @@ def personnage(pose, vue, precedente, n):
         o.append(f'<circle cx="{tx-3.5:g}" cy="{ty-1:g}" r="1.4" fill="{ENCRE}"/><circle cx="{tx+3.5:g}" cy="{ty-1:g}" r="1.4" fill="{ENCRE}"/>')
     elif regard in ('droite', 'gauche'):
         s = 1 if regard == 'droite' else -1
-        o.append(f'<path d="M{tx+8*s:g} {ty-1:g} l{4*s} 2.5 {-4*s} 1.5" fill="{ENCRE}" stroke="{ENCRE}" stroke-width="1.5" stroke-linejoin="round"/>')
+        # de dos, la tête pleine demande un nez plus marqué
+        nez = f'M{tx+7*s:g} {ty-4:g} l{9*s} 5.5 {-9*s} 3.5' if vue == 'dos' else f'M{tx+8*s:g} {ty-1:g} l{4*s} 2.5 {-4*s} 1.5'
+        o.append(f'<path d="{nez}" fill="{ENCRE}" stroke="{ENCRE}" stroke-width="1.5" stroke-linejoin="round"/>')
     for nom in apres:
         dessiner_membre(nom)
     for cote in pose.get('appui', []):

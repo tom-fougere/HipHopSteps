@@ -4,7 +4,7 @@
     {
       "file": "01.svg",
       "title": "Croise le gauche devant",
-      "alt": "Le pied gauche avance en croisant devant le droit, pointe vers la droite. Le bras gauche descend à gauche, le bras droit monte à droite.",
+      "alt": "Le pied gauche avance en croisant devant le droit, pointe vers la droite. Le bras gauche descend à gauche, le bras droit monte à droite. Le regard va vers la gauche.",
       "pose": {
         "bras_g": [
           [
@@ -53,23 +53,14 @@
           "bras_d",
           "bras_g"
         ],
-        "fleches": [
-          {
-            "d": "M38 44 L29 53",
-            "cote": "g"
-          },
-          {
-            "d": "M91 17 L100 8",
-            "cote": "d"
-          }
-        ],
-        "trace": false
+        "trace": false,
+        "regard": "gauche"
       }
     },
     {
       "file": "02.svg",
       "title": "Ouvre à gauche, bras croisés",
-      "alt": "Le pied gauche s’ouvre vers la gauche. Le bras gauche passe devant le buste et monte à droite, le bras droit descend derrière le dos.",
+      "alt": "Le pied gauche s’ouvre vers la gauche. Le bras gauche passe devant le buste et monte à droite, le bras droit descend derrière le dos. Le regard va vers la droite.",
       "pose": {
         "bras_g": [
           [
@@ -121,19 +112,14 @@
           "bras_d",
           "bras_g"
         ],
-        "fleches": [
-          {
-            "d": "M87 18 L96 10",
-            "cote": "g"
-          }
-        ],
-        "trace": false
+        "trace": false,
+        "regard": "droite"
       }
     },
     {
       "file": "03.svg",
       "title": "Pivote le droit, inverse les bras",
-      "alt": "Le pied droit pivote vers la gauche. Le bras droit passe devant le buste et monte à gauche, le bras gauche descend à droite derrière le dos.",
+      "alt": "Le pied droit pivote vers la gauche. Le bras droit passe devant le buste et monte à gauche, le bras gauche descend à droite derrière le dos. Le regard va vers la gauche.",
       "pose": {
         "bras_d": [
           [
@@ -185,19 +171,14 @@
           "bras_d",
           "bras_g"
         ],
-        "fleches": [
-          {
-            "d": "M53 18 L44 10",
-            "cote": "d"
-          }
-        ],
-        "trace": false
+        "trace": false,
+        "regard": "gauche"
       }
     },
     {
       "file": "04.svg",
       "title": "Ramène le droit, bras en bas",
-      "alt": "Le pied droit rejoint le gauche, pointes vers la gauche. Les bras redescendent le long du corps.",
+      "alt": "Le pied droit rejoint le gauche, pointes vers la gauche. Les bras redescendent le long du corps. Le regard va vers la gauche.",
       "pose": {
         "bras_g": [
           [
@@ -246,7 +227,8 @@
           "bras_d",
           "bras_g"
         ],
-        "trace": false
+        "trace": false,
+        "regard": "gauche"
       }
     }
   ],
@@ -384,7 +366,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Le pointillé sur le dos montre le bras qui passe devant le buste. Marque un arrêt net à chaque temps, puis repars en miroir avec le pied droit. Dans la vidéo, ce côté correspond aux temps 5 à 8.",
+  "note": "Le nez montre le sens du regard, le pointillé sur le dos le bras qui passe devant le buste. Marque un arrêt net à chaque temps, puis repars en miroir avec le pied droit. Dans la vidéo, ce côté correspond aux temps 5 à 8.",
   "source": "https://www.youtube.com/shorts/dj5age_WavU",
   "pose_vue": "dos"
 }
