@@ -43,9 +43,9 @@
       {"src":"illustrations/steve-martin/steve-martin.svg","width":540,"height":214,"view":"Profil et demi-tour","alt":"Ramène le talon gauche derrière, monte le genou droit devant, puis ramène à nouveau le talon gauche derrière. Pivote pour monter le genou gauche devant, puis inverse."}
     ],
     "aliases": [],
-    "description": "Alterne talon derrière et genou devant, puis fais un demi-tour pour inverser les jambes.",
+    "description": "Alterne talon derrière, buste penché vers l’avant, et genou devant, bras inversés pliés à 90°. Fais un demi-tour sans reposer le pied, puis recommence de l’autre côté.",
     "styles": ["Newstyle"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/4Lnu477M2WI"]
   },
   {
     "id": "bart-simpson",
@@ -201,9 +201,9 @@
     "favorite": true,
     "heart": true,
     "aliases": [],
-    "description": "Pivoter sur le talon d’un pied et la pointe de l’autre pour orienter les jambes latéralement.",
+    "description": "Pivoter sur le talon du pied avant pendant que le pied arrière saute d’un côté à l’autre, puis changer de pied avant.",
     "styles": ["House"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/rSiSsu-lSCk"]
   },
   {
     "id": "kick-ball-change",
@@ -419,9 +419,9 @@
     "favorite": true,
     "heart": true,
     "aliases": [],
-    "description": "Pivoter les pieds vers l’extérieur en avançant sur des appuis alternés, avec des arrêts nets dans le corps.",
+    "description": "Croise un pied devant, ouvre-le de l’autre côté, pivote puis ramène le second pied. Le buste est d’abord inversé par rapport aux jambes, puis l’étape 3 aligne tout du même côté. Marque un arrêt net à chaque temps.",
     "styles": ["Pop"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/dj5age_WavU"]
   },
   {
     "id": "twist-o-flex",
@@ -530,9 +530,9 @@
     "favorite": true,
     "heart": true,
     "aliases": ["Four Corner"],
-    "description": "Déplacer successivement le bassin vers quatre directions en gardant les genoux souples et le groove.",
+    "description": "Avancer un pied en diagonale en poussant le bassin vers l’avant et en le tournant du même côté, revenir au centre, puis faire pareil de l’autre côté.",
     "styles": ["Soul"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/WbK2Lgge22c"]
   },
   {
     "id": "salsa-step",
@@ -551,9 +551,9 @@
     "favorite": true,
     "heart": true,
     "aliases": [],
-    "description": "Enchaîner des pas latéraux croisés, un retour et un quart de tour dans une courte phrase de line dance.",
+    "description": "Se déplacer sur le côté en croisant un pied derrière, puis finir par une touche du pied libre, sans transfert de poids.",
     "styles": ["Soul"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/3tuDVhgj9Jo"]
   },
   {
     "id": "leo-walk",

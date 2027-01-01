@@ -1,107 +1,372 @@
 {
-  "view": "Pieds vus de dessus",
+  "view": "Vue de dos",
   "frames": [
     {
       "file": "01.svg",
-      "title": "Talon gauche devant",
-      "alt": "Reste en appui sur le droit et touche le sol devant avec le talon gauche, pointe ouverte.",
+      "title": "Croise le gauche devant",
+      "alt": "Le pied gauche avance en croisant devant le droit, pointe vers la droite. Le bras gauche descend à gauche, le bras droit monte à droite. Le regard va vers la gauche.",
       "pose": {
-        "pieds": {
-          "g": {
-            "x": 48,
-            "y": 44,
-            "rot": -30,
-            "appui": "talon"
-          },
-          "d": {
-            "x": 88,
-            "y": 72,
-            "appui": "plat"
-          }
-        },
-        "bouge": [
-          "g"
+        "bras_g": [
+          [
+            47,
+            48
+          ],
+          [
+            36,
+            58
+          ]
         ],
-        "fleches": [
-          {
-            "d": "M40 82 Q32 66 38 56",
-            "cote": "g"
-          }
-        ]
+        "bras_d": [
+          [
+            93,
+            27
+          ],
+          [
+            104,
+            17
+          ]
+        ],
+        "jambe_g": [
+          [
+            78,
+            84
+          ],
+          [
+            92,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "jambe_d": [
+          [
+            76,
+            84
+          ],
+          [
+            75,
+            104
+          ]
+        ],
+        "pied_d": 0,
+        "bouge": [
+          "jambe_g",
+          "bras_d",
+          "bras_g"
+        ],
+        "trace": false,
+        "regard": "gauche"
       }
     },
     {
       "file": "02.svg",
-      "title": "Avant-pied gauche derrière",
-      "alt": "Ramène le pied gauche vers l’arrière et touche de l’avant-pied, avec le poids toujours à droite.",
+      "title": "Ouvre à gauche, bras croisés",
+      "alt": "Le pied gauche s’ouvre vers la gauche. Le bras gauche passe devant le buste et monte à droite, le bras droit descend derrière le dos. Le regard va vers la droite.",
       "pose": {
-        "pieds": {
-          "g": {
-            "x": 50,
-            "y": 98,
-            "rot": -30,
-            "appui": "pointe"
-          },
-          "d": {
-            "x": 88,
-            "y": 72,
-            "appui": "plat"
-          }
-        },
-        "bouge": [
-          "g"
+        "bras_g": [
+          [
+            71,
+            45
+          ],
+          [
+            98,
+            21
+          ]
         ],
-        "fleches": [
-          {
-            "d": "M34 50 Q26 70 36 88",
-            "cote": "g"
-          }
-        ]
+        "bras_d": [
+          [
+            79,
+            54
+          ],
+          [
+            65,
+            68
+          ]
+        ],
+        "caches": [
+          "bras_g"
+        ],
+        "jambe_g": [
+          [
+            53,
+            84
+          ],
+          [
+            43,
+            104
+          ]
+        ],
+        "pied_g": 180,
+        "jambe_d": [
+          [
+            77,
+            84
+          ],
+          [
+            78,
+            104
+          ]
+        ],
+        "pied_d": 0,
+        "bouge": [
+          "jambe_g",
+          "bras_d",
+          "bras_g"
+        ],
+        "trace": false,
+        "regard": "droite"
       }
     },
     {
       "file": "03.svg",
-      "title": "Repars en diagonale",
-      "alt": "Enchaîne le déplacement en réorientant les appuis vers la diagonale.",
+      "title": "Pivote le droit, inverse les bras",
+      "alt": "Le pied droit pivote vers la gauche. Le bras droit passe devant le buste et monte à gauche, le bras gauche descend à droite derrière le dos. Le regard va vers la gauche. Le buste et les jambes sont maintenant alignés.",
       "pose": {
-        "pieds": {
-          "g": {
-            "x": 38,
-            "y": 50,
-            "rot": -35,
-            "appui": "plat"
-          },
-          "d": {
-            "x": 88,
-            "y": 72,
-            "rot": -25,
-            "appui": "pointe"
-          }
-        },
-        "bouge": [
-          "g",
-          "d"
+        "bras_d": [
+          [
+            69,
+            45
+          ],
+          [
+            42,
+            21
+          ]
         ],
-        "fleches": [
-          {
-            "d": "M58 100 Q60 80 50 64",
-            "cote": "g"
-          }
-        ]
+        "bras_g": [
+          [
+            73,
+            55
+          ],
+          [
+            91,
+            73
+          ]
+        ],
+        "caches": [
+          "bras_d"
+        ],
+        "jambe_g": [
+          [
+            53,
+            84
+          ],
+          [
+            43,
+            104
+          ]
+        ],
+        "pied_g": 180,
+        "jambe_d": [
+          [
+            76,
+            84
+          ],
+          [
+            72,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "bouge": [
+          "jambe_d",
+          "bras_d",
+          "bras_g"
+        ],
+        "trace": false,
+        "regard": "gauche"
+      }
+    },
+    {
+      "file": "04.svg",
+      "title": "Ramène le droit, bras en bas",
+      "alt": "Le pied droit rejoint le gauche, pointes vers la gauche. Les bras redescendent le long du corps. Le regard va vers la gauche.",
+      "pose": {
+        "bras_g": [
+          [
+            53,
+            50
+          ],
+          [
+            52,
+            64
+          ]
+        ],
+        "bras_d": [
+          [
+            87,
+            50
+          ],
+          [
+            88,
+            64
+          ]
+        ],
+        "jambe_g": [
+          [
+            62,
+            84
+          ],
+          [
+            61,
+            104
+          ]
+        ],
+        "pied_g": 180,
+        "jambe_d": [
+          [
+            77,
+            84
+          ],
+          [
+            77,
+            104
+          ]
+        ],
+        "pied_d": 180,
+        "bouge": [
+          "jambe_d",
+          "bras_d",
+          "bras_g"
+        ],
+        "trace": false,
+        "regard": "gauche"
       }
     }
   ],
+  "complement": {
+    "view": "Pieds vus de dessus",
+    "frames": [
+      {
+        "file": "pieds-01.svg",
+        "alt": "Le pied gauche part d’à côté du droit et se pose en diagonale devant lui, pointe vers la droite.",
+        "pose": {
+          "pieds": {
+            "g": {
+              "x": 81,
+              "y": 44,
+              "rot": 40
+            },
+            "d": {
+              "x": 56,
+              "y": 92
+            }
+          },
+          "bouge": [
+            "g"
+          ],
+          "fleches": [
+            {
+              "d": "M30 70 Q36 48 62 44",
+              "cote": "g"
+            }
+          ],
+          "depart": {
+            "pieds": {
+              "g": {
+                "x": 30,
+                "y": 92
+              },
+              "d": {
+                "x": 56,
+                "y": 92
+              }
+            }
+          }
+        }
+      },
+      {
+        "file": "pieds-02.svg",
+        "alt": "Le pied gauche passe de la droite à la gauche, pointe vers la gauche. Le pied droit reste en place.",
+        "pose": {
+          "pieds": {
+            "g": {
+              "x": 16,
+              "y": 48,
+              "rot": -40
+            },
+            "d": {
+              "x": 56,
+              "y": 92
+            }
+          },
+          "bouge": [
+            "g"
+          ],
+          "fleches": [
+            {
+              "d": "M76 24 Q52 14 30 28",
+              "cote": "g"
+            }
+          ]
+        }
+      },
+      {
+        "file": "pieds-03.svg",
+        "alt": "Le pied droit pivote sur place, pointe vers la gauche.",
+        "pose": {
+          "pieds": {
+            "g": {
+              "x": 16,
+              "y": 48,
+              "rot": -40
+            },
+            "d": {
+              "x": 56,
+              "y": 92,
+              "rot": -40
+            }
+          },
+          "bouge": [
+            "d"
+          ],
+          "fleches": [
+            {
+              "d": "M66 70 Q57 62 46 67",
+              "cote": "d"
+            }
+          ]
+        }
+      },
+      {
+        "file": "pieds-04.svg",
+        "alt": "Le pied droit rejoint le pied gauche, pointes vers la gauche.",
+        "pose": {
+          "pieds": {
+            "g": {
+              "x": 16,
+              "y": 48,
+              "rot": -40
+            },
+            "d": {
+              "x": 40,
+              "y": 40,
+              "rot": -40
+            }
+          },
+          "bouge": [
+            "d"
+          ],
+          "fleches": [
+            {
+              "d": "M66 74 Q70 58 58 48",
+              "cote": "d"
+            }
+          ]
+        }
+      }
+    ],
+    "pose_vue": "dessus"
+  },
   "legend": [
     {
-      "label": "Pied droit",
+      "label": "Côté droit en mouvement",
       "color": "#af3e1d"
     },
     {
-      "label": "Pied gauche",
+      "label": "Côté gauche en mouvement",
       "color": "#185771"
     }
   ],
-  "note": "Le rond montre l’appui : talon, pointe ou pied à plat. Le pointillé montre la position quittée. Reprends en miroir sur l’autre pied.",
-  "source": "https://paec.ca/?wpfb_dl=86#page=32",
-  "pose_vue": "dessus"
+  "note": "Le nez montre le sens du regard, le pointillé sur le dos le bras qui passe devant le buste. Repars ensuite en miroir avec le pied droit. Dans la vidéo, ce côté correspond aux temps 5 à 8.",
+  "source": "https://www.youtube.com/shorts/dj5age_WavU",
+  "pose_vue": "dos"
 }

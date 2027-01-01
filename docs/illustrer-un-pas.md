@@ -7,7 +7,7 @@
 ## Conventions graphiques
 
 - **Toujours le même personnage.** Tête ronde, buste en rectangle arrondi, membres en barres avec genoux et coudes marqués. En vue de profil, un petit nez indique le sens du regard. En vue de face, deux yeux rappellent qu’on voit le danseur de face.
-- **La meilleure vue pour le pas, une seule par séquence.** Pieds seuls vus de dessus (Heel Toe, Walk Out), bassin vu de dessus (Four Corners), de face (Bart Simpson) ou de profil (Steve Martin). En vue de dessus, le danseur regarde vers le haut de l’écran. En vue de face, son côté droit est à gauche de l’écran, comme une personne face à toi.
+- **La meilleure vue pour le pas, une seule par séquence.** Pieds seuls vus de dessus (Heel Toe, Walk Out), bassin vu de dessus (Four Corners), de face (Bart Simpson) ou de profil (Steve Martin). En vue de dessus, le danseur regarde vers le haut de l’écran. En vue de face, son côté droit est à gauche de l’écran, comme une personne face à toi. En vue de dos, la tête est pleine et son côté gauche est à gauche de l’écran.
 - **Couleur seulement sur les membres qui bougent.** Rouge `#af3e1d` toujours pour le côté droit, bleu `#185771` toujours pour le côté gauche. Le reste du corps est en noir.
 - **Rond d’appui quand l’appui compte.** Il se place sur la zone du pied en contact avec le sol (talon, pointe ou pied à plat), dans la couleur de son côté. Évite les cercles autour des pieds.
 - **Pas de surcharge.** La position précédente apparaît en pâle, seulement pour les membres qui viennent de bouger (traits pâles pour le corps, pointillés pour les pieds et le bassin). Une ou deux flèches au plus par imagette, seulement quand elles aident à comprendre la direction.
@@ -21,10 +21,10 @@ Les SVG ne se dessinent plus à la main. Chaque entrée de `frames` porte une cl
 python scripts/dessiner-imagettes.py illustrations/<id-du-pas>
 ```
 
-Dans `illustration.json`, `pose_vue` choisit la vue : `face`, `profil` ou `dessus`. Avec `"boucle": true`, la première imagette garde la trace de la dernière.
+Dans `illustration.json`, `pose_vue` choisit la vue : `face`, `dos`, `profil` ou `dessus`. Si le corps et les pieds comptent autant, `complement` ajoute une seconde rangée d’imagettes des mêmes moments, avec ses propres `view`, `pose_vue` et `frames` (sans titres). Avec `"boucle": true`, la première imagette garde la trace de la dernière.
 
-- **Face et profil.** Le buste occupe le rectangle de 57 à 83 en x et de 34 à 66 en y, et la tête est centrée en (70, 23). Le sol est à y = 111, une cheville posée est vers y = 104. Chaque membre (`bras_d`, `bras_g`, `jambe_d`, `jambe_g`) liste deux points : coude puis main, ou genou puis cheville. `pied_d` et `pied_g` donnent l’angle du pied en degrés (0 vers la droite de l’écran, 180 vers la gauche). `inclinaison` tourne le buste, `sens` (`droite` ou `gauche`) oriente le profil.
-- **Dessus.** `pieds.g` et `pieds.d` donnent `x`, `y`, `rot` et l’`appui` éventuel (`talon`, `pointe` ou `plat`). `bassin` donne le centre du bassin.
+- **Face et profil.** Le buste occupe le rectangle de 57 à 83 en x et de 34 à 66 en y, et la tête est centrée en (70, 23). Le sol est à y = 108 : une cheville posée est à y = 104, pour que le pied touche la ligne. Chaque membre (`bras_d`, `bras_g`, `jambe_d`, `jambe_g`) liste deux points : coude puis main, ou genou puis cheville. `pied_d` et `pied_g` donnent l’angle du pied en degrés (0 vers la droite de l’écran, 180 vers la gauche). `inclinaison` tourne le buste, `sens` (`droite` ou `gauche`) oriente le profil. De dos, `caches` liste les bras qui passent devant le buste : ils apparaissent en pointillé sur le dos. `regard` (`droite` ou `gauche`) ajoute un nez qui montre le sens du regard.
+- **Dessus.** `pieds.g` et `pieds.d` donnent `x`, `y`, `rot` et l’`appui` éventuel (`talon`, `pointe` ou `plat`). `bassin` donne le centre du bassin et sa rotation éventuelle (`rot`, en degrés, positif vers la droite du danseur). `depart` décrit une position de départ à montrer en pointillé à la place de l’imagette précédente.
 - **Commun.** `bouge` liste les membres, pieds ou le bassin qui bougent. `appui` liste les pieds d’appui en face ou en profil (`d`, `g`). `fleches` liste des tracés SVG (`d`) avec leur `cote` (`d`, `g`, ou rien pour une flèche noire).
 
 ## Données à conserver avec les SVG

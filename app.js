@@ -10,16 +10,21 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, character => entities[character]);
 }
 
-function renderIllustrations(illustrations, sequence) {
-  if (sequence) {
-    return `<div class="motion">
-      <span class="motion-view">${escapeHtml(sequence.view)}</span>
-      <div class="motion-frames">${sequence.frames.map(frame => `
+function renderFrames(frames) {
+  return `<div class="motion-frames">${frames.map(frame => `
         <figure class="motion-frame">
           ${frame.title || frame.caption ? `<figcaption class="motion-title">${escapeHtml(frame.title || frame.caption)}</figcaption>` : ''}
           <img class="step-illustration" src="${escapeHtml(frame.src)}" alt="${escapeHtml(frame.alt)}">
         </figure>`).join('')}
-      </div>
+      </div>`;
+}
+
+function renderIllustrations(illustrations, sequence) {
+  if (sequence) {
+    return `<div class="motion">
+      <span class="motion-view">${escapeHtml(sequence.view)}</span>
+      ${renderFrames(sequence.frames)}
+      ${sequence.complement ? `<span class="motion-view">${escapeHtml(sequence.complement.view)}</span>${renderFrames(sequence.complement.frames)}` : ''}
       ${sequence.legend?.length ? `<div class="motion-legend">${sequence.legend.map(item => `<span><span class="legend-dot" style="background-color:${/^#[0-9a-f]{6}$/i.test(item.color) ? item.color : 'transparent'}" aria-hidden="true"></span>${escapeHtml(item.label)}</span>`).join('')}</div>` : ''}
       ${sequence.note ? `<p class="motion-note">${escapeHtml(sequence.note)}</p>` : ''}
     </div>`;
@@ -32,10 +37,44 @@ function renderIllustrations(illustrations, sequence) {
     </div>`;
 }
 
-function renderLinks(links) {
-  return links.filter(link => /^https?:\/\//i.test(link)).map(link =>
-    `<a href="${escapeHtml(link)}">${escapeHtml(link)}</a>`
-  ).join('');
+function renderLinks(links, name) {
+  return links.filter(link => /^https?:\/\//i.test(link)).map(link => {
+    const id = youtubeId(link);
+    if (!id) return `<a href="${escapeHtml(link)}">${escapeHtml(link)}</a>`;
+    const vertical = /\/shorts\//i.test(link);
+    return `<button type="button" class="video-button${vertical ? ' video-vertical' : ''}" data-video="${id}" data-link="${escapeHtml(link)}" data-name="${escapeHtml(name)}" aria-label="Lire la vidéo : ${escapeHtml(name)}">
+        <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy">
+        <span class="video-play" aria-hidden="true"></span>
+      </button>`;
+  }).join('');
+}
+
+// Le lecteur YouTube n'est chargé qu'au clic, et retiré à la fermeture pour couper le son.
+function openVideo({ video, link, name }, vertical) {
+  const dialog = document.querySelector('#video-dialog');
+  dialog.classList.toggle('video-vertical', vertical);
+  dialog.querySelector('#video-title').textContent = name;
+  dialog.querySelector('#video-source').href = link;
+  const player = document.createElement('iframe');
+  player.src = `https://www.youtube-nocookie.com/embed/${video}?autoplay=1&loop=1&playlist=${video}&playsinline=1&rel=0`;
+  player.title = `Vidéo : ${name}`;
+  player.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+  player.referrerPolicy = 'strict-origin-when-cross-origin';
+  player.allowFullscreen = true;
+  dialog.querySelector('.video-player').replaceChildren(player);
+  dialog.showModal();
+}
+
+function setUpVideos() {
+  const dialog = document.querySelector('#video-dialog');
+  list.addEventListener('click', event => {
+    const button = event.target.closest('.video-button');
+    if (button) openVideo(button.dataset, button.classList.contains('video-vertical'));
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog || event.target.closest('.video-close')) dialog.close();
+  });
+  dialog.addEventListener('close', () => dialog.querySelector('.video-player').replaceChildren());
 }
 
 function stepPriority(step) {
@@ -67,7 +106,7 @@ function render(steps) {
     </div>
     ${renderIllustrations(step.illustrations ?? [], step.sequenceData)}
     <p class="step-note">${escapeHtml(step.description)}</p>
-    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [])}</div>
+    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [], step.name)}</div>
   </article>`).join('');
 
   count.textContent = `${visible.length} pas`;
@@ -159,10 +198,12 @@ async function loadCatalog() {
         const sequence = await response.json();
         if (!Array.isArray(sequence.frames) || !sequence.frames.length) throw new Error('Séquence invalide');
         const base = new URL(step.sequence, location.href);
-        step.sequenceData = {
-          ...sequence,
-          frames: sequence.frames.map(frame => ({ ...frame, src: new URL(frame.file, base).href }))
-        };
+        const withSources = part => ({
+          ...part,
+          frames: part.frames.map(frame => ({ ...frame, src: new URL(frame.file, base).href }))
+        });
+        step.sequenceData = withSources(sequence);
+        if (sequence.complement) step.sequenceData.complement = withSources(sequence.complement);
       } catch (error) {
         console.error('Chargement de la séquence impossible', step.name, error);
       }
@@ -175,4 +216,5 @@ async function loadCatalog() {
   }
 }
 
+setUpVideos();
 loadCatalog();

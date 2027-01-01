@@ -4,33 +4,34 @@
     {
       "file": "01.svg",
       "title": "Talon gauche derrière",
-      "alt": "Talon gauche derrière.",
+      "alt": "Buste penché vers l’avant. La jambe gauche se plie derrière, cheville fléchie. Le bras droit est devant et le bras gauche derrière, coudes à 90 degrés.",
       "pose": {
+        "sens": "droite",
+        "inclinaison": 20,
         "bras_d": [
           [
-            77,
-            52
+            87,
+            51.5
           ],
           [
-            80,
-            63
+            96,
+            42
           ]
         ],
         "bras_g": [
           [
-            63,
-            52
+            49,
+            41
           ],
           [
-            61,
-            63
+            49,
+            53.5
           ]
         ],
-        "sens": "droite",
         "jambe_d": [
           [
-            72,
-            85
+            71,
+            84
           ],
           [
             70,
@@ -40,24 +41,27 @@
         "pied_d": 0,
         "jambe_g": [
           [
-            63,
+            61,
             84
           ],
           [
-            48,
-            74
+            44,
+            78
           ]
         ],
-        "pied_g": 230,
+        "pied_g": 109,
         "bouge": [
-          "jambe_g"
+          "jambe_g",
+          "bras_d",
+          "bras_g"
         ],
+        "trace": false,
         "appui": [
           "d"
         ],
         "fleches": [
           {
-            "d": "M58 96 Q44 94 42 82",
+            "d": "M54 101 Q42 103 36 94",
             "cote": "g"
           }
         ]
@@ -66,26 +70,26 @@
     {
       "file": "02.svg",
       "title": "Genou droit devant",
-      "alt": "Genou droit devant.",
+      "alt": "Buste redressé. Le genou droit monte devant. Le bras gauche est devant et le bras droit derrière, coudes à 90 degrés.",
       "pose": {
         "bras_d": [
           [
-            77,
-            52
+            54,
+            47
           ],
           [
-            80,
-            63
+            59.5,
+            57.5
           ]
         ],
         "bras_g": [
           [
-            63,
-            52
+            87,
+            48
           ],
           [
-            61,
-            63
+            93,
+            36.5
           ]
         ],
         "sens": "droite",
@@ -112,7 +116,9 @@
         ],
         "pied_g": 0,
         "bouge": [
-          "jambe_d"
+          "jambe_d",
+          "bras_d",
+          "bras_g"
         ],
         "appui": [
           "g"
@@ -122,39 +128,41 @@
             "d": "M99 88 V72",
             "cote": "d"
           }
-        ]
+        ],
+        "trace": false
       }
     },
     {
       "file": "03.svg",
       "title": "Talon gauche derrière",
-      "alt": "Talon gauche derrière.",
+      "alt": "Buste penché vers l’avant. La jambe gauche se plie derrière, cheville fléchie. Le bras droit est devant et le bras gauche derrière, coudes à 90 degrés.",
       "pose": {
+        "sens": "droite",
+        "inclinaison": 20,
         "bras_d": [
           [
-            77,
-            52
+            87,
+            51.5
           ],
           [
-            80,
-            63
+            96,
+            42
           ]
         ],
         "bras_g": [
           [
-            63,
-            52
+            49,
+            41
           ],
           [
-            61,
-            63
+            49,
+            53.5
           ]
         ],
-        "sens": "droite",
         "jambe_d": [
           [
-            72,
-            85
+            71,
+            84
           ],
           [
             70,
@@ -164,25 +172,27 @@
         "pied_d": 0,
         "jambe_g": [
           [
-            63,
+            61,
             84
           ],
           [
-            48,
-            74
+            44,
+            78
           ]
         ],
-        "pied_g": 230,
+        "pied_g": 109,
         "bouge": [
           "jambe_g",
-          "jambe_d"
+          "bras_d",
+          "bras_g"
         ],
+        "trace": false,
         "appui": [
           "d"
         ],
         "fleches": [
           {
-            "d": "M58 96 Q44 94 42 82",
+            "d": "M54 101 Q42 103 36 94",
             "cote": "g"
           }
         ]
@@ -191,26 +201,26 @@
     {
       "file": "04.svg",
       "title": "Demi-tour, genou gauche",
-      "alt": "Demi-tour, genou gauche.",
+      "alt": "Demi-tour sans reposer le pied gauche : il passe de derrière à devant, genou levé. Le bras droit est devant et le bras gauche derrière, coudes à 90 degrés.",
       "pose": {
         "bras_d": [
           [
-            77,
-            52
+            53,
+            48
           ],
           [
-            79,
-            63
+            47,
+            36.5
           ]
         ],
         "bras_g": [
           [
-            63,
-            52
+            86,
+            47
           ],
           [
-            60,
-            63
+            80.5,
+            57.5
           ]
         ],
         "sens": "gauche",
@@ -237,11 +247,14 @@
         ],
         "pied_d": 180,
         "bouge": [
-          "jambe_g"
+          "jambe_g",
+          "bras_d",
+          "bras_g"
         ],
         "appui": [
           "d"
-        ]
+        ],
+        "trace": false
       }
     }
   ],
@@ -255,6 +268,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Après le demi-tour, recommence avec les jambes inversées.",
-  "pose_vue": "profil"
+  "note": "Penche le buste quand la jambe part derrière, cheville pliée. Bras inversés : pied gauche derrière, bras droit devant, coudes à 90°. Pendant le demi-tour, ne repose pas le pied. Dans la vidéo, suis la version « Level 1 ».",
+  "pose_vue": "profil",
+  "source": "https://www.youtube.com/shorts/4Lnu477M2WI"
 }
