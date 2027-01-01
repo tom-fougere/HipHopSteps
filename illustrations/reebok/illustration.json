@@ -1,121 +1,154 @@
 {
-  "view": "De face",
+  "view": "De profil, puis pieds vus de dessus",
   "frames": [
     {
       "file": "01.svg",
-      "title": "Lève le genou droit",
-      "alt": "Lève le genou droit vers l’intérieur, en appui sur le pied gauche.",
+      "title": "Pas gauche",
+      "alt": "Le genou gauche se plie et le pied se lève sous le corps, en appui sur le pied droit. Main droite haute, main gauche basse.",
       "pose": {
+        "sens": "droite",
         "bras_d": [
           [
-            53,
-            53
+            80,
+            51
           ],
           [
-            56,
-            66
+            87,
+            37
           ]
         ],
         "bras_g": [
           [
-            87,
-            53
+            78,
+            52
           ],
           [
-            84,
-            66
+            97,
+            56
           ]
         ],
         "jambe_g": [
           [
-            79,
-            85
+            86,
+            77
           ],
           [
-            80,
+            78,
+            93
+          ]
+        ],
+        "pied_g": 10,
+        "jambe_d": [
+          [
+            71,
+            84
+          ],
+          [
+            68,
             104
           ]
         ],
-        "pied_g": 0,
-        "jambe_d": [
-          [
-            72,
-            80
-          ],
-          [
-            62,
-            94
-          ]
-        ],
-        "pied_d": 180,
+        "pied_d": 0,
         "bouge": [
-          "jambe_d"
+          "jambe_g",
+          "bras_d",
+          "bras_g"
         ],
+        "trace": false,
         "appui": [
-          "g"
-        ],
-        "fleches": [
-          {
-            "d": "M50 98 Q50 84 58 78",
-            "cote": "d"
-          }
+          "d"
         ]
       }
     },
     {
       "file": "02.svg",
-      "title": "Appuis droit · gauche · droit",
-      "alt": "Repose le pied droit et enchaîne trois appuis, droit, gauche, droit.",
+      "title": "Pas droit",
+      "alt": "Le genou droit se plie et le pied se lève sous le corps, en appui sur le pied gauche. Main gauche haute, main droite basse.",
       "pose": {
-        "bras_d": [
-          [
-            53,
-            53
-          ],
-          [
-            56,
-            66
-          ]
-        ],
+        "sens": "droite",
+        "inclinaison": 8,
         "bras_g": [
           [
             87,
-            53
+            51
           ],
           [
-            84,
-            66
+            97,
+            39
           ]
         ],
-        "jambe_d": [
+        "bras_d": [
           [
-            61,
-            85
+            59,
+            52
           ],
           [
-            60,
-            104
+            74,
+            58
           ]
         ],
-        "pied_d": 180,
         "jambe_g": [
           [
             79,
-            85
+            83
           ],
           [
-            80,
+            78,
             104
           ]
         ],
         "pied_g": 0,
+        "jambe_d": [
+          [
+            71,
+            84
+          ],
+          [
+            57,
+            93
+          ]
+        ],
+        "pied_d": 50,
         "bouge": [
           "jambe_d",
-          "jambe_g"
+          "bras_d",
+          "bras_g"
         ],
+        "trace": false,
         "appui": [
-          "d",
           "g"
+        ]
+      }
+    },
+    {
+      "file": "03.svg",
+      "title": "Gauche, droite, gauche : change de sens",
+      "alt": "Trois petits pas numérotés, gauche, droite, gauche, font tourner le corps de la droite vers la gauche.",
+      "pose": {
+        "vue": "dessus",
+        "pas": [
+          {
+            "cote": "g",
+            "x": 36,
+            "y": 60,
+            "rot": 40
+          },
+          {
+            "cote": "d",
+            "x": 72,
+            "y": 52
+          },
+          {
+            "cote": "g",
+            "x": 36,
+            "y": 96,
+            "rot": -40
+          }
+        ],
+        "fleches": [
+          {
+            "d": "M84 26 Q60 10 34 24"
+          }
         ]
       }
     }
@@ -130,6 +163,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Recommence en levant le genou gauche.",
-  "pose_vue": "face"
+  "note": "Plie le genou pour lever le pied sous le corps, coudes pliés, mains alternées. Les 3 petits pas numérotés te retournent. Recommence de l’autre côté, en partant du pied droit.",
+  "pose_vue": "profil",
+  "source": "https://www.youtube.com/shorts/-ubUEdjI3VM"
 }

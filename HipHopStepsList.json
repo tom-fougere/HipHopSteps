@@ -29,9 +29,9 @@
     "favorite": true,
     "sequence": "illustrations/reebok/illustration.json",
     "aliases": [],
-    "description": "Lever le genou, puis enchaîner trois appuis. Recommencer de l’autre côté.",
+    "description": "Fais un pas à gauche, un pas à droite, puis 3 petits pas (gauche, droite, gauche) pour changer de sens. Les bras restent pliés et alternent à l’opposé des jambes.",
     "styles": ["Newstyle"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/-ubUEdjI3VM"]
   },
   {
     "id": "steve-martin",
@@ -56,9 +56,9 @@
       {"src":"illustrations/bart-simpson/bart-simpson.svg","width":540,"height":225,"view":"De face, en miroir","alt":"Fais un pas à droite, genoux souples et bras vers la gauche. Rapproche les pieds et ramène les bras. Repars vers la gauche, bras vers la droite."}
     ],
     "aliases": ["Bart"],
-    "description": "Sur un rebond, fais un pas latéral et glisse l’autre pied pour le rejoindre, les bras vers le côté opposé.",
+    "description": "Fais un pas de côté en ouvrant le genou, bras du même côté. Glisse l’autre pied en inversant les bras, puis joins les pieds, bras levés. Recommence de l’autre côté.",
     "styles": ["Newstyle"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/rwq8OO00iP0"]
   },
   {
     "id": "happy-feet",
@@ -90,9 +90,9 @@
       {"src":"illustrations/biz-markie/biz-markie.svg","width":420,"height":158,"view":"Corps entier, de face","alt":"Saute bras levé, balaie ce bras en diagonale et remonte les épaules à la réception. Alterne les côtés."}
     ],
     "aliases": [],
-    "description": "Saute bras levé, balaie-le en diagonale devant le buste, puis relève les épaules à la réception.",
+    "description": "Saute sur le côté, bras écartés. Tourne-toi du côté opposé et penche le buste en avant en tendant le bras, alors que le bassin reste derrière. Alterne les côtés.",
     "styles": ["Newstyle"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/MZfJiH-f5Ug"]
   },
   {
     "id": "fila",

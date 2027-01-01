@@ -3,48 +3,47 @@
   "frames": [
     {
       "file": "01.svg",
-      "title": "Pas à droite, bras à gauche",
-      "alt": "Pas à droite, bras à gauche.",
+      "title": "Ouvre le genou droit",
+      "alt": "Pas à droite : le genou droit s’ouvre vers l’extérieur et se plie, jambe gauche tendue. Le bras droit est tendu à droite, le bras gauche plié devant le buste.",
       "pose": {
-        "inclinaison": 8,
         "bras_d": [
           [
-            75,
-            52
+            45,
+            41
           ],
           [
-            92,
-            56
+            30,
+            44
           ]
         ],
         "bras_g": [
           [
-            97,
-            54
+            95,
+            43
           ],
           [
-            110,
-            54
+            77,
+            53
           ]
         ],
         "jambe_d": [
           [
-            52,
-            85
+            41,
+            80
           ],
           [
-            42,
+            50,
             104
           ]
         ],
         "pied_d": 180,
         "jambe_g": [
           [
-            79,
-            85
+            90,
+            84
           ],
           [
-            80,
+            104,
             104
           ]
         ],
@@ -56,10 +55,7 @@
         ],
         "fleches": [
           {
-            "d": "M88 31 Q102 33 108 43"
-          },
-          {
-            "d": "M56 109 H38",
+            "d": "M51 69 Q40 62 32 73",
             "cote": "d"
           }
         ]
@@ -67,47 +63,48 @@
     },
     {
       "file": "02.svg",
-      "title": "Rapproche et ramène les bras",
-      "alt": "Rapproche et ramène les bras.",
+      "title": "Glisse le pied gauche, inverse les bras",
+      "alt": "Le genou droit reste ouvert et plié. Le pied gauche commence à glisser vers le droit en deux temps. Le bras gauche est tendu à gauche, le bras droit plié devant le buste.",
       "pose": {
+        "trace": false,
         "bras_d": [
           [
-            53,
-            53
+            45,
+            43
           ],
           [
-            58,
-            63
+            63,
+            53
           ]
         ],
         "bras_g": [
           [
-            87,
-            53
+            95,
+            41
           ],
           [
-            82,
-            63
+            110,
+            44
           ]
         ],
         "jambe_d": [
           [
-            52,
-            85
+            41,
+            80
           ],
           [
-            42,
+            50,
             104
           ]
         ],
         "pied_d": 180,
         "jambe_g": [
           [
-            68,
-            85
+            90,
+            84
           ],
           [
-            58,
+            104,
             104
           ]
         ],
@@ -119,7 +116,11 @@
         ],
         "fleches": [
           {
-            "d": "M84 109 H70",
+            "d": "M95 103 Q89 94 82 101",
+            "cote": "g"
+          },
+          {
+            "d": "M78 103 Q72 94 65 101",
             "cote": "g"
           }
         ]
@@ -127,48 +128,47 @@
     },
     {
       "file": "03.svg",
-      "title": "Pas à gauche, bras à droite",
-      "alt": "Pas à gauche, bras à droite.",
+      "title": "Pieds joints, bras levés",
+      "alt": "Debout, pieds joints, les deux coudes pliés à angle droit et les mains levées.",
       "pose": {
-        "inclinaison": -8,
         "bras_d": [
           [
-            43,
-            54
+            42,
+            39
           ],
           [
-            30,
-            54
+            41,
+            20
           ]
         ],
         "bras_g": [
           [
-            65,
-            52
+            98,
+            39
           ],
           [
-            48,
-            56
+            99,
+            20
           ]
         ],
         "jambe_d": [
           [
-            61,
-            85
+            64,
+            84
           ],
           [
-            60,
+            64,
             104
           ]
         ],
         "pied_d": 180,
         "jambe_g": [
           [
-            88,
-            85
+            76,
+            84
           ],
           [
-            98,
+            76,
             104
           ]
         ],
@@ -178,15 +178,7 @@
           "bras_g",
           "jambe_g"
         ],
-        "fleches": [
-          {
-            "d": "M52 31 Q38 33 32 43"
-          },
-          {
-            "d": "M80 109 H98",
-            "cote": "g"
-          }
-        ]
+        "trace": false
       }
     }
   ],
@@ -200,5 +192,6 @@
       "color": "#185771"
     }
   ],
-  "pose_vue": "face"
+  "pose_vue": "face",
+  "note": "Le genou s’ouvre vers l’extérieur à chaque pas. Recommence de l’autre côté."
 }
