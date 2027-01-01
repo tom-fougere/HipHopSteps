@@ -154,10 +154,11 @@ def pied(p, couleur, n_appui=None, cote=None, trace=False):
 
 
 def bassin_svg(b, couleur, trace=False):
-    x, y = b['x'], b['y']
-    if trace:
-        return f'<rect x="{x-15:g}" y="{y-7:g}" width="30" height="14" rx="4" fill="none" stroke="{TRACE}" stroke-width="2.4" stroke-dasharray="3 2.5"/>'
-    return f'<rect x="{x-15:g}" y="{y-7:g}" width="30" height="14" rx="4" fill="{BUSTE}" stroke="{couleur}" stroke-width="3.2"/>'
+    x, y, rot = b['x'], b['y'], b.get('rot', 0)
+    style = (f'fill="none" stroke="{TRACE}" stroke-width="2.4" stroke-dasharray="3 2.5"' if trace
+             else f'fill="{BUSTE}" stroke="{couleur}" stroke-width="3.2"')
+    pivot = f' transform="rotate({rot:g} {x:g} {y:g})"' if rot else ''
+    return f'<rect x="{x-15:g}" y="{y-7:g}" width="30" height="14" rx="4" {style}{pivot}/>'
 
 
 def vue_dessus(pose, precedente, n):
@@ -209,6 +210,8 @@ def dessiner(dossier):
     precedente = data['frames'][-1]['pose'] if data.get('boucle') else None
     for n, frame in enumerate(data['frames']):
         pose = frame['pose']
+        # "depart" remplace la position précédente pour dessiner la trace
+        precedente = pose.get('depart', precedente)
         if vue == 'dessus':
             corps, pts = vue_dessus(pose, precedente, n)
         else:

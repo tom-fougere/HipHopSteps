@@ -24,7 +24,7 @@ python scripts/dessiner-imagettes.py illustrations/<id-du-pas>
 Dans `illustration.json`, `pose_vue` choisit la vue : `face`, `profil` ou `dessus`. Avec `"boucle": true`, la première imagette garde la trace de la dernière.
 
 - **Face et profil.** Le buste occupe le rectangle de 57 à 83 en x et de 34 à 66 en y, et la tête est centrée en (70, 23). Le sol est à y = 111, une cheville posée est vers y = 104. Chaque membre (`bras_d`, `bras_g`, `jambe_d`, `jambe_g`) liste deux points : coude puis main, ou genou puis cheville. `pied_d` et `pied_g` donnent l’angle du pied en degrés (0 vers la droite de l’écran, 180 vers la gauche). `inclinaison` tourne le buste, `sens` (`droite` ou `gauche`) oriente le profil.
-- **Dessus.** `pieds.g` et `pieds.d` donnent `x`, `y`, `rot` et l’`appui` éventuel (`talon`, `pointe` ou `plat`). `bassin` donne le centre du bassin.
+- **Dessus.** `pieds.g` et `pieds.d` donnent `x`, `y`, `rot` et l’`appui` éventuel (`talon`, `pointe` ou `plat`). `bassin` donne le centre du bassin et sa rotation éventuelle (`rot`, en degrés, positif vers la droite du danseur). `depart` décrit une position de départ à montrer en pointillé à la place de l’imagette précédente.
 - **Commun.** `bouge` liste les membres, pieds ou le bassin qui bougent. `appui` liste les pieds d’appui en face ou en profil (`d`, `g`). `fleches` liste des tracés SVG (`d`) avec leur `cote` (`d`, `g`, ou rien pour une flèche noire).
 
 ## Données à conserver avec les SVG
