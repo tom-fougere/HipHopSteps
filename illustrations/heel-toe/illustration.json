@@ -4,7 +4,7 @@
     {
       "file": "01.svg",
       "title": "Gauche devant sur le talon",
-      "alt": "Le pied gauche est devant, en appui sur le talon, pointe tournée vers la droite. Le pied droit est croisé derrière.",
+      "alt": "Le pied gauche est devant, en appui sur le talon, pointe tournée vers la droite. Le pied droit part juste à gauche et se place derrière lui.",
       "pose": {
         "pieds": {
           "g": {
@@ -23,7 +23,15 @@
           "g",
           "d"
         ],
-        "trace": false
+        "depart": {
+          "pieds": {
+            "d": {
+              "x": 33,
+              "y": 81,
+              "rot": 18
+            }
+          }
+        }
       }
     },
     {
@@ -63,7 +71,7 @@
     {
       "file": "03.svg",
       "title": "Droit devant sur le talon",
-      "alt": "Le pied droit est devant, en appui sur le talon, pointe tournée vers la gauche. Le pied gauche est croisé derrière.",
+      "alt": "Le pied droit est devant, en appui sur le talon, pointe tournée vers la gauche. Le pied gauche part juste à droite et se place derrière lui.",
       "pose": {
         "pieds": {
           "d": {
@@ -82,7 +90,15 @@
           "g",
           "d"
         ],
-        "trace": false
+        "depart": {
+          "pieds": {
+            "g": {
+              "x": 117,
+              "y": 81,
+              "rot": -18
+            }
+          }
+        }
       }
     },
     {
