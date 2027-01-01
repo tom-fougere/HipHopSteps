@@ -119,7 +119,7 @@
     {
       "file": "03.svg",
       "title": "Pivote le droit, inverse les bras",
-      "alt": "Le pied droit pivote vers la gauche. Le bras droit passe devant le buste et monte à gauche, le bras gauche descend à droite derrière le dos. Le regard va vers la gauche.",
+      "alt": "Le pied droit pivote vers la gauche. Le bras droit passe devant le buste et monte à gauche, le bras gauche descend à droite derrière le dos. Le regard va vers la gauche. Le buste et les jambes sont maintenant alignés.",
       "pose": {
         "bras_d": [
           [
@@ -366,7 +366,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Le nez montre le sens du regard, le pointillé sur le dos le bras qui passe devant le buste. Marque un arrêt net à chaque temps, puis repars en miroir avec le pied droit. Dans la vidéo, ce côté correspond aux temps 5 à 8.",
+  "note": "Le nez montre le sens du regard, le pointillé sur le dos le bras qui passe devant le buste. Repars ensuite en miroir avec le pied droit. Dans la vidéo, ce côté correspond aux temps 5 à 8.",
   "source": "https://www.youtube.com/shorts/dj5age_WavU",
   "pose_vue": "dos"
 }
