@@ -27,6 +27,8 @@ SOL_Y = 111
 # Vue de face : on voit le danseur face à soi, son côté droit à gauche de l'écran.
 ATTACHES = {
     'face':   {'epaule_d': (59, 38), 'epaule_g': (81, 38), 'hanche_d': (63, 64), 'hanche_g': (77, 64)},
+    # Vue de dos : le côté gauche du danseur est à gauche de l'écran.
+    'dos':    {'epaule_g': (59, 38), 'epaule_d': (81, 38), 'hanche_g': (63, 64), 'hanche_d': (77, 64)},
     'profil': {'epaule_d': (70, 39), 'epaule_g': (70, 39), 'hanche_d': (70, 64), 'hanche_g': (70, 64)},
 }
 
@@ -69,9 +71,7 @@ def membres(pose, vue):
     res = {}
     for cote in 'dg':
         epaule = tourner(att[f'epaule_{cote}'], tilt)
-        hanche = att[f'hanche_{cote}'] if vue == 'face' else tourner(att[f'hanche_{cote}'], tilt)
-        if vue == 'face':
-            hanche = tourner(hanche, tilt)
+        hanche = tourner(att[f'hanche_{cote}'], tilt)
         res[f'bras_{cote}'] = [epaule] + [tuple(p) for p in pose[f'bras_{cote}']]
         res[f'jambe_{cote}'] = [hanche] + [tuple(p) for p in pose[f'jambe_{cote}']]
     return res
@@ -108,18 +108,25 @@ def personnage(pose, vue, precedente, n):
             o.append(ligne(bout_de_pied(pose, nom[-1]), couleur))
         o.append(f'<circle cx="{pts[1][0]:g}" cy="{pts[1][1]:g}" r="2.6" fill="{PAPIER}" stroke="{couleur}" stroke-width="1.6"/>')
 
-    # vue de face : jambes, buste, tête, bras ; profil : côté éloigné, buste, tête, côté proche
-    avant = ['jambe_d', 'jambe_g'] if vue == 'face' else [f'jambe_{loin}', f'bras_{loin}']
-    apres = ['bras_d', 'bras_g'] if vue == 'face' else [f'jambe_{proche}', f'bras_{proche}']
+    # vues de face et de dos : jambes, buste, tête, bras ; profil : côté éloigné, buste, tête, côté proche
+    # "caches" : de dos, bras qui passent devant le buste (pointillé sur le dos)
+    symetrique = vue in ('face', 'dos')
+    caches = pose.get('caches', [])
+    avant = ['jambe_d', 'jambe_g'] + caches if symetrique else [f'jambe_{loin}', f'bras_{loin}']
+    apres = [b for b in ('bras_d', 'bras_g') if b not in caches] if symetrique else [f'jambe_{proche}', f'bras_{proche}']
     for nom in avant:
         dessiner_membre(nom)
     tilt = pose.get('inclinaison', 0)
     o.append(f'<rect x="57" y="34" width="26" height="32" rx="5" fill="{BUSTE}" stroke="{ENCRE}" stroke-width="3.2" '
              f'transform="rotate({tilt:g} 70 50)"/>')
+    if caches:
+        o.append(f'<clipPath id="b{n}"><rect x="59" y="36" width="22" height="28" transform="rotate({tilt:g} 70 50)"/></clipPath>')
+    for nom in caches:
+        o.append(ligne(m[nom], COULEUR[nom[-1]] if nom in bouge else ENCRE, 2.4, f' stroke-dasharray="0.1 4.5" clip-path="url(#b{n})"'))
     tete = tourner((70, 23), tilt)
     tete = (tete[0] + pose.get('tete_dx', 0), tete[1])
-    o.append(f'<circle cx="{tete[0]:g}" cy="{tete[1]:g}" r="9" fill="{PAPIER}" stroke="{ENCRE}" stroke-width="2.8"/>')
-    regard = pose.get('regard', 'face' if vue == 'face' else sens)
+    o.append(f'<circle cx="{tete[0]:g}" cy="{tete[1]:g}" r="9" fill="{ENCRE if vue == 'dos' else PAPIER}" stroke="{ENCRE}" stroke-width="2.8"/>')
+    regard = pose.get('regard', vue if symetrique else sens)
     tx, ty = tete
     if regard == 'face':
         o.append(f'<circle cx="{tx-3.5:g}" cy="{ty-1:g}" r="1.4" fill="{ENCRE}"/><circle cx="{tx+3.5:g}" cy="{ty-1:g}" r="1.4" fill="{ENCRE}"/>')
@@ -202,9 +209,16 @@ def points_fleches(pose):
 def dessiner(dossier):
     dossier = Path(dossier)
     data = json.loads((dossier / 'illustration.json').read_text(encoding='utf-8'))
+    dessiner_sequence(dossier, data)
+    # "complement" : seconde rangée d'imagettes des mêmes moments, sous une autre vue
+    if 'complement' in data:
+        dessiner_sequence(dossier, data['complement'])
+
+
+def dessiner_sequence(dossier, data):
     vue = data.get('pose_vue')
     if not vue:
-        raise SystemExit(f'{dossier}: ajoute "pose_vue" (face, profil ou dessus) dans illustration.json')
+        raise SystemExit(f'{dossier}: ajoute "pose_vue" (face, dos, profil ou dessus) dans illustration.json')
     rendus, tous = [], []
     # "boucle": la première imagette garde la trace de la dernière (pas qui se répète)
     precedente = data['frames'][-1]['pose'] if data.get('boucle') else None

@@ -10,16 +10,21 @@ function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, character => entities[character]);
 }
 
-function renderIllustrations(illustrations, sequence) {
-  if (sequence) {
-    return `<div class="motion">
-      <span class="motion-view">${escapeHtml(sequence.view)}</span>
-      <div class="motion-frames">${sequence.frames.map(frame => `
+function renderFrames(frames) {
+  return `<div class="motion-frames">${frames.map(frame => `
         <figure class="motion-frame">
           ${frame.title || frame.caption ? `<figcaption class="motion-title">${escapeHtml(frame.title || frame.caption)}</figcaption>` : ''}
           <img class="step-illustration" src="${escapeHtml(frame.src)}" alt="${escapeHtml(frame.alt)}">
         </figure>`).join('')}
-      </div>
+      </div>`;
+}
+
+function renderIllustrations(illustrations, sequence) {
+  if (sequence) {
+    return `<div class="motion">
+      <span class="motion-view">${escapeHtml(sequence.view)}</span>
+      ${renderFrames(sequence.frames)}
+      ${sequence.complement ? `<span class="motion-view">${escapeHtml(sequence.complement.view)}</span>${renderFrames(sequence.complement.frames)}` : ''}
       ${sequence.legend?.length ? `<div class="motion-legend">${sequence.legend.map(item => `<span><span class="legend-dot" style="background-color:${/^#[0-9a-f]{6}$/i.test(item.color) ? item.color : 'transparent'}" aria-hidden="true"></span>${escapeHtml(item.label)}</span>`).join('')}</div>` : ''}
       ${sequence.note ? `<p class="motion-note">${escapeHtml(sequence.note)}</p>` : ''}
     </div>`;
@@ -193,10 +198,12 @@ async function loadCatalog() {
         const sequence = await response.json();
         if (!Array.isArray(sequence.frames) || !sequence.frames.length) throw new Error('Séquence invalide');
         const base = new URL(step.sequence, location.href);
-        step.sequenceData = {
-          ...sequence,
-          frames: sequence.frames.map(frame => ({ ...frame, src: new URL(frame.file, base).href }))
-        };
+        const withSources = part => ({
+          ...part,
+          frames: part.frames.map(frame => ({ ...frame, src: new URL(frame.file, base).href }))
+        });
+        step.sequenceData = withSources(sequence);
+        if (sequence.complement) step.sequenceData.complement = withSources(sequence.complement);
       } catch (error) {
         console.error('Chargement de la séquence impossible', step.name, error);
       }
