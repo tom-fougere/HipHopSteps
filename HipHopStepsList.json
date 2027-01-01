@@ -43,7 +43,7 @@
       {"src":"illustrations/steve-martin/steve-martin.svg","width":540,"height":214,"view":"Profil et demi-tour","alt":"Ramène le talon gauche derrière, monte le genou droit devant, puis ramène à nouveau le talon gauche derrière. Pivote pour monter le genou gauche devant, puis inverse."}
     ],
     "aliases": [],
-    "description": "Alterne talon derrière, buste penché vers l’avant, et genou devant, bras opposés aux jambes, puis fais un demi-tour pour inverser.",
+    "description": "Alterne talon derrière, buste penché vers l’avant, et genou devant, bras en quinconce pliés à 90°, puis fais un demi-tour pour inverser.",
     "styles": ["Newstyle"],
     "links": ["https://www.youtube.com/shorts/4Lnu477M2WI"]
   },
