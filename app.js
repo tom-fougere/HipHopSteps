@@ -37,14 +37,22 @@ function renderIllustrations(illustrations, sequence) {
     </div>`;
 }
 
-function renderLinks(links, name) {
+// "videoSurYoutube" : l'auteur interdit la lecture hors de YouTube, la vignette ouvre donc YouTube.
+function renderLinks(links, name, surYoutube) {
   return links.filter(link => /^https?:\/\//i.test(link)).map(link => {
     const id = youtubeId(link);
     if (!id) return `<a href="${escapeHtml(link)}">${escapeHtml(link)}</a>`;
     const vertical = /\/shorts\//i.test(link);
-    return `<button type="button" class="video-button${vertical ? ' video-vertical' : ''}" data-video="${id}" data-link="${escapeHtml(link)}" data-name="${escapeHtml(name)}" aria-label="Lire la vidéo : ${escapeHtml(name)}">
-        <img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy">
-        <span class="video-play" aria-hidden="true"></span>
+    const classes = `video-button${vertical ? ' video-vertical' : ''}`;
+    const thumbnail = `<img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy">
+        <span class="video-play" aria-hidden="true"></span>`;
+    if (surYoutube) {
+      return `<a class="${classes}" href="${escapeHtml(link)}" target="_blank" rel="noopener" title="Voir sur YouTube" aria-label="Voir la vidéo sur YouTube : ${escapeHtml(name)}">
+        ${thumbnail}
+      </a>`;
+    }
+    return `<button type="button" class="${classes}" data-video="${id}" data-link="${escapeHtml(link)}" data-name="${escapeHtml(name)}" aria-label="Lire la vidéo : ${escapeHtml(name)}">
+        ${thumbnail}
       </button>`;
   }).join('');
 }
@@ -68,7 +76,7 @@ function openVideo({ video, link, name }, vertical) {
 function setUpVideos() {
   const dialog = document.querySelector('#video-dialog');
   list.addEventListener('click', event => {
-    const button = event.target.closest('.video-button');
+    const button = event.target.closest('button.video-button');
     if (button) openVideo(button.dataset, button.classList.contains('video-vertical'));
   });
   dialog.addEventListener('click', event => {
@@ -106,7 +114,7 @@ function render(steps) {
     </div>
     ${renderIllustrations(step.illustrations ?? [], step.sequenceData)}
     <p class="step-note">${escapeHtml(step.description)}</p>
-    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [], step.name)}</div>
+    <div class="step-links" aria-label="Liens pour ${escapeHtml(step.name)}">${renderLinks(step.links ?? [], step.name, step.videoSurYoutube)}</div>
   </article>`).join('');
 
   count.textContent = `${visible.length} pas`;
@@ -188,19 +196,22 @@ async function loadCatalog() {
   }
 
   try {
-    const response = await fetch('./HipHopStepsList.json');
+    // "no-cache" : le navigateur redemande si le fichier a changé au lieu de resservir l'ancienne version
+    const response = await fetch('./HipHopStepsList.json', { cache: 'no-cache' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const steps = await response.json();
     await Promise.all(steps.filter(step => step.sequence).map(async step => {
       try {
-        const response = await fetch(step.sequence);
+        const response = await fetch(step.sequence, { cache: 'no-cache' });
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const sequence = await response.json();
         if (!Array.isArray(sequence.frames) || !sequence.frames.length) throw new Error('Séquence invalide');
         const base = new URL(step.sequence, location.href);
+        // la date de la séquence dans l'adresse évite d'afficher d'anciens dessins gardés en cache
+        const version = Date.parse(response.headers.get('Last-Modified')) || '';
         const withSources = part => ({
           ...part,
-          frames: part.frames.map(frame => ({ ...frame, src: new URL(frame.file, base).href }))
+          frames: part.frames.map(frame => ({ ...frame, src: new URL(version ? `${frame.file}?v=${version}` : frame.file, base).href }))
         });
         step.sequenceData = withSources(sequence);
         if (sequence.complement) step.sequenceData.complement = withSources(sequence.complement);
