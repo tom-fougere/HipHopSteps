@@ -108,10 +108,6 @@ def personnage(pose, vue, precedente, n):
                 o.append(ligne(mp[nom], TRACE))
                 if nom.startswith('jambe'):
                     o.append(ligne(bout_de_pied(precedente, nom[-1]), TRACE))
-    # "trace_buste" : position précédente du buste en pointillé quand il se déplace
-    if precedente and pose.get('trace_buste'):
-        o.append(f'<rect x="57" y="34" width="26" height="32" rx="5" fill="none" stroke="{TRACE}" stroke-width="2.4" '
-                 f'stroke-dasharray="3 2.5" {transfo_buste(precedente)}/>')
     sens = pose.get('sens', 'droite')
     proche = 'd' if sens == 'droite' else 'g'
     loin = 'g' if proche == 'd' else 'd'

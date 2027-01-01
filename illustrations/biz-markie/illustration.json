@@ -63,108 +63,40 @@
     },
     {
       "file": "02.svg",
-      "title": "Décale buste et bassin, balaie",
-      "alt": "Le buste et le bassin se déplacent vers la gauche, le regard aussi. Le bras droit balaie vers le bas devant le ventre.",
-      "pose": {
-        "decalage": [
-          12,
-          4
-        ],
-        "trace_buste": true,
-        "trace": false,
-        "regard": "droite",
-        "bras_d": [
-          [
-            70,
-            60
-          ],
-          [
-            87,
-            65
-          ]
-        ],
-        "bras_g": [
-          [
-            104,
-            53
-          ],
-          [
-            107,
-            66
-          ]
-        ],
-        "jambe_d": [
-          [
-            64,
-            87
-          ],
-          [
-            49,
-            104
-          ]
-        ],
-        "pied_d": 0,
-        "jambe_g": [
-          [
-            98,
-            86
-          ],
-          [
-            91,
-            104
-          ]
-        ],
-        "pied_g": 0,
-        "bouge": [
-          "bras_d"
-        ],
-        "fleches": [
-          {
-            "d": "M66 8 Q80 2 94 8"
-          },
-          {
-            "d": "M36 42 Q38 62 55 72",
-            "cote": "d"
-          }
-        ]
-      }
-    },
-    {
-      "file": "03.svg",
-      "title": "Tends le bras droit devant",
-      "alt": "De profil, buste penché vers l’avant, le bras droit se tend devant. La jambe droite reste tendue derrière.",
+      "title": "Penche le buste, bassin derrière",
+      "alt": "De profil, tourné vers la gauche : le buste penche en avant et le bassin reste derrière. Le bras droit se tend devant.",
       "pose": {
         "vue": "profil",
         "sens": "droite",
         "decalage": [
-          14,
-          5
+          0,
+          4
         ],
-        "inclinaison": 18,
+        "inclinaison": 32,
         "trace": false,
         "bras_d": [
           [
-            104,
-            45
+            93,
+            47
           ],
           [
-            120,
-            44
+            110,
+            45
           ]
         ],
         "bras_g": [
           [
-            73,
-            49
+            62,
+            48
           ],
           [
-            59,
-            55
+            48,
+            54
           ]
         ],
         "jambe_d": [
           [
-            66,
+            56,
             86
           ],
           [
@@ -175,8 +107,8 @@
         "pied_d": 0,
         "jambe_g": [
           [
-            97,
-            84
+            84,
+            82
           ],
           [
             91,
@@ -189,7 +121,10 @@
         ],
         "fleches": [
           {
-            "d": "M102 57 H118",
+            "d": "M82 12 Q97 13 103 26"
+          },
+          {
+            "d": "M93 59 H109",
             "cote": "d"
           }
         ]
@@ -207,5 +142,5 @@
     }
   ],
   "pose_vue": "face",
-  "note": "Resaute bras écartés, puis recommence de l’autre côté avec le bras gauche."
+  "note": "Le buste penche en avant, le bassin reste derrière. Resaute bras écartés, puis recommence de l’autre côté avec le bras gauche."
 }
