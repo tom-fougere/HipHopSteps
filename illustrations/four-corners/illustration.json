@@ -1,105 +1,137 @@
 {
-  "view": "Vue de dessus, bassin et pieds",
+  "view": "Vue de dessus, pieds et bassin",
   "frames": [
     {
       "file": "01.svg",
-      "title": "Droite",
-      "alt": "Décale le bassin vers ta droite en gardant les genoux souples.",
+      "title": "Gauche en diagonale, bassin tourné",
+      "alt": "Le pied gauche avance en diagonale vers la gauche, pointe ouverte. Le bassin tourne vers la gauche avec lui.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 36,
-            "y": 78
+            "x": 26,
+            "y": 36,
+            "rot": -35
           },
           "d": {
-            "x": 104,
-            "y": 78
+            "x": 82,
+            "y": 70
           }
         },
         "bassin": {
-          "x": 82,
-          "y": 70
+          "x": 66,
+          "y": 102,
+          "rot": -28
+        },
+        "depart": {
+          "pieds": {
+            "g": {
+              "x": 58,
+              "y": 70
+            },
+            "d": {
+              "x": 82,
+              "y": 70
+            }
+          },
+          "bassin": {
+            "x": 70,
+            "y": 104
+          }
         },
         "bouge": [
+          "g",
           "bassin"
+        ],
+        "fleches": [
+          {
+            "d": "M56 48 Q54 36 43 34",
+            "cote": "g"
+          },
+          {
+            "d": "M90 114 Q100 102 92 90"
+          }
         ]
       }
     },
     {
       "file": "02.svg",
-      "title": "Devant",
-      "alt": "Amène ensuite le bassin devant, entre les deux appuis.",
+      "title": "Ramène au centre",
+      "alt": "Le pied gauche revient à côté du droit et le bassin revient de face.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 36,
-            "y": 78
+            "x": 58,
+            "y": 70
           },
           "d": {
-            "x": 104,
-            "y": 78
+            "x": 82,
+            "y": 70
           }
         },
         "bassin": {
           "x": 70,
-          "y": 56
+          "y": 104
         },
         "bouge": [
+          "g",
           "bassin"
+        ],
+        "fleches": [
+          {
+            "d": "M34 54 Q36 66 45 68",
+            "cote": "g"
+          }
         ]
       }
     },
     {
       "file": "03.svg",
-      "title": "Gauche",
-      "alt": "Décale le bassin vers ta gauche sur les genoux souples.",
+      "title": "Droit en diagonale, bassin tourné",
+      "alt": "Le pied droit avance en diagonale vers la droite, pointe ouverte. Le bassin tourne vers la droite avec lui.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 36,
-            "y": 78
+            "x": 58,
+            "y": 70
           },
           "d": {
-            "x": 104,
-            "y": 78
+            "x": 114,
+            "y": 36,
+            "rot": 35
           }
         },
         "bassin": {
-          "x": 58,
-          "y": 70
+          "x": 74,
+          "y": 102,
+          "rot": 28
         },
         "bouge": [
+          "d",
           "bassin"
-        ]
-      }
-    },
-    {
-      "file": "04.svg",
-      "title": "Derrière",
-      "alt": "Ramène le bassin derrière pour terminer la boucle.",
-      "pose": {
-        "pieds": {
-          "g": {
-            "x": 36,
-            "y": 78
+        ],
+        "fleches": [
+          {
+            "d": "M84 48 Q86 36 97 34",
+            "cote": "d"
           },
-          "d": {
-            "x": 104,
-            "y": 78
+          {
+            "d": "M50 114 Q40 102 48 90"
           }
-        },
-        "bassin": {
-          "x": 70,
-          "y": 84
-        },
-        "bouge": [
-          "bassin"
         ]
       }
     }
   ],
-  "note": "Le danseur regarde vers le haut. Le rectangle est le bassin, le pointillé sa position précédente. Garde les genoux souples et recommence la boucle.",
-  "source": "https://www.youtube.com/watch?v=2SFBK4qnoTI",
-  "pose_vue": "dessus",
-  "boucle": true
+  "legend": [
+    {
+      "label": "Pied droit",
+      "color": "#af3e1d"
+    },
+    {
+      "label": "Pied gauche",
+      "color": "#185771"
+    }
+  ],
+  "note": "Le rectangle est le bassin : il tourne du côté du pied qui avance, puis revient de face. Ramène le pied droit au centre et recommence.",
+  "source": "https://www.youtube.com/shorts/WbK2Lgge22c",
+  "pose_vue": "dessus"
 }

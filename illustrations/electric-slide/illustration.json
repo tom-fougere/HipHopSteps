@@ -3,85 +3,82 @@
   "frames": [
     {
       "file": "01.svg",
-      "title": "Croise derrière à droite",
-      "alt": "Pas droit de côté, puis croise le gauche derrière. Ouvre de nouveau à droite et effleure le sol du talon gauche.",
+      "title": "Écarte le droit",
+      "alt": "Le pied gauche reste en place. Le pied droit fait un pas vers la droite.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 112,
-            "y": 88,
-            "appui": "pointe"
+            "x": 28,
+            "y": 56
           },
           "d": {
-            "x": 100,
-            "y": 64,
-            "appui": "plat"
+            "x": 82,
+            "y": 56
+          }
+        },
+        "depart": {
+          "pieds": {
+            "g": {
+              "x": 28,
+              "y": 56
+            },
+            "d": {
+              "x": 50,
+              "y": 56
+            }
           }
         },
         "bouge": [
-          "g",
           "d"
         ],
         "fleches": [
           {
-            "d": "M82 44 H104",
+            "d": "M52 30 H76",
             "cote": "d"
-          },
-          {
-            "d": "M62 100 Q86 106 100 98",
-            "cote": "g"
           }
         ]
       }
     },
     {
       "file": "02.svg",
-      "title": "Inverse à gauche",
-      "alt": "Pas gauche de côté, croise le droit derrière, puis ouvre à gauche. Effleure le sol du talon droit.",
+      "title": "Croise le gauche derrière",
+      "alt": "Le pied gauche passe derrière le pied droit et se pose la pointe ouverte vers la gauche.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 40,
-            "y": 64,
-            "appui": "plat"
+            "x": 66,
+            "y": 86,
+            "rot": -40
           },
           "d": {
-            "x": 28,
-            "y": 88,
-            "appui": "pointe"
+            "x": 82,
+            "y": 56
           }
         },
         "bouge": [
-          "g",
-          "d"
+          "g"
         ],
         "fleches": [
           {
-            "d": "M58 44 H36",
+            "d": "M20 76 Q24 94 44 96",
             "cote": "g"
-          },
-          {
-            "d": "M78 100 Q54 106 40 98",
-            "cote": "d"
           }
         ]
       }
     },
     {
       "file": "03.svg",
-      "title": "Recule, puis avance et recule",
-      "alt": "Recule droit, gauche, droit, puis touche à côté du droit avec le gauche. Avance à gauche avec une touche du droit, puis recule à droite avec une touche du gauche.",
+      "title": "Rouvre à droite",
+      "alt": "Le pied droit fait un nouveau pas vers la droite. Le pied gauche se remet droit.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 52,
-            "y": 92,
-            "appui": "pointe"
+            "x": 27,
+            "y": 84
           },
           "d": {
-            "x": 88,
-            "y": 92,
-            "appui": "plat"
+            "x": 83,
+            "y": 66
           }
         },
         "bouge": [
@@ -90,37 +87,60 @@
         ],
         "fleches": [
           {
-            "d": "M70 52 V84"
+            "d": "M53 38 Q69 32 78 40",
+            "cote": "d"
           }
-        ]
+        ],
+        "depart": {
+          "pieds": {
+            "g": {
+              "x": 27,
+              "y": 86,
+              "rot": -40
+            },
+            "d": {
+              "x": 43,
+              "y": 56
+            }
+          }
+        }
       }
     },
     {
       "file": "04.svg",
-      "title": "Pivote d’un quart à gauche",
-      "alt": "Avance le gauche. Effleure le sol du talon droit et utilise cet élan pour tourner d’un quart à gauche.",
+      "title": "Touche du gauche, sans poids",
+      "alt": "Le pied gauche vient à côté du pied droit et touche seulement le sol de la pointe, sans prendre le poids du corps.",
       "pose": {
         "pieds": {
           "g": {
-            "x": 62,
-            "y": 56,
-            "rot": -90,
-            "appui": "plat"
+            "x": 61,
+            "y": 68,
+            "appui": "pointe"
           },
           "d": {
-            "x": 62,
-            "y": 86,
-            "rot": -90,
-            "appui": "talon"
+            "x": 83,
+            "y": 66
+          }
+        },
+        "depart": {
+          "pieds": {
+            "g": {
+              "x": 27,
+              "y": 84
+            },
+            "d": {
+              "x": 83,
+              "y": 66
+            }
           }
         },
         "bouge": [
-          "g",
-          "d"
+          "g"
         ],
         "fleches": [
           {
-            "d": "M100 58 A30 30 0 0 0 76 36"
+            "d": "M31 58 Q37 46 49 46",
+            "cote": "g"
           }
         ]
       }
@@ -136,7 +156,7 @@
       "color": "#185771"
     }
   ],
-  "note": "Chaque imagette résume un motif. Le pointillé montre la position de départ. Recommence face au nouveau mur.",
+  "note": "À la fin, le pied gauche fait seulement un appui, sans transfert de poids : il est libre pour repartir vers la gauche en inversant les pieds.",
   "source": "https://www.copperknob.co.uk/stepsheets/XCZW7BV/electric-slide",
   "pose_vue": "dessus"
 }
