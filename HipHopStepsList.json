@@ -56,9 +56,9 @@
       {"src":"illustrations/bart-simpson/bart-simpson.svg","width":540,"height":225,"view":"De face, en miroir","alt":"Fais un pas à droite, genoux souples et bras vers la gauche. Rapproche les pieds et ramène les bras. Repars vers la gauche, bras vers la droite."}
     ],
     "aliases": ["Bart"],
-    "description": "Sur un rebond, fais un pas latéral et glisse l’autre pied pour le rejoindre, les bras vers le côté opposé.",
+    "description": "Fais un pas de côté en ouvrant le genou, bras du même côté. Glisse l’autre pied en inversant les bras, puis joins les pieds, bras levés. Recommence de l’autre côté.",
     "styles": ["Newstyle"],
-    "links": []
+    "links": ["https://www.youtube.com/shorts/rwq8OO00iP0"]
   },
   {
     "id": "happy-feet",
