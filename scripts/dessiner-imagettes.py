@@ -40,6 +40,19 @@ def tourner(p, angle, centre=CENTRE):
             round(centre[1] + x * math.sin(a) + y * math.cos(a), 1))
 
 
+def placer(p, pose):
+    """Position d'un point du buste après inclinaison puis décalage."""
+    dx, dy = pose.get('decalage', (0, 0))
+    x, y = tourner(p, pose.get('inclinaison', 0))
+    return (round(x + dx, 1), round(y + dy, 1))
+
+
+def transfo_buste(pose):
+    dx, dy = pose.get('decalage', (0, 0))
+    decalage = f'translate({dx:g} {dy:g}) ' if dx or dy else ''
+    return f'transform="{decalage}rotate({pose.get("inclinaison", 0):g} 70 50)"'
+
+
 def ligne(points, couleur, largeur=MEMBRE, extra=''):
     pts = ' '.join(f'{x:g},{y:g}' for x, y in points)
     return (f'<polyline points="{pts}" fill="none" stroke="{couleur}" stroke-width="{largeur}" '
@@ -67,11 +80,10 @@ def rond_appui(x, y, cote):
 def membres(pose, vue):
     """Retourne {nom: [points]} pour bras_d, bras_g, jambe_d, jambe_g."""
     att = ATTACHES[vue]
-    tilt = pose.get('inclinaison', 0)
     res = {}
     for cote in 'dg':
-        epaule = tourner(att[f'epaule_{cote}'], tilt)
-        hanche = tourner(att[f'hanche_{cote}'], tilt)
+        epaule = placer(att[f'epaule_{cote}'], pose)
+        hanche = placer(att[f'hanche_{cote}'], pose)
         res[f'bras_{cote}'] = [epaule] + [tuple(p) for p in pose[f'bras_{cote}']]
         res[f'jambe_{cote}'] = [hanche] + [tuple(p) for p in pose[f'jambe_{cote}']]
     return res
@@ -96,6 +108,10 @@ def personnage(pose, vue, precedente, n):
                 o.append(ligne(mp[nom], TRACE))
                 if nom.startswith('jambe'):
                     o.append(ligne(bout_de_pied(precedente, nom[-1]), TRACE))
+    # "trace_buste" : position précédente du buste en pointillé quand il se déplace
+    if precedente and pose.get('trace_buste'):
+        o.append(f'<rect x="57" y="34" width="26" height="32" rx="5" fill="none" stroke="{TRACE}" stroke-width="2.4" '
+                 f'stroke-dasharray="3 2.5" {transfo_buste(precedente)}/>')
     sens = pose.get('sens', 'droite')
     proche = 'd' if sens == 'droite' else 'g'
     loin = 'g' if proche == 'd' else 'd'
@@ -116,14 +132,13 @@ def personnage(pose, vue, precedente, n):
     apres = [b for b in ('bras_d', 'bras_g') if b not in caches] if symetrique else [f'jambe_{proche}', f'bras_{proche}']
     for nom in avant:
         dessiner_membre(nom)
-    tilt = pose.get('inclinaison', 0)
     o.append(f'<rect x="57" y="34" width="26" height="32" rx="5" fill="{BUSTE}" stroke="{ENCRE}" stroke-width="3.2" '
-             f'transform="rotate({tilt:g} 70 50)"/>')
+             f'{transfo_buste(pose)}/>')
     if caches:
-        o.append(f'<clipPath id="b{n}"><rect x="59" y="36" width="22" height="28" transform="rotate({tilt:g} 70 50)"/></clipPath>')
+        o.append(f'<clipPath id="b{n}"><rect x="59" y="36" width="22" height="28" {transfo_buste(pose)}/></clipPath>')
     for nom in caches:
         o.append(ligne(m[nom], COULEUR[nom[-1]] if nom in bouge else ENCRE, 2.4, f' stroke-dasharray="0.1 4.5" clip-path="url(#b{n})"'))
-    tete = tourner((70, 23), tilt)
+    tete = placer((70, 23), pose)
     tete = (tete[0] + pose.get('tete_dx', 0), tete[1])
     o.append(f'<circle cx="{tete[0]:g}" cy="{tete[1]:g}" r="9" fill="{ENCRE if vue == 'dos' else PAPIER}" stroke="{ENCRE}" stroke-width="2.8"/>')
     regard = pose.get('regard', vue if symetrique else sens)

@@ -1,185 +1,196 @@
 {
-  "view": "De face",
+  "view": "De face, puis de profil",
   "frames": [
     {
       "file": "01.svg",
-      "title": "Saute, bras haut",
-      "alt": "Saute, bras haut.",
+      "title": "Saute, bras écartés",
+      "alt": "Saute en écartant les pieds, les deux bras tendus sur les côtés à hauteur d’épaule.",
       "pose": {
         "bras_d": [
           [
-            53,
-            53
+            42,
+            38
           ],
           [
-            56,
-            66
+            25,
+            35
           ]
         ],
         "bras_g": [
           [
-            90,
-            25
+            98,
+            38
           ],
           [
-            93,
-            9
+            115,
+            35
           ]
         ],
         "jambe_d": [
           [
-            60,
+            56,
             82
           ],
           [
-            58,
+            48,
             99
-          ]
-        ],
-        "pied_d": 180,
-        "jambe_g": [
-          [
-            80,
-            82
-          ],
-          [
-            82,
-            99
-          ]
-        ],
-        "pied_g": 0,
-        "bouge": [
-          "bras_g",
-          "jambe_d",
-          "jambe_g"
-        ],
-        "fleches": [
-          {
-            "d": "M102 26 V12",
-            "cote": "g"
-          }
-        ]
-      }
-    },
-    {
-      "file": "02.svg",
-      "title": "Balaie en diagonale",
-      "alt": "Balaie en diagonale.",
-      "pose": {
-        "bras_d": [
-          [
-            53,
-            53
-          ],
-          [
-            56,
-            66
-          ]
-        ],
-        "bras_g": [
-          [
-            74,
-            50
-          ],
-          [
-            56,
-            64
-          ]
-        ],
-        "jambe_d": [
-          [
-            60,
-            85
-          ],
-          [
-            59,
-            104
-          ]
-        ],
-        "pied_d": 180,
-        "jambe_g": [
-          [
-            80,
-            85
-          ],
-          [
-            81,
-            104
-          ]
-        ],
-        "pied_g": 0,
-        "bouge": [
-          "bras_g"
-        ],
-        "fleches": [
-          {
-            "d": "M100 18 Q98 52 64 72",
-            "cote": "g"
-          }
-        ]
-      }
-    },
-    {
-      "file": "03.svg",
-      "title": "Pose, épaules hautes",
-      "alt": "Pose, épaules hautes.",
-      "pose": {
-        "bras_d": [
-          [
-            52,
-            50
-          ],
-          [
-            60,
-            58
-          ]
-        ],
-        "bras_g": [
-          [
-            88,
-            50
-          ],
-          [
-            80,
-            58
-          ]
-        ],
-        "jambe_d": [
-          [
-            56,
-            86
-          ],
-          [
-            60,
-            104
           ]
         ],
         "pied_d": 180,
         "jambe_g": [
           [
             84,
-            86
+            82
           ],
           [
-            80,
-            104
+            92,
+            99
           ]
         ],
         "pied_g": 0,
         "bouge": [
           "bras_d",
-          "bras_g"
-        ],
-        "appui": [
-          "d",
-          "g"
+          "bras_g",
+          "jambe_d",
+          "jambe_g"
         ],
         "fleches": [
           {
-            "d": "M50 40 V28"
+            "d": "M70 100 V85"
+          }
+        ]
+      }
+    },
+    {
+      "file": "02.svg",
+      "title": "Décale buste et bassin, balaie",
+      "alt": "Le buste et le bassin se déplacent vers la gauche, le regard aussi. Le bras droit balaie vers le bas devant le ventre.",
+      "pose": {
+        "decalage": [
+          12,
+          4
+        ],
+        "trace_buste": true,
+        "trace": false,
+        "regard": "droite",
+        "bras_d": [
+          [
+            70,
+            60
+          ],
+          [
+            87,
+            65
+          ]
+        ],
+        "bras_g": [
+          [
+            104,
+            53
+          ],
+          [
+            107,
+            66
+          ]
+        ],
+        "jambe_d": [
+          [
+            64,
+            87
+          ],
+          [
+            49,
+            104
+          ]
+        ],
+        "pied_d": 0,
+        "jambe_g": [
+          [
+            98,
+            86
+          ],
+          [
+            91,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "bras_d"
+        ],
+        "fleches": [
+          {
+            "d": "M66 8 Q80 2 94 8"
           },
           {
-            "d": "M90 40 V28"
+            "d": "M36 42 Q38 62 55 72",
+            "cote": "d"
+          }
+        ]
+      }
+    },
+    {
+      "file": "03.svg",
+      "title": "Tends le bras droit devant",
+      "alt": "De profil, buste penché vers l’avant, le bras droit se tend devant. La jambe droite reste tendue derrière.",
+      "pose": {
+        "vue": "profil",
+        "sens": "droite",
+        "decalage": [
+          14,
+          5
+        ],
+        "inclinaison": 18,
+        "trace": false,
+        "bras_d": [
+          [
+            104,
+            45
+          ],
+          [
+            120,
+            44
+          ]
+        ],
+        "bras_g": [
+          [
+            73,
+            49
+          ],
+          [
+            59,
+            55
+          ]
+        ],
+        "jambe_d": [
+          [
+            66,
+            86
+          ],
+          [
+            49,
+            104
+          ]
+        ],
+        "pied_d": 0,
+        "jambe_g": [
+          [
+            97,
+            84
+          ],
+          [
+            91,
+            104
+          ]
+        ],
+        "pied_g": 0,
+        "bouge": [
+          "bras_d"
+        ],
+        "fleches": [
+          {
+            "d": "M102 57 H118",
+            "cote": "d"
           }
         ]
       }
@@ -195,5 +206,6 @@
       "color": "#185771"
     }
   ],
-  "pose_vue": "face"
+  "pose_vue": "face",
+  "note": "Resaute bras écartés, puis recommence de l’autre côté avec le bras gauche."
 }
